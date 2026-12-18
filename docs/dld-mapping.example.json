@@ -1,0 +1,23 @@
+{
+  "area_semantics_verified": false,
+  "area_unit": "sqm",
+  "date_format": "%d-%m-%Y",
+  "transaction_type_column": "Transaction Type",
+  "sale_values": ["Sales"],
+  "usage_column": "Usage",
+  "residential_values": ["Residential"],
+  "columns": {
+    "record_id": "Transaction Number",
+    "group_id": "REPLACE_WITH_VERIFIED_PROPERTY_OR_CONSERVATIVE_GROUP_ID",
+    "event_date": "Transaction Date",
+    "community": "Area",
+    "property_type": "Property Sub Type",
+    "bedrooms": "Room(s)",
+    "bathrooms": "REPLACE_WITH_VERIFIED_UNIT_BATHROOMS",
+    "area_sqft": "Property Size (sq.m)",
+    "price": "Amount"
+  },
+  "property_type_values": {"Flat":"Apartment","Villa":"Villa","Townhouse":"Townhouse","Penthouse":"Penthouse"},
+  "bedroom_values": {"Studio":0,"1 B/R":1,"2 B/R":2,"3 B/R":3,"4 B/R":4,"5 B/R":5},
+  "notes": "Illustrative mapping only. Inspect the actual export. DLD exports may not include unit identity or bathrooms; obtain an authorized join or revise the feature contract and revalidate, never fabricate missing fields."
+}

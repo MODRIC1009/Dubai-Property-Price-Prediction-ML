@@ -1,0 +1,45 @@
+{
+  "model_version": "atlas-rf-20261218T092007Z",
+  "target": "historical_asking_price",
+  "data_through": "2024-04-25",
+  "training_through": "2024-03-29",
+  "calibration_through": "2024-04-16",
+  "test_from": "2024-04-17",
+  "split_counts": {
+    "train": 2769,
+    "calibration": 1525,
+    "test": 7289
+  },
+  "split_method": "chronological 60/20/20 by date with earlier overlapping groups purged",
+  "audit": {
+    "input_rows": 41381,
+    "invalid_rows": 1297,
+    "duplicate_rows_removed": 6826,
+    "retained_rows": 33258
+  },
+  "metrics": {
+    "mae": 1705922.242334939,
+    "r2": 0.32710217474898573,
+    "median_ape": 0.29195699657648877,
+    "baseline_mae": 2034069.288997119,
+    "interval_coverage": 0.8328988887364522,
+    "median_relative_interval_width": 1.666288401212247,
+    "within_20_percent": 0.36520784744135
+  },
+  "permutation_importance_log_mae": {
+    "bedrooms": 0.4315824016990371,
+    "bathrooms": 0.07063608920506048,
+    "emirate": 0.15726641961592078,
+    "community": 0.09376338620718568,
+    "property_type": 0.03071460524571551
+  },
+  "limitations": [
+    "Nominal marginal interval coverage relies on distributional assumptions; market drift can invalidate it.",
+    "Broad community-level labels do not capture individual property condition.",
+    "No test-set refitting or automatic release.",
+    "Historical asking prices, not completed sales.",
+    "Unverified area excluded entirely.",
+    "Address grouping is a conservative building proxy, not verified property identity.",
+    "Original data reuse rights remain unverified."
+  ]
+}
