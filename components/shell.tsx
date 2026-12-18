@@ -19,6 +19,7 @@ const nav = [
   { href: "/", label: "Overview", icon: House },
   { href: "/explore", label: "Explore communities", icon: Compass },
   { href: "/market", label: "Market intelligence", icon: ChartNoAxesCombined },
+  { href: "/research", label: "ML research lab", icon: Sparkles },
   {
     href: "/valuation",
     label: "Property valuation",

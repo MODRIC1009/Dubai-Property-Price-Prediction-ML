@@ -2,6 +2,8 @@
 
 ## Public application
 
+Update 19 December 2026: Vercel Hobby and Neon Free verified. Added a pinned, checksum-verified free DLD-derived snapshot (1,397,311 rows), apartment research benchmark (511,739 filtered rows), browser-side inference with Python parity checks, and 47 months of Dubai filtered sales aggregates. See RESEARCH.md and FREE_OPERATION.md. This remains a research platform: overall model MAE did not beat the baseline, so current valuations stay disabled.
+
 https://uae-property-atlas.vercel.app
 
 Production Next.js deployment verified with HTTP checks for ten application routes, directory filtering, a valid-but-unsupported valuation request, invalid input rejection and unknown-community 404 behaviour. Market API checks confirm the RAK report total and an empty result for unsupported emirates. Source deployments contain an explicit allowlist of application files; raw data, notebooks, original models, environment files and private research artifacts are excluded.
@@ -25,8 +27,8 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 ## Verification completed
 
 - TypeScript checking passed.
-- 16 TypeScript domain tests passed.
-- 8 Python pipeline/API tests passed.
+- 18 TypeScript domain and portable-model tests passed.
+- 10 Python pipeline/API/transaction-feature tests passed.
 - Next.js production build passed, generating 40 static pages including framework pages.
 - Local and deployed HTTP smoke tests passed.
 - GitHub Actions web and API jobs passed for implementation commit 5f6b8fd (run 50326497907).
@@ -35,7 +37,7 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 
 ## Verification limitations
 
-- Browser/computer-use inspection failed because the browser host was unavailable and the native browser binding timed out. Visual appearance, client interaction and mobile layout have not been verified in an actual browser session. Build and HTTP tests do not replace those checks.
+- Native Brave checks passed for desktop rendering, saving and opening a shortlist, executing browser-side research inference, and opening/closing compact navigation with a narrow viewport. The narrow research form and metric layout were visually inspected. This is not full device-farm, screen-reader or user-acceptance certification.
 - Docker builds were not executed: the local Docker daemon was not running.
 - CI passed for the implementation commit; subsequent documentation-only commits may have separate runs.
 
@@ -43,13 +45,13 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 
 This is a functional beta, not the complete proposed flagship.
 
-1. Acquire recent, reusable property-level sale and rental data; document licence terms. The DLD web page exposes CAPTCHA-protected search/download controls; no challenge was bypassed. Abu Dhabi API and Ajman data access require an application/access process. No such messages or applications were submitted.
+1. Expand beyond the acquired free Dubai sale snapshot to licensed rental and other-emirate datasets. No CAPTCHA was bypassed or data-access application submitted.
 2. Resolve property identity, unit-size definitions and authorized enrichment. Some official exports may lack bathrooms or stable unit IDs. Do not fabricate them; either join authorized sources or revise and re-evaluate the feature contract.
-3. Train and approve current models for each supported segment. The historical research model fails release thresholds and cannot provide current valuations.
+3. Approve current models only after fresh forward evaluation. Both research models fail an overall release criterion. Do not lower thresholds or cherry-pick test segments to claim completion.
 4. Build genuine time-series market indices/forecasts only after longitudinal data is available. No simulated market trends are shown.
 5. Add scheduled property-level ingestion after obtaining an authorized source. The production warehouse is connected and seeded with geographic and aggregate report data, but contains no property-level observations or approved models.
 6. Obtain appropriate routing and amenity data before adding traffic-aware commutes or quantitative school/amenity scores.
-7. Add outcome-based monitoring, external uptime alerts and distributed rate limiting before costly public inference.
+7. A daily public-repository health workflow is implemented; scheduling starts when merged to the default branch. Research inference is browser-side, with no paid endpoint. Outcome-based model monitoring awaits an approved model and future observed outcomes.
 8. Conduct browser/mobile/accessibility and user acceptance testing. No interviews or real-user validation have been claimed.
 9. A conversational assistant, learned recommendations, listing anomaly models and image analysis are not implemented. They are subsequent features, not hidden mock endpoints.
 

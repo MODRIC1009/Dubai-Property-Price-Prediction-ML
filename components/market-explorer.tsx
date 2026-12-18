@@ -27,7 +27,7 @@ export function MarketExplorer({
       <PageHeading
         eyebrow="MARKET INTELLIGENCE · OBSERVED, NOT PREDICTED"
         title="See the market in context."
-        description="Official aggregate statistics with their scope and reporting period. Every chart links to its source."
+        description="Source-linked statistics with their scope and reporting period. Dubai uses an attributed transaction snapshot; RAK uses an official report."
       />
       <div className="filter-panel">
         <label>
@@ -66,7 +66,7 @@ export function MarketExplorer({
       <div className="results-head">
         <span>
           <Database size={14} />
-          {storage === "postgres"
+          {storage.startsWith("postgres")
             ? "Database-backed report catalogue"
             : "Versioned report catalogue"}
         </span>
@@ -175,7 +175,7 @@ export function MarketExplorer({
               rel="noreferrer"
               className="text-link"
             >
-              Read the official report
+              Read the source and provenance
               <ArrowUpRight size={15} />
             </a>
             <details>

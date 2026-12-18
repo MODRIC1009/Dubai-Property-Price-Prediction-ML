@@ -16,6 +16,14 @@ A public real estate decision-support application for the UAE: community explora
 - Scenario JSON export and print styles. Inputs are illustrative and editable, never implied current market rates.
 - Validated web APIs, optional FastAPI service, model freshness/rights/performance gates and explicit unavailable responses.
 - Reproducible historical training with temporal evaluation, conservative group purging, baselines, conformal intervals, segment reports and feature importance.
+- Free-data ML research lab: 511,739 filtered apartment transactions, chronological model comparison, separate calibration and held-out evaluation, and browser-side inference checked against Python.
+- Dubai monthly apartment sales aggregates for 47 complete months, with provenance and scope stated separately from the RAK official report.
+
+## Free operation and current research
+
+Vercel Hobby and Neon Free were verified on 19 December 2026. No paid inference service, data subscription or custom domain is required. See [zero-cost operations](docs/FREE_OPERATION.md) for limits and reproduction commands. This is a personal non-commercial portfolio/research deployment.
+
+The new Ridge benchmark has 12.35% median percentage error and 91.18% empirical coverage for its nominal 90% interval on 49,854 held-out transactions. Its MAE (AED 339,096) is slightly worse than the simple baseline (AED 338,178). It is published as research, not activated for current valuations. These metrics are from a different population and split than the original Bayut experiment; they are not a like-for-like improvement claim.
 
 ## Start
 

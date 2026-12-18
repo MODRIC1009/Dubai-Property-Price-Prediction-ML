@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { marketSeries } from "../lib/market";
 test("published market transcription preserves report scope and totals", () => {
-  const series = marketSeries[0];
+  const series = marketSeries.find((s) => s.emirate === "ras-al-khaimah")!;
   assert.equal(series.unit, "AED_million");
   assert.equal(series.observations.length, 9);
   assert.equal(

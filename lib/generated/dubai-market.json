@@ -1,0 +1,203 @@
+{
+  "id": "dubai-apartment-sales-value",
+  "emirate": "dubai",
+  "metric": "registered_sales_value",
+  "unit": "AED_million",
+  "sourceId": "dred-dld-snapshot",
+  "sourceUrl": "https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions/tree/1d8e648348368bb4deef29c239db151243445a5c",
+  "title": "Residential apartment sales value",
+  "scope": "Residential Flat/Unit sales in a third-party DLD-derived snapshot, 20\u20131,000 square metres and AED 10,000\u2013100m. Ready and off-plan combined; excludes partial December 2026",
+  "frequency": "monthly",
+  "reviewedAt": "2026-12-19",
+  "notes": "Dubai Real Estate Data (dubairealestatedata.com), based on Dubai Land Department open data. Derived monthly sums, rounded to AED million, under the Dubai Open Data Licence. Not a direct government feed, comprehensive market total or price index. Source flags based on full-year price quantiles are not used.",
+  "observations": [
+    {
+      "period": "2023-01-01",
+      "value": 13779.01
+    },
+    {
+      "period": "2023-02-01",
+      "value": 11138.42
+    },
+    {
+      "period": "2023-03-01",
+      "value": 15267.96
+    },
+    {
+      "period": "2023-04-01",
+      "value": 10443.77
+    },
+    {
+      "period": "2023-05-01",
+      "value": 17125.16
+    },
+    {
+      "period": "2023-06-01",
+      "value": 15771.04
+    },
+    {
+      "period": "2023-07-01",
+      "value": 14463.18
+    },
+    {
+      "period": "2023-08-01",
+      "value": 16718.24
+    },
+    {
+      "period": "2023-09-01",
+      "value": 17599.35
+    },
+    {
+      "period": "2023-10-01",
+      "value": 15924.84
+    },
+    {
+      "period": "2023-11-01",
+      "value": 14445.12
+    },
+    {
+      "period": "2023-12-01",
+      "value": 16282.55
+    },
+    {
+      "period": "2024-01-01",
+      "value": 17720.26
+    },
+    {
+      "period": "2024-02-01",
+      "value": 16236.1
+    },
+    {
+      "period": "2024-03-01",
+      "value": 18138.7
+    },
+    {
+      "period": "2024-04-01",
+      "value": 17190.57
+    },
+    {
+      "period": "2024-05-01",
+      "value": 23911.54
+    },
+    {
+      "period": "2024-06-01",
+      "value": 18405.85
+    },
+    {
+      "period": "2024-07-01",
+      "value": 21799.88
+    },
+    {
+      "period": "2024-08-01",
+      "value": 21688.6
+    },
+    {
+      "period": "2024-09-01",
+      "value": 23330.89
+    },
+    {
+      "period": "2024-10-01",
+      "value": 26921.86
+    },
+    {
+      "period": "2024-11-01",
+      "value": 19852.26
+    },
+    {
+      "period": "2024-12-01",
+      "value": 20889.32
+    },
+    {
+      "period": "2025-01-01",
+      "value": 17579.59
+    },
+    {
+      "period": "2025-02-01",
+      "value": 20484.65
+    },
+    {
+      "period": "2025-03-01",
+      "value": 22011.55
+    },
+    {
+      "period": "2025-04-01",
+      "value": 25592.43
+    },
+    {
+      "period": "2025-05-01",
+      "value": 27874.46
+    },
+    {
+      "period": "2025-06-01",
+      "value": 23647.96
+    },
+    {
+      "period": "2025-07-01",
+      "value": 30135.14
+    },
+    {
+      "period": "2025-08-01",
+      "value": 28460.33
+    },
+    {
+      "period": "2025-09-01",
+      "value": 31250.13
+    },
+    {
+      "period": "2025-10-01",
+      "value": 29197.9
+    },
+    {
+      "period": "2025-11-01",
+      "value": 30294.84
+    },
+    {
+      "period": "2025-12-01",
+      "value": 28564.31
+    },
+    {
+      "period": "2026-01-01",
+      "value": 24786.87
+    },
+    {
+      "period": "2026-02-01",
+      "value": 26035.86
+    },
+    {
+      "period": "2026-03-01",
+      "value": 20928.69
+    },
+    {
+      "period": "2026-04-01",
+      "value": 23282.59
+    },
+    {
+      "period": "2026-05-01",
+      "value": 13734.85
+    },
+    {
+      "period": "2026-06-01",
+      "value": 16835.62
+    },
+    {
+      "period": "2026-07-01",
+      "value": 17214.45
+    },
+    {
+      "period": "2026-08-01",
+      "value": 15213.36
+    },
+    {
+      "period": "2026-09-01",
+      "value": 14214.81
+    },
+    {
+      "period": "2026-10-01",
+      "value": 14138.17
+    },
+    {
+      "period": "2026-11-01",
+      "value": 13380.09
+    }
+  ]
+}

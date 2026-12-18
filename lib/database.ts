@@ -55,7 +55,12 @@ export async function marketData(): Promise<{
     const { rows } = await db.query(
       `SELECT s.id,s.emirate,s.metric,s.unit,s.source_id AS "sourceId",s.source_url AS "sourceUrl",s.title,s.scope,s.frequency,to_char(s.reviewed_at,'YYYY-MM-DD') AS "reviewedAt",s.notes,json_agg(json_build_object('period',to_char(o.period,'YYYY-MM-DD'),'value',o.value::float8) ORDER BY o.period) AS observations FROM market_series s JOIN market_observations o ON o.series_id=s.id GROUP BY s.id ORDER BY s.id LIMIT 100`,
     );
-    return { series: rows, storage: "postgres", degraded: false };
+    const ids = new Set(rows.map((row: MarketSeries) => row.id));
+    return {
+      series: [...rows, ...marketSeries.filter((s) => !ids.has(s.id))],
+      storage: "postgres_and_versioned_snapshots",
+      degraded: false,
+    };
   } catch {
     console.error(
       "Market data query failed; serving attributed report snapshot",

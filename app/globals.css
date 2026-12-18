@@ -2439,3 +2439,32 @@ summary {
   font-size: 10px;
   color: var(--muted);
 }
+.research-form {
+  display: grid;
+  gap: 16px;
+  margin: 24px 0;
+}
+.research-form label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+}
+.research-form select,
+.research-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+}
+.research-table {
+  overflow-x: auto;
+}
+.research-table td,
+.research-table th {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}

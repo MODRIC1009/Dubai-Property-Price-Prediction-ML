@@ -1,0 +1,23 @@
+name: Public platform health
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - run: node tests/smoke.mjs
+        env:
+          ATLAS_SMOKE_URL: https://uae-property-atlas.vercel.app
+          ATLAS_REQUIRE_DATABASE: 'true'

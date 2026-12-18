@@ -20,6 +20,7 @@ export default function Page() {
           activated.
         </p>
       </div>
+      <section className="panel section"><h2>Free transaction research, independently evaluated</h2><p>The <Link href="/research">ML research lab</Link> uses a pinned, attributed third-party DLD-derived apartment snapshot through 14 December 2026. It compares Ridge and histogram gradient boosting with chronological validation, separate interval calibration and a held-out test. The selected model did not beat the simple baseline on overall test MAE, so it remains an educational experiment rather than a released valuation service.</p><p>Dubai market charts are derived from that snapshot; RAK charts are transcribed from an official report. These are different populations and reporting sources, and their totals should not be compared as equivalent measures. See each chart's scope.</p></section>
       <section className="section two-col">
         <article className="panel">
           <span className="tool-icon teal">

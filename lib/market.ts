@@ -1,4 +1,5 @@
-/** Transcribed aggregate statistics, not unit-level training labels. */
+import dubaiSeries from "./generated/dubai-market.json";
+/** Attributed aggregates, not unit-level training labels. */
 export const rakReportUrl =
   "https://mun.rak.ae/wp-content/uploads/%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A91-2026-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1.pdf";
 export type MarketSeries = {
@@ -16,6 +17,7 @@ export type MarketSeries = {
   observations: { period: string; value: number }[];
 };
 export const marketSeries: MarketSeries[] = [
+  dubaiSeries,
   {
     id: "rak-registered-sales-value-2026",
     emirate: "ras-al-khaimah",

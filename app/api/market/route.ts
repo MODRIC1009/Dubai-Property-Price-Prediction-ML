@@ -8,7 +8,7 @@ export async function GET(request: Request) {
       ...result,
       series: result.series.filter((s) => !emirate || s.emirate === emirate),
       metadata: {
-        granularity: "official report aggregates",
+        granularity: "attributed report and transaction-snapshot aggregates",
         forecast: false,
         priceIndex: false,
       },
