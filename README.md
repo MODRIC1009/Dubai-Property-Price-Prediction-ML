@@ -74,3 +74,7 @@ See [operations](docs/OPERATIONS.md), [delivery status](docs/DELIVERY_STATUS.md)
 ## Release boundaries
 
 No paid data was purchased, no data-access application was submitted, no original listings or models are included in the web deployment, and no unsupported prediction is presented as a current valuation. Data licences are source-specific; the original dataset's redistribution permission is unverified. Code publication does not grant rights to third-party data.
+
+## Author
+
+Nihal Lopez. Original project documentation is preserved in [legacy/README_original.md](legacy/README_original.md).
