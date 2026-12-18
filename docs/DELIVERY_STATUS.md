@@ -4,7 +4,7 @@
 
 https://uae-property-atlas.vercel.app
 
-Production Next.js deployment verified with HTTP checks for nine application routes, directory filtering, a valid-but-unsupported valuation request, invalid input rejection and unknown-community 404 behaviour. Source deployments contain an explicit allowlist of application files; raw data, notebooks, original models, environment files and private research artifacts are excluded.
+Production Next.js deployment verified with HTTP checks for ten application routes, directory filtering, a valid-but-unsupported valuation request, invalid input rejection and unknown-community 404 behaviour. Market API checks confirm the RAK report total and an empty result for unsupported emirates. Source deployments contain an explicit allowlist of application files; raw data, notebooks, original models, environment files and private research artifacts are excluded.
 
 ## Implemented
 
@@ -17,7 +17,7 @@ Production Next.js deployment verified with HTTP checks for nine application rou
 - FastAPI service with schemas, OpenAPI documentation, structured request metadata, a basic process-local rate limiter and fail-closed model loading.
 - Chronological ML training pipeline with group purging, explicit target/area contracts, duplicate controls, conformal calibration, a baseline, segment metrics and permutation importance.
 - Configurable official-CSV import adapter with audit output. It intentionally requires verified column mappings and source permissions.
-- PostgreSQL/PostGIS production and validation branches, seeded catalogue/source register, read-only runtime role and automatic versioned-data fallback. Production credential transfer is awaiting explicit authorization after automatic approval review blocked it.
+- PostgreSQL/PostGIS production and validation branches, seeded catalogue/source register, read-only runtime role and automatic versioned-data fallback. The production application is connected using an encrypted server-side credential after explicit user authorization. A database-required deployed smoke test passed.
 - Official RAK sales-activity dashboard with nine monthly observations, date filtering, source attribution and accessible tables. This is not a property price index.
 - Docker configuration, dependency lockfiles and GitHub CI configuration.
 - Original notebook, data and model files preserved. Original Streamlit source archived in legacy/; app.py now displays research rather than unsafe valuations.
@@ -29,6 +29,7 @@ Production Next.js deployment verified with HTTP checks for nine application rou
 - 8 Python pipeline/API tests passed.
 - Next.js production build passed, generating 40 static pages including framework pages.
 - Local and deployed HTTP smoke tests passed.
+- GitHub Actions web and API jobs passed for implementation commit 5f6b8fd (run 50326497907).
 - npm install reported zero dependency vulnerabilities at installation time.
 - Historical experiment executed on the real existing dataset; metrics recorded in reports/research_evaluation.json and .md.
 
@@ -36,7 +37,7 @@ Production Next.js deployment verified with HTTP checks for nine application rou
 
 - Browser/computer-use inspection failed because the browser host was unavailable and the native browser binding timed out. Visual appearance, client interaction and mobile layout have not been verified in an actual browser session. Build and HTTP tests do not replace those checks.
 - Docker builds were not executed: the local Docker daemon was not running.
-- CI configuration is supplied; local tests do not imply a GitHub Actions run passed.
+- CI passed for the implementation commit; subsequent documentation-only commits may have separate runs.
 
 ## Remaining external dependencies and product work
 
@@ -46,7 +47,7 @@ This is a functional beta, not the complete proposed flagship.
 2. Resolve property identity, unit-size definitions and authorized enrichment. Some official exports may lack bathrooms or stable unit IDs. Do not fabricate them; either join authorized sources or revise and re-evaluate the feature contract.
 3. Train and approve current models for each supported segment. The historical research model fails release thresholds and cannot provide current valuations.
 4. Build genuine time-series market indices/forecasts only after longitudinal data is available. No simulated market trends are shown.
-5. Authorize storing the read-only database credential in Vercel to connect the deployed app. The production warehouse and validation branch are provisioned and seeded. Scheduled property-level ingestion still requires an authorized source.
+5. Add scheduled property-level ingestion after obtaining an authorized source. The production warehouse is connected and seeded with geographic and aggregate report data, but contains no property-level observations or approved models.
 6. Obtain appropriate routing and amenity data before adding traffic-aware commutes or quantitative school/amenity scores.
 7. Add outcome-based monitoring, external uptime alerts and distributed rate limiting before costly public inference.
 8. Conduct browser/mobile/accessibility and user acceptance testing. No interviews or real-user validation have been claimed.

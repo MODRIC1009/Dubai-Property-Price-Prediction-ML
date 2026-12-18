@@ -4,6 +4,8 @@ Neon project: `late-queen-21300187` (UAE Property Atlas), PostgreSQL 17, AWS US 
 
 Production branch: `br-icy-shadow-awimmk6g`; validation branch: `br-late-cell-awc7rz7k`; database: `atlas`.
 
+Production connectivity verified on 18 December 2026 through the public application's database-required smoke test. The runtime role can SELECT communities and cannot INSERT. The credential is configured as an encrypted production Vercel environment variable following explicit user approval.
+
 Migrations 001 and 002 were applied to the validation branch first, seeded and checked, then applied to production. The database contains 26 community records, seven source records and nine aggregate market observations. Unit-level observations and approved models remain empty.
 
 Run `node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/database-seed.mjs` to generate reviewed seed SQL as a JSON array. Use the database owner's connection only for reviewed migrations. The public application uses `atlas_web_reader`, a SELECT-only role. Store its pooled connection URL in the server-only encrypted `DATABASE_URL` deployment variable, never in source or a NEXT_PUBLIC variable.
