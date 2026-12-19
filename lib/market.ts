@@ -1,4 +1,4 @@
-import dubaiSeries from "./generated/dubai-market.json";
+import dubaiSeries from "./generated/dubai-market.json" with { type: "json" };
 /** Attributed aggregates, not unit-level training labels. */
 export const rakReportUrl =
   "https://mun.rak.ae/wp-content/uploads/%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A91-2026-%D8%B3%D8%A8%D8%AA%D9%85%D8%A8%D8%B1.pdf";

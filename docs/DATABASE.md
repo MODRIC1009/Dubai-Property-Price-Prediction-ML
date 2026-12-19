@@ -6,7 +6,7 @@ Production branch: `br-icy-shadow-awimmk6g`; validation branch: `br-late-cell-aw
 
 Production connectivity verified on 18 December 2026 through the public application's database-required smoke test. The runtime role can SELECT communities and cannot INSERT. The credential is configured as an encrypted production Vercel environment variable following explicit user approval.
 
-Migrations 001 and 002 were applied to the validation branch first, seeded and checked, then applied to production. The database contains 26 community records, seven source records and nine aggregate market observations. Unit-level observations and approved models remain empty.
+Migrations 001 and 002 were applied to the validation branch first, seeded and checked, then applied to production. The research release seed contains 26 community records, eight source records and 56 aggregate market observations (nine RAK and 47 Dubai months). Unit-level observations and approved models remain empty; raw transactions stay local to respect free storage limits.
 
 Run `node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/database-seed.mjs` to generate reviewed seed SQL as a JSON array. Use the database owner's connection only for reviewed migrations. The public application uses `atlas_web_reader`, a SELECT-only role. Store its pooled connection URL in the server-only encrypted `DATABASE_URL` deployment variable, never in source or a NEXT_PUBLIC variable.
 
