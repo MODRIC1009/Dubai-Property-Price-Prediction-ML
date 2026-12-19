@@ -53,7 +53,8 @@ def release_errors(card, today=None):
         errors.append("Insufficient held-out observations")
     if not card.get("segments"):
         errors.append("No validated serving segments")
-    if not card.get("approval", {}).get("reviewer") or not card.get("approval", {}).get("reviewed_at"):
+    approval = card.get("approval") or {}
+    if not isinstance(approval, dict) or not approval.get("reviewer") or not approval.get("reviewed_at"):
         errors.append("Release review not recorded")
     return errors
 

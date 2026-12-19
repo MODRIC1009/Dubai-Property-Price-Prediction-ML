@@ -77,6 +77,12 @@ def test_absent_artifact_does_not_crash(tmp_path):
     assert service.bundle is None
     assert service.errors
 
+def test_missing_approval_fails_closed():
+    for approval in [None, '', 'invalid', []]:
+        card = passing_card()
+        card['approval'] = approval
+        assert 'Release review not recorded' in release_errors(card, date(2026,12,18))
+
 
 def test_api_declines_unapproved_models_and_validates_input(monkeypatch):
     monkeypatch.setenv("ATLAS_ENABLE_VALUATION","false")
