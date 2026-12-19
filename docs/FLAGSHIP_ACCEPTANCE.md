@@ -37,4 +37,13 @@ python -m backend.monitor
 node tests/smoke.mjs
 ```
 
-The implementation has passed 21 TypeScript tests and 12 Python tests, production compilation and a 12-page local HTTP smoke test. Browser observations and deployment results are recorded separately; a passing build is not a substitute for user acceptance.
+The implementation has passed 21 TypeScript tests and 12 Python tests, production compilation and 12-page local and production HTTP smoke tests. Browser observations are in QA_2026-12-19.md; a passing build is not a substitute for user acceptance.
+
+## Deployed release evidence
+
+- Merged PR: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/2
+- Implementation: `e8ba348cdc1e5acb042304b9cedd0421a89d8512`; merge: `244be8dcb3398506967485b55796a4353316fc80`.
+- Main-branch CI passed: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/50492683211
+- Web deployment `dpl_GmTDKN9jiopXxrqWe4G3WBsMy6Dw` and API deployment `dpl_7oa456aM1t8Jx4ByHXfU2skdNaVG` reached READY and have their production domains assigned.
+- Production smoke test passed with `ATLAS_REQUIRE_DATABASE=true`. `/api/rentals` returned 298 segments, `storage=refreshed_source`, `degraded=false`, checked 2026-12-19 at 13:25 UTC. API health returned `status=ok`, `valuation_available=false`.
+- First cloud monitor run passed: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/50492837540. It verified the publisher checksum, reproduced the historical metrics and uploaded both evidence artifacts. Result: `awaiting_future_cohort`, source through 2026-12-14, release approval false. Weekly scheduling is configured; this first run was manually dispatched to verify the complete workflow.
