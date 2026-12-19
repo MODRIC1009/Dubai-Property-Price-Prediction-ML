@@ -1,0 +1,26 @@
+{
+  "specification": {
+    "max_leaf_nodes": 63,
+    "max_iter": 300,
+    "l2_regularization": 40
+  },
+  "validationMAE": [
+    336444.6143096525,
+    329850.41487473703
+  ],
+  "metrics": {
+    "mae": 318348.2720787824,
+    "r2": 0.8258243283364797,
+    "median_ape": 0.11128352971416007,
+    "baseline_mae": 338177.33087684383,
+    "interval_coverage": 0.894893087816424,
+    "median_relative_interval_width": 0.8375092901319499,
+    "within_20_percent": 0.7160107513940707
+  },
+  "test_n": 49854,
+  "releaseApproved": false,
+  "forwardHoldoutAfter": "2026-12-14",
+  "sourceSha256": "429460d17df7d29f07a88b8cf96f91ed84377fd8accb2cfa26918c6d6258f729",
+  "artifactSha256": "003a703840a4ff05d908b7900b96624e918bda875f7914d461c8edc83a731650",
+  "reason": "This calendar test period was observed in prior research; a fresh forward cohort is required before release. No test-based model selection."
+}

@@ -1,0 +1,40 @@
+# Flagship acceptance evidence — 19 December 2026
+
+The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
+
+| Workstream | Delivered | Still required for acceptance |
+| --- | --- | --- |
+| Production valuations | Frozen categorical gradient-boosting challenger; honest baseline comparison; calibration; reproducible training; checksum-verified local artifact; future-cohort evaluator | New outcomes beyond 2026-12-14, segment review, verified serving feature/area contract, production integration and approval |
+| Rental and other-emirate evidence | 298 Dubai community/bedroom aggregate rental segments, minimum 30 rent contracts, source dates and CC BY attribution; all-seven-emirate directory and existing RAK aggregates | Individual rental training/evaluation records and licensed comparable evidence across the remaining emirates. Aggregate medians are not property predictions. Abu Dhabi CSV provider returns HTTP 403 |
+| Refresh and monitoring | Server-side rental source refresh every six-hour cache interval on request, schema/licence/date/URL validation, versioned fallback; daily public health checks; weekly frozen-model forward evaluation workflow with seven-day report retention | Observe scheduled runs after merge; fresh outcomes are unavailable today. There is no automatic production model promotion |
+| Interface and accessibility QA | Desktop/narrow browser checks, rental filtering, labelled tables and search status, mobile focus trap/Escape/return-focus, inactive-menu inert state, active-page semantics; automated domain/API tests | Real-device, screen-reader and external user acceptance testing; do not claim accessibility certification |
+
+## Model evidence
+
+- Training source is fixed to SHA-256 `429460d17df7d29f07a88b8cf96f91ed84377fd8accb2cfa26918c6d6258f729`.
+- Candidate configuration selected using July–December 2025 validation, never 2026 test error.
+- Refit uses data through December 2025; January–June 2026 is calibration; historical test is July–14 December 2026 (49,854 records).
+- Challenger MAE: AED 318,348.27; segmented-median baseline MAE: AED 338,177.33 (5.86% reduction). Median APE: 11.13%; R²: 0.826; 90% interval coverage: 89.49%; median relative interval width: 83.75%.
+- This test period was previously inspected. Improvement is research evidence, not a new untouched test or production approval.
+- The source has no verified persistent property identity. Evaluation is temporal, not property-disjoint. Area is registered procedure area; not a surveyed interior-area guarantee.
+- `python -m backend.monitor` checked the live source: its latest data is still 2026-12-14; status `awaiting_future_cohort`.
+
+## Free operation
+
+Existing Vercel Hobby and Neon Free remain unchanged. Public GitHub standard runners execute bounded workflows. No paid secrets or external inference service are needed. The rental refresh downloads only metadata, README and one aggregate CSV, each bounded at 2 MB with an 8-second request timeout. Failures preserve the shipped snapshot and expose degraded status.
+
+The weekly model job has a 20-minute maximum, uses public data, reproduces the frozen experiment, and downloads a new sales CSV only if the publisher reports newer outcomes. It caps that file at 400 MB. Reports are artifacts, not silent edits to production. Raw records and model binaries are excluded from web deployment. Retention is seven days to limit storage.
+
+## Verification commands
+
+```text
+npm run check
+npm run build
+python -m pytest backend/tests -q
+node scripts/check-rental-source.mjs
+python -m backend.challenger
+python -m backend.monitor
+node tests/smoke.mjs
+```
+
+The implementation has passed 21 TypeScript tests and 12 Python tests, production compilation and a 12-page local HTTP smoke test. Browser observations and deployment results are recorded separately; a passing build is not a substitute for user acceptance.

@@ -1,0 +1,2092 @@
+{
+  "dataThrough": "2026-12-11",
+  "revision": "377fc99ac956d2d6544c1dfd4ac33950fdc36e0c",
+  "rows": [
+    {
+      "community": "Dubai World Central",
+      "segment": "Studios",
+      "contracts": 44,
+      "annualRent": 54000.0,
+      "url": "https://datadubai.ae/communities/dubai-world-central/studio/"
+    },
+    {
+      "community": "Dubai World Central",
+      "segment": "1-bedroom apartments",
+      "contracts": 209,
+      "annualRent": 66000.0,
+      "url": "https://datadubai.ae/communities/dubai-world-central/1-bedroom/"
+    },
+    {
+      "community": "Dubai World Central",
+      "segment": "2-bedroom apartments",
+      "contracts": 651,
+      "annualRent": 83000.0,
+      "url": "https://datadubai.ae/communities/dubai-world-central/2-bedroom/"
+    },
+    {
+      "community": "Dubai World Central",
+      "segment": "3-bedroom apartments",
+      "contracts": 1152,
+      "annualRent": 105000.0,
+      "url": "https://datadubai.ae/communities/dubai-world-central/3-bedroom/"
+    },
+    {
+      "community": "Dubai World Central",
+      "segment": "4-bedroom apartments",
+      "contracts": 453,
+      "annualRent": 145000.0,
+      "url": "https://datadubai.ae/communities/dubai-world-central/4-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "Studios",
+      "contracts": 8217,
+      "annualRent": 46200.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-circle/studio/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "1-bedroom apartments",
+      "contracts": 15679,
+      "annualRent": 68355.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-circle/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "2-bedroom apartments",
+      "contracts": 4578,
+      "annualRent": 95000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-circle/2-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "3-bedroom apartments",
+      "contracts": 897,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-circle/3-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "4-bedroom apartments",
+      "contracts": 360,
+      "annualRent": 200000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-circle/4-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "segment": "5-bedroom apartments",
+      "contracts": 38,
+      "annualRent": 200000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Majan",
+      "segment": "Studios",
+      "contracts": 708,
+      "annualRent": 38925.0,
+      "url": "https://datadubai.ae/communities/majan/studio/"
+    },
+    {
+      "community": "Majan",
+      "segment": "1-bedroom apartments",
+      "contracts": 1467,
+      "annualRent": 58000.0,
+      "url": "https://datadubai.ae/communities/majan/1-bedroom/"
+    },
+    {
+      "community": "Majan",
+      "segment": "2-bedroom apartments",
+      "contracts": 783,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/majan/2-bedroom/"
+    },
+    {
+      "community": "Majan",
+      "segment": "3-bedroom apartments",
+      "contracts": 37,
+      "annualRent": 115000.0,
+      "url": "https://datadubai.ae/communities/majan/3-bedroom/"
+    },
+    {
+      "community": "Dubai Land Residence Complex",
+      "segment": "Studios",
+      "contracts": 1933,
+      "annualRent": 38000.0,
+      "url": "https://datadubai.ae/communities/dubai-land-residence-complex/studio/"
+    },
+    {
+      "community": "Dubai Land Residence Complex",
+      "segment": "1-bedroom apartments",
+      "contracts": 3478,
+      "annualRent": 51000.0,
+      "url": "https://datadubai.ae/communities/dubai-land-residence-complex/1-bedroom/"
+    },
+    {
+      "community": "Dubai Land Residence Complex",
+      "segment": "2-bedroom apartments",
+      "contracts": 1871,
+      "annualRent": 65000.0,
+      "url": "https://datadubai.ae/communities/dubai-land-residence-complex/2-bedroom/"
+    },
+    {
+      "community": "Dubai Land Residence Complex",
+      "segment": "3-bedroom apartments",
+      "contracts": 146,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/dubai-land-residence-complex/3-bedroom/"
+    },
+    {
+      "community": "Business Bay",
+      "segment": "Studios",
+      "contracts": 4374,
+      "annualRent": 64000.0,
+      "url": "https://datadubai.ae/communities/business-bay/studio/"
+    },
+    {
+      "community": "Business Bay",
+      "segment": "1-bedroom apartments",
+      "contracts": 7108,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/business-bay/1-bedroom/"
+    },
+    {
+      "community": "Business Bay",
+      "segment": "2-bedroom apartments",
+      "contracts": 3154,
+      "annualRent": 128000.0,
+      "url": "https://datadubai.ae/communities/business-bay/2-bedroom/"
+    },
+    {
+      "community": "Business Bay",
+      "segment": "3-bedroom apartments",
+      "contracts": 750,
+      "annualRent": 189000.0,
+      "url": "https://datadubai.ae/communities/business-bay/3-bedroom/"
+    },
+    {
+      "community": "Business Bay",
+      "segment": "4-bedroom apartments",
+      "contracts": 83,
+      "annualRent": 300000.0,
+      "url": "https://datadubai.ae/communities/business-bay/4-bedroom/"
+    },
+    {
+      "community": "Down Town Jabal Ali",
+      "segment": "Studios",
+      "contracts": 462,
+      "annualRent": 44259.3,
+      "url": "https://datadubai.ae/communities/down-town-jabal-ali/studio/"
+    },
+    {
+      "community": "Down Town Jabal Ali",
+      "segment": "1-bedroom apartments",
+      "contracts": 399,
+      "annualRent": 58000.0,
+      "url": "https://datadubai.ae/communities/down-town-jabal-ali/1-bedroom/"
+    },
+    {
+      "community": "Down Town Jabal Ali",
+      "segment": "2-bedroom apartments",
+      "contracts": 94,
+      "annualRent": 78375.0,
+      "url": "https://datadubai.ae/communities/down-town-jabal-ali/2-bedroom/"
+    },
+    {
+      "community": "Dubai Creek Harbour",
+      "segment": "1-bedroom apartments",
+      "contracts": 2511,
+      "annualRent": 95000.0,
+      "url": "https://datadubai.ae/communities/dubai-creek-harbour/1-bedroom/"
+    },
+    {
+      "community": "Dubai Creek Harbour",
+      "segment": "2-bedroom apartments",
+      "contracts": 2657,
+      "annualRent": 145000.0,
+      "url": "https://datadubai.ae/communities/dubai-creek-harbour/2-bedroom/"
+    },
+    {
+      "community": "Dubai Creek Harbour",
+      "segment": "3-bedroom apartments",
+      "contracts": 963,
+      "annualRent": 210000.0,
+      "url": "https://datadubai.ae/communities/dubai-creek-harbour/3-bedroom/"
+    },
+    {
+      "community": "Dubai Creek Harbour",
+      "segment": "4-bedroom apartments",
+      "contracts": 31,
+      "annualRent": 400000.0,
+      "url": "https://datadubai.ae/communities/dubai-creek-harbour/4-bedroom/"
+    },
+    {
+      "community": "Arjan",
+      "segment": "Studios",
+      "contracts": 4399,
+      "annualRent": 45000.0,
+      "url": "https://datadubai.ae/communities/arjan/studio/"
+    },
+    {
+      "community": "Arjan",
+      "segment": "1-bedroom apartments",
+      "contracts": 4892,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/arjan/1-bedroom/"
+    },
+    {
+      "community": "Arjan",
+      "segment": "2-bedroom apartments",
+      "contracts": 2412,
+      "annualRent": 93715.0,
+      "url": "https://datadubai.ae/communities/arjan/2-bedroom/"
+    },
+    {
+      "community": "Arjan",
+      "segment": "3-bedroom apartments",
+      "contracts": 201,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/arjan/3-bedroom/"
+    },
+    {
+      "community": "Motor City",
+      "segment": "Studios",
+      "contracts": 224,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/communities/motor-city/studio/"
+    },
+    {
+      "community": "Motor City",
+      "segment": "1-bedroom apartments",
+      "contracts": 881,
+      "annualRent": 72000.0,
+      "url": "https://datadubai.ae/communities/motor-city/1-bedroom/"
+    },
+    {
+      "community": "Motor City",
+      "segment": "2-bedroom apartments",
+      "contracts": 553,
+      "annualRent": 115000.0,
+      "url": "https://datadubai.ae/communities/motor-city/2-bedroom/"
+    },
+    {
+      "community": "Motor City",
+      "segment": "3-bedroom apartments",
+      "contracts": 204,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/communities/motor-city/3-bedroom/"
+    },
+    {
+      "community": "Motor City",
+      "segment": "4-bedroom apartments",
+      "contracts": 39,
+      "annualRent": 270000.0,
+      "url": "https://datadubai.ae/communities/motor-city/4-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Triangle",
+      "segment": "Studios",
+      "contracts": 1026,
+      "annualRent": 45000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-triangle/studio/"
+    },
+    {
+      "community": "Jumeirah Village Triangle",
+      "segment": "1-bedroom apartments",
+      "contracts": 1365,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-triangle/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Triangle",
+      "segment": "2-bedroom apartments",
+      "contracts": 484,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-triangle/2-bedroom/"
+    },
+    {
+      "community": "Jumeirah Village Triangle",
+      "segment": "3-bedroom apartments",
+      "contracts": 77,
+      "annualRent": 180000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-village-triangle/3-bedroom/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "Studios",
+      "contracts": 1265,
+      "annualRent": 40000.0,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/studio/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "1-bedroom apartments",
+      "contracts": 1680,
+      "annualRent": 52557.69,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/1-bedroom/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "2-bedroom apartments",
+      "contracts": 1020,
+      "annualRent": 79000.0,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/2-bedroom/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "3-bedroom apartments",
+      "contracts": 271,
+      "annualRent": 145000.0,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/3-bedroom/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "4-bedroom apartments",
+      "contracts": 228,
+      "annualRent": 190000.0,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/4-bedroom/"
+    },
+    {
+      "community": "Dubai South Residential District",
+      "segment": "5-bedroom apartments",
+      "contracts": 35,
+      "annualRent": 250000.0,
+      "url": "https://datadubai.ae/communities/dubai-south-residential-district/5-bedroom/"
+    },
+    {
+      "community": "City Of Arabia",
+      "segment": "Studios",
+      "contracts": 39,
+      "annualRent": 48000.0,
+      "url": "https://datadubai.ae/communities/city-of-arabia/studio/"
+    },
+    {
+      "community": "City Of Arabia",
+      "segment": "1-bedroom apartments",
+      "contracts": 64,
+      "annualRent": 65000.0,
+      "url": "https://datadubai.ae/communities/city-of-arabia/1-bedroom/"
+    },
+    {
+      "community": "International Media Production Zone",
+      "segment": "Studios",
+      "contracts": 3110,
+      "annualRent": 38000.0,
+      "url": "https://datadubai.ae/communities/international-media-production-zone/studio/"
+    },
+    {
+      "community": "International Media Production Zone",
+      "segment": "1-bedroom apartments",
+      "contracts": 2623,
+      "annualRent": 56500.0,
+      "url": "https://datadubai.ae/communities/international-media-production-zone/1-bedroom/"
+    },
+    {
+      "community": "International Media Production Zone",
+      "segment": "2-bedroom apartments",
+      "contracts": 926,
+      "annualRent": 78000.0,
+      "url": "https://datadubai.ae/communities/international-media-production-zone/2-bedroom/"
+    },
+    {
+      "community": "International Media Production Zone",
+      "segment": "3-bedroom apartments",
+      "contracts": 104,
+      "annualRent": 88750.0,
+      "url": "https://datadubai.ae/communities/international-media-production-zone/3-bedroom/"
+    },
+    {
+      "community": "Dubai Sports City",
+      "segment": "Studios",
+      "contracts": 3562,
+      "annualRent": 40000.0,
+      "url": "https://datadubai.ae/communities/dubai-sports-city/studio/"
+    },
+    {
+      "community": "Dubai Sports City",
+      "segment": "1-bedroom apartments",
+      "contracts": 3297,
+      "annualRent": 56000.0,
+      "url": "https://datadubai.ae/communities/dubai-sports-city/1-bedroom/"
+    },
+    {
+      "community": "Dubai Sports City",
+      "segment": "2-bedroom apartments",
+      "contracts": 1381,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/dubai-sports-city/2-bedroom/"
+    },
+    {
+      "community": "Dubai Sports City",
+      "segment": "3-bedroom apartments",
+      "contracts": 101,
+      "annualRent": 105000.0,
+      "url": "https://datadubai.ae/communities/dubai-sports-city/3-bedroom/"
+    },
+    {
+      "community": "Dubai Sports City",
+      "segment": "4-bedroom apartments",
+      "contracts": 122,
+      "annualRent": 260000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Dubai Investment Park First",
+      "segment": "Studios",
+      "contracts": 720,
+      "annualRent": 38000.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-first/studio/"
+    },
+    {
+      "community": "Dubai Investment Park First",
+      "segment": "1-bedroom apartments",
+      "contracts": 1293,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-first/1-bedroom/"
+    },
+    {
+      "community": "Dubai Investment Park First",
+      "segment": "2-bedroom apartments",
+      "contracts": 1198,
+      "annualRent": 76025.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-first/2-bedroom/"
+    },
+    {
+      "community": "Dubai Investment Park First",
+      "segment": "3-bedroom apartments",
+      "contracts": 185,
+      "annualRent": 160650.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-first/3-bedroom/"
+    },
+    {
+      "community": "Dubai Investment Park First",
+      "segment": "4-bedroom apartments",
+      "contracts": 80,
+      "annualRent": 330000.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-first/4-bedroom/"
+    },
+    {
+      "community": "Dubai Maritime City",
+      "segment": "1-bedroom apartments",
+      "contracts": 57,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/dubai-maritime-city/1-bedroom/"
+    },
+    {
+      "community": "Dubai Maritime City",
+      "segment": "2-bedroom apartments",
+      "contracts": 54,
+      "annualRent": 127500.0,
+      "url": "https://datadubai.ae/communities/dubai-maritime-city/2-bedroom/"
+    },
+    {
+      "community": "DownTown Dubai",
+      "segment": "Studios",
+      "contracts": 633,
+      "annualRent": 70000.0,
+      "url": "https://datadubai.ae/communities/downtown-dubai/studio/"
+    },
+    {
+      "community": "DownTown Dubai",
+      "segment": "1-bedroom apartments",
+      "contracts": 4117,
+      "annualRent": 110000.0,
+      "url": "https://datadubai.ae/communities/downtown-dubai/1-bedroom/"
+    },
+    {
+      "community": "DownTown Dubai",
+      "segment": "2-bedroom apartments",
+      "contracts": 3439,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/communities/downtown-dubai/2-bedroom/"
+    },
+    {
+      "community": "DownTown Dubai",
+      "segment": "3-bedroom apartments",
+      "contracts": 1007,
+      "annualRent": 290000.0,
+      "url": "https://datadubai.ae/communities/downtown-dubai/3-bedroom/"
+    },
+    {
+      "community": "DownTown Dubai",
+      "segment": "4-bedroom apartments",
+      "contracts": 66,
+      "annualRent": 1100000.0,
+      "url": "https://datadubai.ae/communities/downtown-dubai/4-bedroom/"
+    },
+    {
+      "community": "Al Furjan",
+      "segment": "Studios",
+      "contracts": 1505,
+      "annualRent": 46000.0,
+      "url": "https://datadubai.ae/communities/al-furjan/studio/"
+    },
+    {
+      "community": "Al Furjan",
+      "segment": "1-bedroom apartments",
+      "contracts": 2035,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/al-furjan/1-bedroom/"
+    },
+    {
+      "community": "Al Furjan",
+      "segment": "2-bedroom apartments",
+      "contracts": 1446,
+      "annualRent": 99000.0,
+      "url": "https://datadubai.ae/communities/al-furjan/2-bedroom/"
+    },
+    {
+      "community": "Al Furjan",
+      "segment": "3-bedroom apartments",
+      "contracts": 904,
+      "annualRent": 170000.0,
+      "url": "https://datadubai.ae/communities/al-furjan/3-bedroom/"
+    },
+    {
+      "community": "Al Furjan",
+      "segment": "4-bedroom apartments",
+      "contracts": 634,
+      "annualRent": 252000.0,
+      "url": "https://datadubai.ae/communities/al-furjan/4-bedroom/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "Studios",
+      "contracts": 1079,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/dubai-marina/studio/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "1-bedroom apartments",
+      "contracts": 6533,
+      "annualRent": 88000.0,
+      "url": "https://datadubai.ae/communities/dubai-marina/1-bedroom/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "2-bedroom apartments",
+      "contracts": 4853,
+      "annualRent": 136500.0,
+      "url": "https://datadubai.ae/communities/dubai-marina/2-bedroom/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "3-bedroom apartments",
+      "contracts": 1407,
+      "annualRent": 212230.7,
+      "url": "https://datadubai.ae/communities/dubai-marina/3-bedroom/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "4-bedroom apartments",
+      "contracts": 194,
+      "annualRent": 290000.0,
+      "url": "https://datadubai.ae/communities/dubai-marina/4-bedroom/"
+    },
+    {
+      "community": "Dubai Marina",
+      "segment": "5-bedroom apartments",
+      "contracts": 32,
+      "annualRent": 427500.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Meydan Racecourse Community",
+      "segment": "1-bedroom apartments",
+      "contracts": 982,
+      "annualRent": 77000.0,
+      "url": "https://datadubai.ae/communities/meydan-racecourse-community/1-bedroom/"
+    },
+    {
+      "community": "Meydan Racecourse Community",
+      "segment": "2-bedroom apartments",
+      "contracts": 732,
+      "annualRent": 121000.0,
+      "url": "https://datadubai.ae/communities/meydan-racecourse-community/2-bedroom/"
+    },
+    {
+      "community": "Meydan Racecourse Community",
+      "segment": "3-bedroom apartments",
+      "contracts": 99,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/meydan-racecourse-community/3-bedroom/"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "segment": "Studios",
+      "contracts": 106,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-estate/studio/"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "segment": "1-bedroom apartments",
+      "contracts": 2464,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-estate/1-bedroom/"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "segment": "2-bedroom apartments",
+      "contracts": 2100,
+      "annualRent": 140000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-estate/2-bedroom/"
+    },
+    {
+      "community": "Dubai Hills Estate",
+      "segment": "3-bedroom apartments",
+      "contracts": 467,
+      "annualRent": 245000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-estate/3-bedroom/"
+    },
+    {
+      "community": "Wasl Gate",
+      "segment": "1-bedroom apartments",
+      "contracts": 107,
+      "annualRent": 62000.0,
+      "url": "https://datadubai.ae/communities/wasl-gate/1-bedroom/"
+    },
+    {
+      "community": "Wasl Gate",
+      "segment": "2-bedroom apartments",
+      "contracts": 219,
+      "annualRent": 75000.0,
+      "url": "https://datadubai.ae/communities/wasl-gate/2-bedroom/"
+    },
+    {
+      "community": "Wasl Gate",
+      "segment": "3-bedroom apartments",
+      "contracts": 48,
+      "annualRent": 100000.0,
+      "url": "https://datadubai.ae/communities/wasl-gate/3-bedroom/"
+    },
+    {
+      "community": "TOWN SQUARE",
+      "segment": "Studios",
+      "contracts": 352,
+      "annualRent": 42000.0,
+      "url": "https://datadubai.ae/communities/town-square/studio/"
+    },
+    {
+      "community": "TOWN SQUARE",
+      "segment": "1-bedroom apartments",
+      "contracts": 1729,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/town-square/1-bedroom/"
+    },
+    {
+      "community": "TOWN SQUARE",
+      "segment": "2-bedroom apartments",
+      "contracts": 1719,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/town-square/2-bedroom/"
+    },
+    {
+      "community": "TOWN SQUARE",
+      "segment": "3-bedroom apartments",
+      "contracts": 1948,
+      "annualRent": 144000.0,
+      "url": "https://datadubai.ae/communities/town-square/3-bedroom/"
+    },
+    {
+      "community": "TOWN SQUARE",
+      "segment": "4-bedroom apartments",
+      "contracts": 470,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/communities/town-square/4-bedroom/"
+    },
+    {
+      "community": "DMCC Master Community",
+      "segment": "Studios",
+      "contracts": 1490,
+      "annualRent": 56000.0,
+      "url": "https://datadubai.ae/communities/dmcc-master-community/studio/"
+    },
+    {
+      "community": "DMCC Master Community",
+      "segment": "1-bedroom apartments",
+      "contracts": 3438,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/dmcc-master-community/1-bedroom/"
+    },
+    {
+      "community": "DMCC Master Community",
+      "segment": "2-bedroom apartments",
+      "contracts": 1882,
+      "annualRent": 120000.0,
+      "url": "https://datadubai.ae/communities/dmcc-master-community/2-bedroom/"
+    },
+    {
+      "community": "DMCC Master Community",
+      "segment": "3-bedroom apartments",
+      "contracts": 448,
+      "annualRent": 140000.0,
+      "url": "https://datadubai.ae/communities/dmcc-master-community/3-bedroom/"
+    },
+    {
+      "community": "Dubai Science Park",
+      "segment": "Studios",
+      "contracts": 460,
+      "annualRent": 46000.0,
+      "url": "https://datadubai.ae/communities/dubai-science-park/studio/"
+    },
+    {
+      "community": "Dubai Science Park",
+      "segment": "1-bedroom apartments",
+      "contracts": 633,
+      "annualRent": 69900.0,
+      "url": "https://datadubai.ae/communities/dubai-science-park/1-bedroom/"
+    },
+    {
+      "community": "Dubai Science Park",
+      "segment": "2-bedroom apartments",
+      "contracts": 336,
+      "annualRent": 110000.0,
+      "url": "https://datadubai.ae/communities/dubai-science-park/2-bedroom/"
+    },
+    {
+      "community": "International City Phase 1",
+      "segment": "Studios",
+      "contracts": 9825,
+      "annualRent": 30000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-1/studio/"
+    },
+    {
+      "community": "International City Phase 1",
+      "segment": "1-bedroom apartments",
+      "contracts": 9873,
+      "annualRent": 40150.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-1/1-bedroom/"
+    },
+    {
+      "community": "International City Phase 1",
+      "segment": "2-bedroom apartments",
+      "contracts": 2458,
+      "annualRent": 55000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-1/2-bedroom/"
+    },
+    {
+      "community": "International City Phase 1",
+      "segment": "3-bedroom apartments",
+      "contracts": 247,
+      "annualRent": 104000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-1/3-bedroom/"
+    },
+    {
+      "community": "Silicon Oasis",
+      "segment": "Studios",
+      "contracts": 3567,
+      "annualRent": 41000.0,
+      "url": "https://datadubai.ae/communities/silicon-oasis/studio/"
+    },
+    {
+      "community": "Silicon Oasis",
+      "segment": "1-bedroom apartments",
+      "contracts": 8097,
+      "annualRent": 55000.0,
+      "url": "https://datadubai.ae/communities/silicon-oasis/1-bedroom/"
+    },
+    {
+      "community": "Silicon Oasis",
+      "segment": "2-bedroom apartments",
+      "contracts": 2958,
+      "annualRent": 76475.0,
+      "url": "https://datadubai.ae/communities/silicon-oasis/2-bedroom/"
+    },
+    {
+      "community": "Silicon Oasis",
+      "segment": "3-bedroom apartments",
+      "contracts": 540,
+      "annualRent": 110725.0,
+      "url": "https://datadubai.ae/communities/silicon-oasis/3-bedroom/"
+    },
+    {
+      "community": "DAMAC HILLS",
+      "segment": "Studios",
+      "contracts": 1408,
+      "annualRent": 43941.02,
+      "url": "https://datadubai.ae/communities/damac-hills/studio/"
+    },
+    {
+      "community": "DAMAC HILLS",
+      "segment": "1-bedroom apartments",
+      "contracts": 1271,
+      "annualRent": 70000.0,
+      "url": "https://datadubai.ae/communities/damac-hills/1-bedroom/"
+    },
+    {
+      "community": "DAMAC HILLS",
+      "segment": "2-bedroom apartments",
+      "contracts": 319,
+      "annualRent": 117500.0,
+      "url": "https://datadubai.ae/communities/damac-hills/2-bedroom/"
+    },
+    {
+      "community": "DAMAC HILLS",
+      "segment": "3-bedroom apartments",
+      "contracts": 76,
+      "annualRent": 167500.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "International City Phase 3",
+      "segment": "Studios",
+      "contracts": 2888,
+      "annualRent": 38000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-3/studio/"
+    },
+    {
+      "community": "International City Phase 3",
+      "segment": "1-bedroom apartments",
+      "contracts": 5485,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-3/1-bedroom/"
+    },
+    {
+      "community": "International City Phase 3",
+      "segment": "2-bedroom apartments",
+      "contracts": 1066,
+      "annualRent": 62000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-3/2-bedroom/"
+    },
+    {
+      "community": "International City Phase 3",
+      "segment": "3-bedroom apartments",
+      "contracts": 61,
+      "annualRent": 86000.0,
+      "url": "https://datadubai.ae/communities/international-city-phase-3/3-bedroom/"
+    },
+    {
+      "community": "Dubai Studio City",
+      "segment": "Studios",
+      "contracts": 1002,
+      "annualRent": 46000.0,
+      "url": "https://datadubai.ae/communities/dubai-studio-city/studio/"
+    },
+    {
+      "community": "Dubai Studio City",
+      "segment": "1-bedroom apartments",
+      "contracts": 888,
+      "annualRent": 65000.0,
+      "url": "https://datadubai.ae/communities/dubai-studio-city/1-bedroom/"
+    },
+    {
+      "community": "Dubai Studio City",
+      "segment": "2-bedroom apartments",
+      "contracts": 295,
+      "annualRent": 88000.0,
+      "url": "https://datadubai.ae/communities/dubai-studio-city/2-bedroom/"
+    },
+    {
+      "community": "Dubai Studio City",
+      "segment": "3-bedroom apartments",
+      "contracts": 32,
+      "annualRent": 110000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Meydan One Community",
+      "segment": "Studios",
+      "contracts": 4194,
+      "annualRent": 48000.0,
+      "url": "https://datadubai.ae/communities/meydan-one-community/studio/"
+    },
+    {
+      "community": "Meydan One Community",
+      "segment": "1-bedroom apartments",
+      "contracts": 1686,
+      "annualRent": 72000.0,
+      "url": "https://datadubai.ae/communities/meydan-one-community/1-bedroom/"
+    },
+    {
+      "community": "Meydan One Community",
+      "segment": "2-bedroom apartments",
+      "contracts": 427,
+      "annualRent": 98000.0,
+      "url": "https://datadubai.ae/communities/meydan-one-community/2-bedroom/"
+    },
+    {
+      "community": "Meydan One Community",
+      "segment": "3-bedroom apartments",
+      "contracts": 138,
+      "annualRent": 130000.0,
+      "url": "https://datadubai.ae/communities/meydan-one-community/3-bedroom/"
+    },
+    {
+      "community": "Jumeirah Garden City",
+      "segment": "Studios",
+      "contracts": 341,
+      "annualRent": 58000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-garden-city/studio/"
+    },
+    {
+      "community": "Jumeirah Garden City",
+      "segment": "1-bedroom apartments",
+      "contracts": 1859,
+      "annualRent": 72000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-garden-city/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Garden City",
+      "segment": "2-bedroom apartments",
+      "contracts": 1468,
+      "annualRent": 93500.0,
+      "url": "https://datadubai.ae/communities/jumeirah-garden-city/2-bedroom/"
+    },
+    {
+      "community": "DAMAC HILLS 2",
+      "segment": "Studios",
+      "contracts": 216,
+      "annualRent": 36500.0,
+      "url": "https://datadubai.ae/communities/damac-hills-2/studio/"
+    },
+    {
+      "community": "DAMAC HILLS 2",
+      "segment": "1-bedroom apartments",
+      "contracts": 231,
+      "annualRent": 47500.0,
+      "url": "https://datadubai.ae/communities/damac-hills-2/1-bedroom/"
+    },
+    {
+      "community": "DAMAC HILLS 2",
+      "segment": "2-bedroom apartments",
+      "contracts": 35,
+      "annualRent": 67000.0,
+      "url": "https://datadubai.ae/communities/damac-hills-2/2-bedroom/"
+    },
+    {
+      "community": "SOBHA HARTLAND",
+      "segment": "Studios",
+      "contracts": 176,
+      "annualRent": 65000.0,
+      "url": "https://datadubai.ae/communities/sobha-hartland/studio/"
+    },
+    {
+      "community": "SOBHA HARTLAND",
+      "segment": "1-bedroom apartments",
+      "contracts": 2611,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/sobha-hartland/1-bedroom/"
+    },
+    {
+      "community": "SOBHA HARTLAND",
+      "segment": "2-bedroom apartments",
+      "contracts": 1374,
+      "annualRent": 140000.0,
+      "url": "https://datadubai.ae/communities/sobha-hartland/2-bedroom/"
+    },
+    {
+      "community": "SOBHA HARTLAND",
+      "segment": "3-bedroom apartments",
+      "contracts": 286,
+      "annualRent": 190000.0,
+      "url": "https://datadubai.ae/communities/sobha-hartland/3-bedroom/"
+    },
+    {
+      "community": "SOBHA HARTLAND",
+      "segment": "4-bedroom apartments",
+      "contracts": 103,
+      "annualRent": 269252.08,
+      "url": "https://datadubai.ae/communities/sobha-hartland/4-bedroom/"
+    },
+    {
+      "community": "Discovery Gardens",
+      "segment": "Studios",
+      "contracts": 6803,
+      "annualRent": 42000.0,
+      "url": "https://datadubai.ae/communities/discovery-gardens/studio/"
+    },
+    {
+      "community": "Discovery Gardens",
+      "segment": "1-bedroom apartments",
+      "contracts": 5791,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/discovery-gardens/1-bedroom/"
+    },
+    {
+      "community": "Discovery Gardens",
+      "segment": "2-bedroom apartments",
+      "contracts": 1579,
+      "annualRent": 76576.5,
+      "url": "https://datadubai.ae/communities/discovery-gardens/2-bedroom/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "Studios",
+      "contracts": 244,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/palm-jumeirah/studio/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "1-bedroom apartments",
+      "contracts": 1068,
+      "annualRent": 145000.0,
+      "url": "https://datadubai.ae/communities/palm-jumeirah/1-bedroom/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "2-bedroom apartments",
+      "contracts": 1636,
+      "annualRent": 200000.0,
+      "url": "https://datadubai.ae/communities/palm-jumeirah/2-bedroom/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "3-bedroom apartments",
+      "contracts": 759,
+      "annualRent": 290000.0,
+      "url": "https://datadubai.ae/communities/palm-jumeirah/3-bedroom/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "4-bedroom apartments",
+      "contracts": 82,
+      "annualRent": 612500.0,
+      "url": "https://datadubai.ae/communities/palm-jumeirah/4-bedroom/"
+    },
+    {
+      "community": "Palm Jumeirah",
+      "segment": "5-bedroom apartments",
+      "contracts": 110,
+      "annualRent": 1090000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Sama Al Jadaf",
+      "segment": "2-bedroom apartments",
+      "contracts": 66,
+      "annualRent": 110000.0,
+      "url": "https://datadubai.ae/communities/sama-al-jadaf/2-bedroom/"
+    },
+    {
+      "community": "Jumeirah Islands",
+      "segment": "1-bedroom apartments",
+      "contracts": 37,
+      "annualRent": 82000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-islands/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Islands",
+      "segment": "3-bedroom apartments",
+      "contracts": 57,
+      "annualRent": 225000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-islands/3-bedroom/"
+    },
+    {
+      "community": "Liwan1",
+      "segment": "Studios",
+      "contracts": 441,
+      "annualRent": 41000.0,
+      "url": "https://datadubai.ae/communities/liwan1/studio/"
+    },
+    {
+      "community": "Liwan1",
+      "segment": "1-bedroom apartments",
+      "contracts": 1825,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/communities/liwan1/1-bedroom/"
+    },
+    {
+      "community": "Liwan1",
+      "segment": "2-bedroom apartments",
+      "contracts": 842,
+      "annualRent": 72000.0,
+      "url": "https://datadubai.ae/communities/liwan1/2-bedroom/"
+    },
+    {
+      "community": "Liwan1",
+      "segment": "3-bedroom apartments",
+      "contracts": 64,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/liwan1/3-bedroom/"
+    },
+    {
+      "community": "Dubai Health Care City Phase 2",
+      "segment": "Studios",
+      "contracts": 720,
+      "annualRent": 53000.0,
+      "url": "https://datadubai.ae/communities/dubai-health-care-city-phase-2/studio/"
+    },
+    {
+      "community": "Dubai Health Care City Phase 2",
+      "segment": "1-bedroom apartments",
+      "contracts": 1215,
+      "annualRent": 74000.0,
+      "url": "https://datadubai.ae/communities/dubai-health-care-city-phase-2/1-bedroom/"
+    },
+    {
+      "community": "Dubai Health Care City Phase 2",
+      "segment": "2-bedroom apartments",
+      "contracts": 300,
+      "annualRent": 117500.0,
+      "url": "https://datadubai.ae/communities/dubai-health-care-city-phase-2/2-bedroom/"
+    },
+    {
+      "community": "Dubai Health Care City Phase 2",
+      "segment": "3-bedroom apartments",
+      "contracts": 101,
+      "annualRent": 140000.0,
+      "url": "https://datadubai.ae/communities/dubai-health-care-city-phase-2/3-bedroom/"
+    },
+    {
+      "community": "Sufouh Gardens",
+      "segment": "Studios",
+      "contracts": 99,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Sufouh Gardens",
+      "segment": "1-bedroom apartments",
+      "contracts": 148,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/sufouh-gardens/1-bedroom/"
+    },
+    {
+      "community": "Sufouh Gardens",
+      "segment": "2-bedroom apartments",
+      "contracts": 166,
+      "annualRent": 103312.5,
+      "url": "https://datadubai.ae/communities/sufouh-gardens/2-bedroom/"
+    },
+    {
+      "community": "Dubai Harbour",
+      "segment": "1-bedroom apartments",
+      "contracts": 713,
+      "annualRent": 130000.0,
+      "url": "https://datadubai.ae/communities/dubai-harbour/1-bedroom/"
+    },
+    {
+      "community": "Dubai Harbour",
+      "segment": "2-bedroom apartments",
+      "contracts": 617,
+      "annualRent": 205000.0,
+      "url": "https://datadubai.ae/communities/dubai-harbour/2-bedroom/"
+    },
+    {
+      "community": "Dubai Harbour",
+      "segment": "3-bedroom apartments",
+      "contracts": 183,
+      "annualRent": 350000.0,
+      "url": "https://datadubai.ae/communities/dubai-harbour/3-bedroom/"
+    },
+    {
+      "community": "City Walk",
+      "segment": "1-bedroom apartments",
+      "contracts": 449,
+      "annualRent": 140000.0,
+      "url": "https://datadubai.ae/communities/city-walk/1-bedroom/"
+    },
+    {
+      "community": "City Walk",
+      "segment": "2-bedroom apartments",
+      "contracts": 449,
+      "annualRent": 225000.0,
+      "url": "https://datadubai.ae/communities/city-walk/2-bedroom/"
+    },
+    {
+      "community": "City Walk",
+      "segment": "3-bedroom apartments",
+      "contracts": 216,
+      "annualRent": 315870.7,
+      "url": "https://datadubai.ae/communities/city-walk/3-bedroom/"
+    },
+    {
+      "community": "EXPO CITY",
+      "segment": "1-bedroom apartments",
+      "contracts": 555,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/expo-city/1-bedroom/"
+    },
+    {
+      "community": "EXPO CITY",
+      "segment": "2-bedroom apartments",
+      "contracts": 597,
+      "annualRent": 94000.0,
+      "url": "https://datadubai.ae/communities/expo-city/2-bedroom/"
+    },
+    {
+      "community": "EXPO CITY",
+      "segment": "3-bedroom apartments",
+      "contracts": 148,
+      "annualRent": 135000.0,
+      "url": "https://datadubai.ae/communities/expo-city/3-bedroom/"
+    },
+    {
+      "community": "The Valley",
+      "segment": "3-bedroom apartments",
+      "contracts": 667,
+      "annualRent": 135000.0,
+      "url": "https://datadubai.ae/communities/the-valley/3-bedroom/"
+    },
+    {
+      "community": "The Valley",
+      "segment": "4-bedroom apartments",
+      "contracts": 233,
+      "annualRent": 170000.0,
+      "url": "https://datadubai.ae/communities/the-valley/4-bedroom/"
+    },
+    {
+      "community": "Living Legends",
+      "segment": "Studios",
+      "contracts": 74,
+      "annualRent": 45000.0,
+      "url": "https://datadubai.ae/communities/living-legends/studio/"
+    },
+    {
+      "community": "Living Legends",
+      "segment": "1-bedroom apartments",
+      "contracts": 145,
+      "annualRent": 70000.0,
+      "url": "https://datadubai.ae/communities/living-legends/1-bedroom/"
+    },
+    {
+      "community": "Living Legends",
+      "segment": "2-bedroom apartments",
+      "contracts": 98,
+      "annualRent": 100000.0,
+      "url": "https://datadubai.ae/communities/living-legends/2-bedroom/"
+    },
+    {
+      "community": "Living Legends",
+      "segment": "3-bedroom apartments",
+      "contracts": 63,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/living-legends/3-bedroom/"
+    },
+    {
+      "community": "Living Legends",
+      "segment": "5-bedroom apartments",
+      "contracts": 39,
+      "annualRent": 225606.47,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Mohammed Bin Rashid AL Maktoum District 11",
+      "segment": "3-bedroom apartments",
+      "contracts": 58,
+      "annualRent": 155000.0,
+      "url": "https://datadubai.ae/communities/mohammed-bin-rashid-al-maktoum-district-11/3-bedroom/"
+    },
+    {
+      "community": "Mohammed Bin Rashid AL Maktoum District 11",
+      "segment": "4-bedroom apartments",
+      "contracts": 329,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/communities/mohammed-bin-rashid-al-maktoum-district-11/4-bedroom/"
+    },
+    {
+      "community": "Mina Rashid",
+      "segment": "1-bedroom apartments",
+      "contracts": 49,
+      "annualRent": 74000.0,
+      "url": "https://datadubai.ae/communities/mina-rashid/1-bedroom/"
+    },
+    {
+      "community": "Mina Rashid",
+      "segment": "2-bedroom apartments",
+      "contracts": 78,
+      "annualRent": 110000.0,
+      "url": "https://datadubai.ae/communities/mina-rashid/2-bedroom/"
+    },
+    {
+      "community": "Mudon",
+      "segment": "1-bedroom apartments",
+      "contracts": 50,
+      "annualRent": 64000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Mudon",
+      "segment": "2-bedroom apartments",
+      "contracts": 34,
+      "annualRent": 105000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Mudon",
+      "segment": "3-bedroom apartments",
+      "contracts": 785,
+      "annualRent": 180000.0,
+      "url": "https://datadubai.ae/communities/mudon/3-bedroom/"
+    },
+    {
+      "community": "Mudon",
+      "segment": "4-bedroom apartments",
+      "contracts": 416,
+      "annualRent": 230000.0,
+      "url": "https://datadubai.ae/communities/mudon/4-bedroom/"
+    },
+    {
+      "community": "Dubai Water Canal",
+      "segment": "1-bedroom apartments",
+      "contracts": 59,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/dubai-water-canal/1-bedroom/"
+    },
+    {
+      "community": "Dubai Water Canal",
+      "segment": "2-bedroom apartments",
+      "contracts": 215,
+      "annualRent": 210000.0,
+      "url": "https://datadubai.ae/communities/dubai-water-canal/2-bedroom/"
+    },
+    {
+      "community": "Dubai Water Canal",
+      "segment": "3-bedroom apartments",
+      "contracts": 37,
+      "annualRent": 320000.0,
+      "url": "https://datadubai.ae/communities/dubai-water-canal/3-bedroom/"
+    },
+    {
+      "community": "Jaddaf Waterfront",
+      "segment": "Studios",
+      "contracts": 185,
+      "annualRent": 57000.0,
+      "url": "https://datadubai.ae/communities/jaddaf-waterfront/studio/"
+    },
+    {
+      "community": "Jaddaf Waterfront",
+      "segment": "1-bedroom apartments",
+      "contracts": 501,
+      "annualRent": 70000.0,
+      "url": "https://datadubai.ae/communities/jaddaf-waterfront/1-bedroom/"
+    },
+    {
+      "community": "Jaddaf Waterfront",
+      "segment": "2-bedroom apartments",
+      "contracts": 542,
+      "annualRent": 95916.5,
+      "url": "https://datadubai.ae/communities/jaddaf-waterfront/2-bedroom/"
+    },
+    {
+      "community": "Jaddaf Waterfront",
+      "segment": "3-bedroom apartments",
+      "contracts": 166,
+      "annualRent": 158535.52,
+      "url": "https://datadubai.ae/communities/jaddaf-waterfront/3-bedroom/"
+    },
+    {
+      "community": "The Greens",
+      "segment": "Studios",
+      "contracts": 290,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/the-greens/studio/"
+    },
+    {
+      "community": "The Greens",
+      "segment": "1-bedroom apartments",
+      "contracts": 1749,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/communities/the-greens/1-bedroom/"
+    },
+    {
+      "community": "The Greens",
+      "segment": "2-bedroom apartments",
+      "contracts": 1119,
+      "annualRent": 147000.0,
+      "url": "https://datadubai.ae/communities/the-greens/2-bedroom/"
+    },
+    {
+      "community": "The Greens",
+      "segment": "3-bedroom apartments",
+      "contracts": 356,
+      "annualRent": 190000.0,
+      "url": "https://datadubai.ae/communities/the-greens/3-bedroom/"
+    },
+    {
+      "community": "Wasl 1",
+      "segment": "1-bedroom apartments",
+      "contracts": 235,
+      "annualRent": 100000.0,
+      "url": "https://datadubai.ae/communities/wasl-1/1-bedroom/"
+    },
+    {
+      "community": "Wasl 1",
+      "segment": "2-bedroom apartments",
+      "contracts": 355,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/wasl-1/2-bedroom/"
+    },
+    {
+      "community": "WARSAN FIRST DEVELOPMENT",
+      "segment": "Studios",
+      "contracts": 253,
+      "annualRent": 40000.0,
+      "url": "https://datadubai.ae/communities/warsan-first-development/studio/"
+    },
+    {
+      "community": "WARSAN FIRST DEVELOPMENT",
+      "segment": "1-bedroom apartments",
+      "contracts": 647,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/communities/warsan-first-development/1-bedroom/"
+    },
+    {
+      "community": "WARSAN FIRST DEVELOPMENT",
+      "segment": "2-bedroom apartments",
+      "contracts": 204,
+      "annualRent": 68000.0,
+      "url": "https://datadubai.ae/communities/warsan-first-development/2-bedroom/"
+    },
+    {
+      "community": "Jumeriah Beach Residence - JBR",
+      "segment": "Studios",
+      "contracts": 131,
+      "annualRent": 71773.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Jumeriah Beach Residence - JBR",
+      "segment": "1-bedroom apartments",
+      "contracts": 738,
+      "annualRent": 100000.0,
+      "url": "https://datadubai.ae/communities/jumeriah-beach-residence-jbr/1-bedroom/"
+    },
+    {
+      "community": "Jumeriah Beach Residence - JBR",
+      "segment": "2-bedroom apartments",
+      "contracts": 1172,
+      "annualRent": 129625.74,
+      "url": "https://datadubai.ae/communities/jumeriah-beach-residence-jbr/2-bedroom/"
+    },
+    {
+      "community": "Jumeriah Beach Residence - JBR",
+      "segment": "3-bedroom apartments",
+      "contracts": 763,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/communities/jumeriah-beach-residence-jbr/3-bedroom/"
+    },
+    {
+      "community": "Jumeriah Beach Residence - JBR",
+      "segment": "4-bedroom apartments",
+      "contracts": 152,
+      "annualRent": 264800.0,
+      "url": "https://datadubai.ae/communities/jumeriah-beach-residence-jbr/4-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches 3",
+      "segment": "3-bedroom apartments",
+      "contracts": 1052,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/arabian-ranches-3/3-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches 3",
+      "segment": "4-bedroom apartments",
+      "contracts": 669,
+      "annualRent": 225000.0,
+      "url": "https://datadubai.ae/communities/arabian-ranches-3/4-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches 3",
+      "segment": "5-bedroom apartments",
+      "contracts": 70,
+      "annualRent": 325000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Emirates Living",
+      "segment": "2-bedroom apartments",
+      "contracts": 834,
+      "annualRent": 150000.0,
+      "url": "https://datadubai.ae/communities/emirates-living/2-bedroom/"
+    },
+    {
+      "community": "Emirates Living",
+      "segment": "3-bedroom apartments",
+      "contracts": 970,
+      "annualRent": 230500.0,
+      "url": "https://datadubai.ae/communities/emirates-living/3-bedroom/"
+    },
+    {
+      "community": "TILAL AL GHAF",
+      "segment": "3-bedroom apartments",
+      "contracts": 499,
+      "annualRent": 195000.0,
+      "url": "https://datadubai.ae/communities/tilal-al-ghaf/3-bedroom/"
+    },
+    {
+      "community": "TILAL AL GHAF",
+      "segment": "4-bedroom apartments",
+      "contracts": 623,
+      "annualRent": 315000.0,
+      "url": "https://datadubai.ae/communities/tilal-al-ghaf/4-bedroom/"
+    },
+    {
+      "community": "TILAL AL GHAF",
+      "segment": "5-bedroom apartments",
+      "contracts": 140,
+      "annualRent": 647500.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Jumeirah Lakes Towers",
+      "segment": "Studios",
+      "contracts": 137,
+      "annualRent": 61500.0,
+      "url": "https://datadubai.ae/communities/jumeirah-lakes-towers/studio/"
+    },
+    {
+      "community": "Jumeirah Lakes Towers",
+      "segment": "1-bedroom apartments",
+      "contracts": 447,
+      "annualRent": 85000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-lakes-towers/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Lakes Towers",
+      "segment": "2-bedroom apartments",
+      "contracts": 257,
+      "annualRent": 120000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-lakes-towers/2-bedroom/"
+    },
+    {
+      "community": "Jumeirah Lakes Towers",
+      "segment": "3-bedroom apartments",
+      "contracts": 44,
+      "annualRent": 157987.5,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Barsha Heights",
+      "segment": "Studios",
+      "contracts": 445,
+      "annualRent": 60000.0,
+      "url": "https://datadubai.ae/communities/barsha-heights/studio/"
+    },
+    {
+      "community": "Barsha Heights",
+      "segment": "1-bedroom apartments",
+      "contracts": 2272,
+      "annualRent": 67000.0,
+      "url": "https://datadubai.ae/communities/barsha-heights/1-bedroom/"
+    },
+    {
+      "community": "Barsha Heights",
+      "segment": "2-bedroom apartments",
+      "contracts": 2269,
+      "annualRent": 88000.0,
+      "url": "https://datadubai.ae/communities/barsha-heights/2-bedroom/"
+    },
+    {
+      "community": "Barsha Heights",
+      "segment": "3-bedroom apartments",
+      "contracts": 279,
+      "annualRent": 124732.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "segment": "1-bedroom apartments",
+      "contracts": 129,
+      "annualRent": 85090.91,
+      "url": "https://datadubai.ae/communities/jumeirah-golf-estates/1-bedroom/"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "segment": "2-bedroom apartments",
+      "contracts": 172,
+      "annualRent": 126000.0,
+      "url": "https://datadubai.ae/communities/jumeirah-golf-estates/2-bedroom/"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "segment": "3-bedroom apartments",
+      "contracts": 164,
+      "annualRent": 269278.08,
+      "url": "https://datadubai.ae/communities/jumeirah-golf-estates/3-bedroom/"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "segment": "4-bedroom apartments",
+      "contracts": 108,
+      "annualRent": 470384.61,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Jumeirah Golf Estates",
+      "segment": "5-bedroom apartments",
+      "contracts": 109,
+      "annualRent": 850000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Al Barari",
+      "segment": "1-bedroom apartments",
+      "contracts": 54,
+      "annualRent": 163737.5,
+      "url": "https://datadubai.ae/communities/al-barari/1-bedroom/"
+    },
+    {
+      "community": "Al Barari",
+      "segment": "2-bedroom apartments",
+      "contracts": 58,
+      "annualRent": 352884.61,
+      "url": "https://datadubai.ae/communities/al-barari/2-bedroom/"
+    },
+    {
+      "community": "Al Barari",
+      "segment": "4-bedroom apartments",
+      "contracts": 105,
+      "annualRent": 490000.0,
+      "url": "https://datadubai.ae/communities/al-barari/4-bedroom/"
+    },
+    {
+      "community": "Al Barari",
+      "segment": "5-bedroom apartments",
+      "contracts": 46,
+      "annualRent": 900000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Dubai Investment Park Second",
+      "segment": "Studios",
+      "contracts": 1106,
+      "annualRent": 36226.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-second/studio/"
+    },
+    {
+      "community": "Dubai Investment Park Second",
+      "segment": "1-bedroom apartments",
+      "contracts": 980,
+      "annualRent": 50000.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-second/1-bedroom/"
+    },
+    {
+      "community": "Dubai Investment Park Second",
+      "segment": "2-bedroom apartments",
+      "contracts": 260,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/dubai-investment-park-second/2-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches - 1",
+      "segment": "2-bedroom apartments",
+      "contracts": 228,
+      "annualRent": 165000.0,
+      "url": "https://datadubai.ae/communities/arabian-ranches-1/2-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches - 1",
+      "segment": "3-bedroom apartments",
+      "contracts": 643,
+      "annualRent": 235620.0,
+      "url": "https://datadubai.ae/communities/arabian-ranches-1/3-bedroom/"
+    },
+    {
+      "community": "Nad Al Sheba Gardens",
+      "segment": "1-bedroom apartments",
+      "contracts": 120,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/nad-al-sheba-gardens/1-bedroom/"
+    },
+    {
+      "community": "Nad Al Sheba Gardens",
+      "segment": "2-bedroom apartments",
+      "contracts": 84,
+      "annualRent": 130000.0,
+      "url": "https://datadubai.ae/communities/nad-al-sheba-gardens/2-bedroom/"
+    },
+    {
+      "community": "Nad Al Sheba Gardens",
+      "segment": "3-bedroom apartments",
+      "contracts": 96,
+      "annualRent": 310000.0,
+      "url": "https://datadubai.ae/communities/nad-al-sheba-gardens/3-bedroom/"
+    },
+    {
+      "community": "Remraam",
+      "segment": "Studios",
+      "contracts": 274,
+      "annualRent": 40000.0,
+      "url": "https://datadubai.ae/communities/remraam/studio/"
+    },
+    {
+      "community": "Remraam",
+      "segment": "1-bedroom apartments",
+      "contracts": 1014,
+      "annualRent": 54211.5,
+      "url": "https://datadubai.ae/communities/remraam/1-bedroom/"
+    },
+    {
+      "community": "Remraam",
+      "segment": "2-bedroom apartments",
+      "contracts": 635,
+      "annualRent": 77000.0,
+      "url": "https://datadubai.ae/communities/remraam/2-bedroom/"
+    },
+    {
+      "community": "Remraam",
+      "segment": "3-bedroom apartments",
+      "contracts": 121,
+      "annualRent": 109581.0,
+      "url": "https://datadubai.ae/communities/remraam/3-bedroom/"
+    },
+    {
+      "community": "LA MER",
+      "segment": "1-bedroom apartments",
+      "contracts": 340,
+      "annualRent": 120000.0,
+      "url": "https://datadubai.ae/communities/la-mer/1-bedroom/"
+    },
+    {
+      "community": "LA MER",
+      "segment": "2-bedroom apartments",
+      "contracts": 284,
+      "annualRent": 195462.5,
+      "url": "https://datadubai.ae/communities/la-mer/2-bedroom/"
+    },
+    {
+      "community": "LA MER",
+      "segment": "3-bedroom apartments",
+      "contracts": 60,
+      "annualRent": 406288.0,
+      "url": "https://datadubai.ae/communities/la-mer/3-bedroom/"
+    },
+    {
+      "community": "Rukan",
+      "segment": "Studios",
+      "contracts": 146,
+      "annualRent": 40000.0,
+      "url": "https://datadubai.ae/communities/rukan/studio/"
+    },
+    {
+      "community": "Rukan",
+      "segment": "1-bedroom apartments",
+      "contracts": 566,
+      "annualRent": 66750.0,
+      "url": "https://datadubai.ae/communities/rukan/1-bedroom/"
+    },
+    {
+      "community": "Rukan",
+      "segment": "2-bedroom apartments",
+      "contracts": 207,
+      "annualRent": 105000.0,
+      "url": "https://datadubai.ae/communities/rukan/2-bedroom/"
+    },
+    {
+      "community": "Rukan",
+      "segment": "3-bedroom apartments",
+      "contracts": 47,
+      "annualRent": 130000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Site A",
+      "segment": "1-bedroom apartments",
+      "contracts": 92,
+      "annualRent": 95000.0,
+      "url": "https://datadubai.ae/communities/site-a/1-bedroom/"
+    },
+    {
+      "community": "Site A",
+      "segment": "2-bedroom apartments",
+      "contracts": 117,
+      "annualRent": 117180.0,
+      "url": "https://datadubai.ae/communities/site-a/2-bedroom/"
+    },
+    {
+      "community": "Site A",
+      "segment": "3-bedroom apartments",
+      "contracts": 62,
+      "annualRent": 160808.33,
+      "url": "https://datadubai.ae/communities/site-a/3-bedroom/"
+    },
+    {
+      "community": "Site A",
+      "segment": "4-bedroom apartments",
+      "contracts": 35,
+      "annualRent": 665000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Mohammed Bin Rashid AL Maktoum City -District -1 Community",
+      "segment": "1-bedroom apartments",
+      "contracts": 564,
+      "annualRent": 93000.0,
+      "url": "https://datadubai.ae/communities/mohammed-bin-rashid-al-maktoum-city-district-1-community/1-bedroom/"
+    },
+    {
+      "community": "Mohammed Bin Rashid AL Maktoum City -District -1 Community",
+      "segment": "2-bedroom apartments",
+      "contracts": 193,
+      "annualRent": 156160.43,
+      "url": "https://datadubai.ae/communities/mohammed-bin-rashid-al-maktoum-city-district-1-community/2-bedroom/"
+    },
+    {
+      "community": "Mohammed Bin Rashid AL Maktoum City -District -1 Community",
+      "segment": "3-bedroom apartments",
+      "contracts": 58,
+      "annualRent": 252500.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Jumeirah Park",
+      "segment": "4-bedroom apartments",
+      "contracts": 323,
+      "annualRent": 350000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7",
+      "segment": "Studios",
+      "contracts": 393,
+      "annualRent": 53000.0,
+      "url": "https://datadubai.ae/communities/hadaeq-sheikh-mohammed-bin-rashid-disrict-7/studio/"
+    },
+    {
+      "community": "HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7",
+      "segment": "1-bedroom apartments",
+      "contracts": 176,
+      "annualRent": 80000.0,
+      "url": "https://datadubai.ae/communities/hadaeq-sheikh-mohammed-bin-rashid-disrict-7/1-bedroom/"
+    },
+    {
+      "community": "HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7",
+      "segment": "2-bedroom apartments",
+      "contracts": 189,
+      "annualRent": 155000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7",
+      "segment": "3-bedroom apartments",
+      "contracts": 163,
+      "annualRent": 190000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Bluewaters Island",
+      "segment": "1-bedroom apartments",
+      "contracts": 64,
+      "annualRent": 270000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Bluewaters Island",
+      "segment": "2-bedroom apartments",
+      "contracts": 96,
+      "annualRent": 420000.0,
+      "url": "https://datadubai.ae/communities/bluewaters-island/2-bedroom/"
+    },
+    {
+      "community": "Bluewaters Island",
+      "segment": "3-bedroom apartments",
+      "contracts": 49,
+      "annualRent": 550000.0,
+      "url": "https://datadubai.ae/communities/bluewaters-island/3-bedroom/"
+    },
+    {
+      "community": "Arabian Ranches II",
+      "segment": "3-bedroom apartments",
+      "contracts": 341,
+      "annualRent": 180000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Arabian Ranches II",
+      "segment": "4-bedroom apartments",
+      "contracts": 333,
+      "annualRent": 290000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "800 Villas",
+      "segment": "2-bedroom apartments",
+      "contracts": 180,
+      "annualRent": 135000.0,
+      "url": "https://datadubai.ae/communities/800-villas/2-bedroom/"
+    },
+    {
+      "community": "800 Villas",
+      "segment": "3-bedroom apartments",
+      "contracts": 362,
+      "annualRent": 160000.0,
+      "url": "https://datadubai.ae/communities/800-villas/3-bedroom/"
+    },
+    {
+      "community": "Madinat Badr",
+      "segment": "1-bedroom apartments",
+      "contracts": 140,
+      "annualRent": 76720.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Madinat Badr",
+      "segment": "2-bedroom apartments",
+      "contracts": 154,
+      "annualRent": 117341.82,
+      "url": "https://datadubai.ae/communities/madinat-badr/2-bedroom/"
+    },
+    {
+      "community": "Madinat Badr",
+      "segment": "3-bedroom apartments",
+      "contracts": 32,
+      "annualRent": 175000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "THE SUSTAINABLE CITY",
+      "segment": "3-bedroom apartments",
+      "contracts": 66,
+      "annualRent": 255000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "THE SUSTAINABLE CITY",
+      "segment": "4-bedroom apartments",
+      "contracts": 67,
+      "annualRent": 270000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Al Aryam",
+      "segment": "3-bedroom apartments",
+      "contracts": 204,
+      "annualRent": 155000.0,
+      "url": "https://datadubai.ae/communities/al-aryam/3-bedroom/"
+    },
+    {
+      "community": "Al Aryam",
+      "segment": "4-bedroom apartments",
+      "contracts": 64,
+      "annualRent": 190000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 1",
+      "segment": "3-bedroom apartments",
+      "contracts": 88,
+      "annualRent": 232500.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 1",
+      "segment": "4-bedroom apartments",
+      "contracts": 177,
+      "annualRent": 260000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 1",
+      "segment": "5-bedroom apartments",
+      "contracts": 96,
+      "annualRent": 300000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Festival City",
+      "segment": "1-bedroom apartments",
+      "contracts": 128,
+      "annualRent": 97000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Festival City",
+      "segment": "2-bedroom apartments",
+      "contracts": 231,
+      "annualRent": 155000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Festival City",
+      "segment": "3-bedroom apartments",
+      "contracts": 159,
+      "annualRent": 204000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 3",
+      "segment": "3-bedroom apartments",
+      "contracts": 114,
+      "annualRent": 230000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 3",
+      "segment": "4-bedroom apartments",
+      "contracts": 160,
+      "annualRent": 275000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-maple-3/4-bedroom/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 2",
+      "segment": "3-bedroom apartments",
+      "contracts": 124,
+      "annualRent": 225000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 2",
+      "segment": "4-bedroom apartments",
+      "contracts": 160,
+      "annualRent": 260000.0,
+      "url": "https://datadubai.ae/communities/dubai-hills-maple-2/4-bedroom/"
+    },
+    {
+      "community": "DUBAI HILLS - MAPLE 2",
+      "segment": "5-bedroom apartments",
+      "contracts": 45,
+      "annualRent": 300000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Liwan2",
+      "segment": "1-bedroom apartments",
+      "contracts": 792,
+      "annualRent": 54256.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Liwan2",
+      "segment": "2-bedroom apartments",
+      "contracts": 314,
+      "annualRent": 75000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Uptown Mirdif",
+      "segment": "Studios",
+      "contracts": 65,
+      "annualRent": 46000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Uptown Mirdif",
+      "segment": "1-bedroom apartments",
+      "contracts": 68,
+      "annualRent": 65000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Uptown Mirdif",
+      "segment": "2-bedroom apartments",
+      "contracts": 80,
+      "annualRent": 90000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Uptown Mirdif",
+      "segment": "3-bedroom apartments",
+      "contracts": 74,
+      "annualRent": 131625.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Dubai Health Care City Phase 1",
+      "segment": "2-bedroom apartments",
+      "contracts": 58,
+      "annualRent": 100000.0,
+      "url": "https://datadubai.ae/sources/"
+    },
+    {
+      "community": "Al Waha Villas",
+      "segment": "2-bedroom apartments",
+      "contracts": 66,
+      "annualRent": 105000.0,
+      "url": "https://datadubai.ae/sources/"
+    }
+  ]
+}

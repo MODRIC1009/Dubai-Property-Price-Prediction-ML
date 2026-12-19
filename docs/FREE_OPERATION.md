@@ -15,6 +15,10 @@ No zero-cost deployment can promise unlimited traffic or permanent free provider
 
 ## Reproduce the free research
 
+The new categorical challenger beats its historical baseline, but that period was previously inspected. It still needs fresh evaluation. Run `python -m backend.challenger` after acquiring the pinned source, then `python -m backend.monitor`. The weekly public-runner workflow retains evidence artifacts for seven days and never promotes a model.
+
+The `/rentals` route refreshes a licensed public aggregate CSV on demand through a six-hour server cache. It validates licence, revision, schema, dates, sample counts and links, then falls back to an attributed snapshot on failure. There are no API keys or paid data dependencies. Details are in FLAGSHIP_ACCEPTANCE.md.
+
 ```
 python scripts/acquire_free_data.py
 python scripts/profile_free_data.py

@@ -2,6 +2,8 @@
 
 ## Public application
 
+Latest implementation, 19 December: the new challenger improves historical MAE by 5.86% but needs fresh forward evaluation and serving-contract review. Added 298 Dubai rental benchmark segments with validated six-hour request-triggered refresh, a weekly forward-monitor workflow, a public challenger audit, and mobile keyboard-navigation improvements. Verification now includes 21 TypeScript tests, 12 Python tests and a 42-page production build. The browser research model remains the earlier model; public valuations stay disabled. See [FLAGSHIP_ACCEPTANCE.md](FLAGSHIP_ACCEPTANCE.md) for the four requested requirements and remaining blockers. Earlier release history follows below.
+
 Update 19 December 2026: Vercel Hobby and Neon Free verified. Added a pinned, checksum-verified free DLD-derived snapshot (1,397,311 rows), apartment research benchmark (511,739 filtered rows), browser-side inference with Python parity checks, and 47 months of Dubai filtered sales aggregates. See RESEARCH.md and FREE_OPERATION.md. This remains a research platform: overall model MAE did not beat the baseline, so current valuations stay disabled.
 
 https://uae-property-atlas.vercel.app

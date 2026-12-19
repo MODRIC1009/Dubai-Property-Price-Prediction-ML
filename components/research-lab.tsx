@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { PageHeading } from "./ui";
 import model from "@/lib/generated/transaction-model.json";
+import challenger from "@/lib/generated/challenger-evaluation.json";
 import { researchEstimate, type PortableModel } from "@/lib/research";
 const currency = (n: number) =>
   new Intl.NumberFormat("en-AE", {
@@ -47,6 +48,32 @@ export function ResearchLab() {
         title="Inspect the evidence. Explore the model."
         description="A free, browser-run research model of Dubai registered apartment transactions. The dataset, evaluation and limitations are visible."
       />
+      <section className="notice" aria-label="Challenger model audit">
+        <h2>New challenger: stronger historical results</h2>
+        <p>
+          A separate categorical gradient-boosting model achieved AED{" "}
+          {Math.round(challenger.metrics.mae).toLocaleString()} mean absolute
+          error versus AED{" "}
+          {Math.round(challenger.metrics.baseline_mae).toLocaleString()} for its
+          baseline, with {(challenger.metrics.median_ape * 100).toFixed(1)}%
+          median percentage error across {challenger.test_n.toLocaleString()}{" "}
+          transactions. Its 90% interval covered{" "}
+          {(challenger.metrics.interval_coverage * 100).toFixed(1)}% of
+          observations.
+        </p>
+        <p>
+          <strong>Awaiting fresh forward evaluation.</strong> This historical
+          test period was already observed during earlier research. The
+          challenger is not the browser model below and is not approved for
+          valuations. A weekly workflow checks newly published outcomes after{" "}
+          {challenger.forwardHoldoutAfter}; it cannot approve a model
+          automatically.{" "}
+          <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/workflows/model-monitor.yml">
+            Inspect monitoring runs and reports
+          </a>
+          .
+        </p>
+      </section>
       <div className="notice">
         <p>
           <strong>Research only — not released for property valuation.</strong>{" "}
