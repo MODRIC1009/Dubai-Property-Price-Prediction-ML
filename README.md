@@ -1,106 +1,88 @@
-# 🏙️ Dubai Property Price Prediction using Machine Learning
+# UAE Property Atlas
 
-A machine learning project that predicts residential property prices in Dubai using structural and location-based features. The project demonstrates a complete end-to-end ML workflow — from data preprocessing and exploratory analysis to model training, evaluation, and deployment as an interactive web application — showing how ML can support real estate valuation, investment decisions, and pricing strategy in the UAE property market.
+A public real estate decision-support application for the UAE: community exploration, transparent comparisons, preference matching and ownership-cost scenarios, backed by an evidence-gated Python ML service.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Model-Random%20Forest-2E8B57" alt="Model">
-  <img src="https://img.shields.io/badge/R²%20Score-0.82-brightgreen" alt="R2 Score">
-  <img src="https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/status-complete-success" alt="Status">
-</p>
+**Status: functional public beta, not a completed current-market valuation service.** Current valuations and forecasts are deliberately unavailable until licensed recent data and segment-level evaluation justify release.
 
----
+## Working features
 
-## 📖 Overview
+- 26 curated community guides across all seven emirates, including Al Ain under Abu Dhabi.
+- Source-linked market dashboard with official RAK monthly sales aggregates, date filters, accessible data tables and explicit coverage gaps.
+- PostgreSQL/PostGIS catalogue and source registry, read-only application access and versioned fallback data.
+- Interactive OpenStreetMap map, Arabic/English name search, emirate and lifestyle filters.
+- Three-community comparisons and browser-local saved shortlists.
+- Explainable preference matching with optional straight-line proximity filters.
+- Mortgage amortisation, net operating yield, cash-on-cash return, break-even occupancy and rent-versus-buy wealth scenarios.
+- Scenario JSON export and print styles. Inputs are illustrative and editable, never implied current market rates.
+- Validated web APIs, optional FastAPI service, model freshness/rights/performance gates and explicit unavailable responses.
+- Reproducible historical training with temporal evaluation, conservative group purging, baselines, conformal intervals, segment reports and feature importance.
+- Free-data ML research lab: 511,739 filtered apartment transactions, chronological model comparison, separate calibration and held-out evaluation, and browser-side inference checked against Python.
+- Dubai monthly apartment sales aggregates for 47 complete months, with provenance and scope stated separately from the RAK official report.
 
-This project develops a machine learning model to predict residential property prices in Dubai, using structural and location-based features. It covers the full ML lifecycle — data preprocessing, exploratory data analysis, model training, evaluation, and deployment as an interactive web application — with the goal of demonstrating how machine learning can support real estate valuation, investment decisions, and pricing strategies in the UAE property market.
+## Free operation and current research
 
----
+Vercel Hobby and Neon Free were verified on 19 December 2026. No paid inference service, data subscription or custom domain is required. See [zero-cost operations](docs/FREE_OPERATION.md) for limits and reproduction commands. This is a personal non-commercial portfolio/research deployment.
 
-## 🗂️ Dataset
+The new Ridge benchmark has 12.35% median percentage error and 91.18% empirical coverage for its nominal 90% interval on 49,854 held-out transactions. Its MAE (AED 339,096) is slightly worse than the simple baseline (AED 338,178). It is published as research, not activated for current valuations. These metrics are from a different population and split than the original Bayut experiment; they are not a like-for-like improvement claim.
 
-- **Source:** Bayut property listings dataset
-- **Total records after cleaning:** 17,405 properties
+## Start
 
-**Key features used:**
-- Bedrooms
-- Bathrooms
-- Property area (sqft)
-- Property type
-- Location
+Node 24 and Python 3.14 were used for local verification.
 
-### Data Preparation
+```sh
+npm ci
+npm run dev
+python -m venv .venv
+# Activate the virtual environment, then:
+pip install -r backend/requirements.lock.txt
+python -m uvicorn backend.main:app --reload
+```
 
-- Removed missing and invalid values
-- Converted numeric columns to correct data types
-- Filtered unrealistic price and area outliers
-- Encoded categorical variables using one-hot encoding
+The website is at localhost:3000; FastAPI docs are at localhost:8000/docs. Copy `.env.example` to `.env.local` for the optional web-to-API connection. Keep model serving disabled until a release is reviewed.
 
----
+```sh
+npm run check
+npm run build
+python -m pytest backend/tests -q
+python -m backend.train --legacy data/raw/bayut_selling_properties.csv --output artifacts/research
+```
 
-## 🧠 Models Trained
+## Architecture
 
-Two regression models were evaluated:
+```mermaid
+flowchart LR
+    User --> Web[Next.js public app]
+    Web --> Directory[Versioned geographic directory]
+    Web --> Finance[Deterministic scenario engine]
+    Web --> API[FastAPI model service]
+    Source[Authorized source CSV] --> Validation[Validation and deduplication]
+    Validation --> Training[Temporal training and calibration]
+    Training --> Gate[Release review]
+    Gate --> API
+```
 
-1. Linear Regression
-2. Random Forest Regressor
+## Repository
 
-### 📊 Model Performance
+| Path | Responsibility |
+| --- | --- |
+| `app/`, `components/` | Public UI and web endpoints |
+| `lib/` | Geography, finance, ranking and validation contracts |
+| `backend/` | Python ingestion, training, serving and tests |
+| `database/` | PostGIS migrations for catalogue, sources, market series and future approved observations |
+| `docs/` | Source templates, operations and deployment instructions |
+| `reports/` | Original research plus new audit reports |
+| `notebooks/`, `model.pkl` | Preserved original experiment, not public inference |
 
-| Model               | Mean Absolute Error (MAE) | R² Score |
-|----------------------|------------------------------|-----------|
-| Linear Regression     | 954,396 AED                  | 0.62      |
-| **Random Forest**     | **456,522 AED**               | **0.82**  |
+## Original-model audit
 
-**Best model:** Random Forest Regressor — explains **82% of the variance** in property prices.
+The old model used an unverified building-area field as unit size, offered types absent from its training data, and evaluated a historical listing dataset using a random split with repeated observations. It is not a validated current-market model. The original raw listings end on 25 April 2024. New research excludes ambiguous area rather than guessing its units.
 
----
+See [operations](docs/OPERATIONS.md), [delivery status](docs/DELIVERY_STATUS.md), and the application's `/methodology` page for explicit scope and limitations. UI artwork is original CSS illustration, not property photography. Map attribution is retained.
 
-## 💡 Key Business Insights
+## Release boundaries
 
-- Bedroom count is the strongest price driver
-- Property area is the second most important factor
-- Premium locations significantly increase property value
-- Luxury property types such as penthouses command higher prices
-- Bathroom count also contributes to price variation
+No paid data was purchased, no data-access application was submitted, no original listings or models are included in the web deployment, and no unsupported prediction is presented as a current valuation. Data licences are source-specific; the original dataset's redistribution permission is unverified. Code publication does not grant rights to third-party data.
 
----
+## Author
 
-## 🌐 Web Application
-
-The project is deployed as an interactive **Streamlit** app where users can:
-
-- Select property type
-- Choose a location
-- Enter bedrooms, bathrooms, and area
-- Get an instant price prediction
-
----
-
-## 🛠️ Technologies Used
-
-- Python
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib, Seaborn
-
----
-
-## ✅ Project Outcome
-
-- Built a machine learning model with **R² = 0.82**
-- Performed full data cleaning and feature engineering
-- Compared multiple regression models
-- Deployed a real-time prediction web app
-
-This project demonstrates an end-to-end machine learning pipeline suitable for real estate analytics and pricing applications.
-
----
-
-## 👤 Author
-
-**Nihal Lopez**
-Aspiring Data Scientist
-
----
+Nihal Lopez. Original project documentation is preserved in [legacy/README_original.md](legacy/README_original.md).

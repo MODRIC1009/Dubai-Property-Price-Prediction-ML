@@ -1,0 +1,11 @@
+{
+  "name": "REPLACE with actual dataset and publisher",
+  "source_url": "REPLACE with exact download or API reference",
+  "license_url": null,
+  "reuse_approved": false,
+  "retrieved_at": null,
+  "target": "registered_sale_price",
+  "area_verified": false,
+  "group_id_definition": "Document stable property ID or conservative grouping; never use transaction ID as property identity",
+  "notes": "This is a template, not a declaration of access or rights. Keep sales and rents in separate datasets."
+}

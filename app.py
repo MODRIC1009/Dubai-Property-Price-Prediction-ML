@@ -1,59 +1,17 @@
+"""Internal research dashboard. Public application: npm run dev."""
+import json
+from pathlib import Path
 import streamlit as st
-import pandas as pd
-import joblib
 
-st.title("Dubai Property Price Predictor")
-
-# Load model and columns
-model = joblib.load("model.pkl")
-model_columns = joblib.load("model_columns.pkl")
-
-# User inputs
-bedrooms = st.number_input("Bedrooms", min_value=1, max_value=10, value=2)
-bathrooms = st.number_input("Bathrooms", min_value=1, max_value=10, value=2)
-area_sqft = st.number_input(
-    "Area (sqft)",
-    min_value=200,
-    max_value=10000,
-    value=1000,
-    step=50
-)
-
-property_type = st.selectbox(
-    "Property Type",
-    ["Apartment", "Villa", "Townhouse", "Penthouse"]
-)
-
-# Extract location names from model columns
-location_columns = [
-    col.replace("location_", "")
-    for col in model_columns
-    if col.startswith("location_")
-]
-
-location = st.selectbox(
-    "Location",
-    sorted(location_columns)
-)
-
-# Create base input with zeros
-input_data = pd.DataFrame(0, index=[0], columns=model_columns)
-
-# Set numeric features
-input_data["bedrooms"] = bedrooms
-input_data["bathrooms"] = bathrooms
-input_data["area_sqft"] = area_sqft
-
-# Set property type column
-prop_col = f"property_type_{property_type}"
-if prop_col in input_data.columns:
-    input_data[prop_col] = 1
-
-# Set location column
-loc_col = f"location_{location}"
-if loc_col in input_data.columns:
-    input_data[loc_col] = 1
-
-if st.button("Predict Price"):
-    prediction = model.predict(input_data)[0]
-    st.success(f"Estimated Property Price: AED {prediction:,.0f}")
+st.set_page_config(page_title="Property Atlas ? Research", layout="wide")
+st.title("UAE Property Atlas ? research dashboard")
+st.info("The public application is now the Next.js app. Run npm run dev, then open http://localhost:3000.")
+st.warning("The original model is archived. Its area semantics and current-market accuracy are not verified, so this dashboard does not produce valuations.")
+report=Path(__file__).parent / "reports" / "research_evaluation.json"
+if report.exists():
+    card=json.loads(report.read_text())
+    st.subheader("Historical asking-price experiment")
+    st.caption("Chronological evaluation with conservative address-group purging. Not approved for public serving.")
+    st.json(card)
+else:
+    st.info("Run python -m backend.train --legacy data/raw/bayut_selling_properties.csv to generate research artifacts.")

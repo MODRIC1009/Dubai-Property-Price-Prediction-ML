@@ -1,0 +1,20 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    ports: ["3000:3000"]
+    environment:
+      ATLAS_API_URL: http://api:8000
+      ATLAS_ENABLE_VALUATION: "false"
+    depends_on: [api]
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports: ["8000:8000"]
+    environment:
+      ATLAS_ENABLE_VALUATION: "false"
+      ATLAS_ALLOWED_ORIGINS: http://localhost:3000
+    volumes:
+      - ./artifacts:/app/artifacts:ro

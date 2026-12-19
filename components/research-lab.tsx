@@ -1,0 +1,256 @@
+"use client";
+import { useState } from "react";
+import { PageHeading } from "./ui";
+import model from "@/lib/generated/transaction-model.json";
+import { researchEstimate, type PortableModel } from "@/lib/research";
+const currency = (n: number) =>
+  new Intl.NumberFormat("en-AE", {
+    style: "currency",
+    currency: "AED",
+    maximumFractionDigits: 0,
+  }).format(n);
+const areas = Object.keys(model.areaMap).sort();
+export function ResearchLab() {
+  const [area, setArea] = useState(areas[0]),
+    [project, setProject] = useState(""),
+    [size, setSize] = useState(100),
+    [beds, setBeds] = useState(2),
+    [registration, setRegistration] = useState("Ready"),
+    [result, setResult] = useState<ReturnType<typeof researchEstimate> | null>(
+      null,
+    ),
+    [error, setError] = useState("");
+  const report = model.report,
+    metrics = report.metrics;
+  function calculate(e: React.FormEvent) {
+    e.preventDefault();
+    try {
+      setResult(
+        researchEstimate(model as PortableModel, {
+          area,
+          project,
+          areaSqm: size,
+          bedrooms: beds,
+          registration,
+        }),
+      );
+      setError("");
+    } catch (e) {
+      setResult(null);
+      setError((e as Error).message);
+    }
+  }
+  return (
+    <div className="page">
+      <PageHeading
+        eyebrow="REPRODUCIBLE MACHINE LEARNING"
+        title="Inspect the evidence. Explore the model."
+        description="A free, browser-run research model of Dubai registered apartment transactions. The dataset, evaluation and limitations are visible."
+      />
+      <div className="notice">
+        <p>
+          <strong>Research only — not released for property valuation.</strong>{" "}
+          This model did not beat the simple baseline on overall test MAE.
+          Outputs describe a fixed December 2026 snapshot, not today's sale
+          price. Do not use them to make an offer, obtain a loan or assess
+          investment suitability.
+        </p>
+      </div>
+      <div className="stat-strip">
+        <div>
+          <span>HELD-OUT TRANSACTIONS</span>
+          <strong>{report.audit.test.toLocaleString()}</strong>
+        </div>
+        <div>
+          <span>MEDIAN PERCENTAGE ERROR</span>
+          <strong>{(metrics.median_ape * 100).toFixed(2)}%</strong>
+        </div>
+        <div>
+          <span>90% INTERVAL COVERAGE</span>
+          <strong>{(metrics.interval_coverage * 100).toFixed(2)}%</strong>
+        </div>
+        <div>
+          <span>DATA THROUGH</span>
+          <strong className="stat-text">{report.dataThrough}</strong>
+        </div>
+      </div>
+      <section className="section two-col">
+        <article className="panel">
+          <h2>Experiment with the snapshot</h2>
+          <p className="muted">
+            Inputs stay in this browser. Cadastral area names may differ from
+            community marketing names. Registration area is measured in square
+            metres.
+          </p>
+          <form
+            onSubmit={calculate}
+            className="research-form"
+            onChange={() => setResult(null)}
+          >
+            <label>
+              Registered area
+              <select
+                value={area}
+                onChange={(e) => {
+                  setArea(e.target.value);
+                  setProject("");
+                }}
+              >
+                {areas.map((a) => (
+                  <option key={a}>{a}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Registered project (optional)
+              <select
+                value={project}
+                onChange={(e) => setProject(e.target.value)}
+              >
+                <option value="">Undisclosed / unknown project</option>
+                {Object.keys(model.projectMap)
+                  .filter((p) => p.startsWith(area + " | "))
+                  .sort()
+                  .map((p) => (
+                    <option value={p} key={p}>
+                      {p.slice(area.length + 3)}
+                    </option>
+                  ))}
+              </select>
+            </label>
+            <label>
+              Registration
+              <select
+                value={registration}
+                onChange={(e) => setRegistration(e.target.value)}
+              >
+                <option>Ready</option>
+                <option>Off-Plan</option>
+              </select>
+            </label>
+            <label>
+              Bedrooms
+              <select
+                value={beds}
+                onChange={(e) => setBeds(Number(e.target.value))}
+              >
+                {[0, 1, 2, 3, 4].map((b) => (
+                  <option key={b} value={b}>
+                    {b === 0 ? "Studio" : b}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Registered area · m²
+              <input
+                type="number"
+                min="20"
+                max="1000"
+                step="0.01"
+                required
+                value={size}
+                onChange={(e) => setSize(Number(e.target.value))}
+              />
+            </label>
+            <button className="button primary" type="submit">
+              Run research experiment
+            </button>
+          </form>
+          {error && <p role="alert">{error}</p>}
+          {result && (
+            <div className="notice" role="status">
+              <p>
+                <strong>
+                  Experimental snapshot output: {currency(result.estimate)}
+                </strong>
+                <br />
+                Nominal 90% interval: {currency(result.lower)}–
+                {currency(result.upper)}.<br />
+                Interval performance is measured across the held-out sample, not
+                guaranteed for this property. Missing project details reduce
+                specificity.
+              </p>
+            </div>
+          )}
+        </article>
+        <article className="panel">
+          <h2>How the experiment was evaluated</h2>
+          <ol className="prose-list">
+            <li>Training: January 2023–June 2025.</li>
+            <li>
+              Candidate selection: July–December 2025. Ridge beat histogram
+              gradient boosting on validation MAE.
+            </li>
+            <li>Refit selected candidate through December 2025.</li>
+            <li>Interval calibration: January–June 2026.</li>
+            <li>Untouched test: July–14 December 2026.</li>
+          </ol>
+          <p>
+            Area and project price-per-square-foot encodings use training data
+            only, with smoothing and leave-one-out training values. No
+            price-derived field from the prediction target enters inference.
+          </p>
+          <div className="research-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Test measure</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ridge MAE</td>
+                  <td>{currency(metrics.mae)}</td>
+                </tr>
+                <tr>
+                  <td>Area/registration/bedroom baseline MAE</td>
+                  <td>{currency(metrics.baseline_mae)}</td>
+                </tr>
+                <tr>
+                  <td>R²</td>
+                  <td>{metrics.r2.toFixed(3)}</td>
+                </tr>
+                <tr>
+                  <td>Predictions within 20%</td>
+                  <td>{(metrics.within_20_percent * 100).toFixed(1)}%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+      <section className="panel section">
+        <h2>Data provenance and limitations</h2>
+        <p>
+          {report.audit.inputRows.toLocaleString()} source rows;{" "}
+          {report.audit.retainedRows.toLocaleString()} retained after the
+          documented population filters. No synthetic transactions were added.
+        </p>
+        <ul className="prose-list">
+          {report.limitations.map((l) => (
+            <li key={l}>{l}</li>
+          ))}
+        </ul>
+        <p>
+          Dubai Real Estate Data (dubairealestatedata.com), based on Dubai Land
+          Department open data. Derived model and statistics; not affiliated
+          with or endorsed by DLD.
+        </p>
+        <a
+          className="text-link"
+          href={report.source + "/tree/" + report.revision}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Pinned source, data dictionary and Dubai Open Data Licence ↗
+        </a>
+        <p className="muted">
+          Model version: {report.version}. Model parameters are downloaded with
+          this page; no paid inference API is used.
+        </p>
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,911 @@
+{
+  "version": "dld-apartments-2026-12-18",
+  "source": "https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions",
+  "revision": "1d8e648348368bb4deef29c239db151243445a5c",
+  "sha256": "429460d17df7d29f07a88b8cf96f91ed84377fd8accb2cfa26918c6d6258f729",
+  "target": "registered apartment transaction amount",
+  "dataThrough": "2026-12-14",
+  "validationMAE": {
+    "ridge": 423101.59187494847,
+    "hist_gradient_boosting": 441606.99375428894
+  },
+  "selected": "ridge",
+  "audit": {
+    "inputRows": 1397311,
+    "retainedRows": 511739,
+    "training": 300797,
+    "validation": 94695,
+    "calibration": 66393,
+    "test": 49854
+  },
+  "metrics": {
+    "mae": 339095.9497480585,
+    "r2": 0.7196550454818622,
+    "median_ape": 0.12351470501865985,
+    "baseline_mae": 338178.47745748505,
+    "interval_coverage": 0.9118024631925221,
+    "median_relative_interval_width": 0.9609065096770805,
+    "within_20_percent": 0.6777389978737914
+  },
+  "segments": [
+    {
+      "area": "Al Barsha South Fifth",
+      "registration": "Off-Plan",
+      "n": 729,
+      "metrics": {
+        "mae": 169175.74890967787,
+        "r2": 0.5473308340942744,
+        "median_ape": 0.12724385544792702,
+        "baseline_mae": 174106.0127458045,
+        "interval_coverage": 0.9780521262002744,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8093278463648834
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "registration": "Off-Plan",
+      "n": 2172,
+      "metrics": {
+        "mae": 190525.31533458826,
+        "r2": 0.6567031277456591,
+        "median_ape": 0.1456410596872377,
+        "baseline_mae": 220493.37807915587,
+        "interval_coverage": 0.9719152854511971,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6348987108655617
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "registration": "Ready",
+      "n": 1938,
+      "metrics": {
+        "mae": 216295.1905615738,
+        "r2": 0.382474927686156,
+        "median_ape": 0.12478517307355544,
+        "baseline_mae": 236763.5858815157,
+        "interval_coverage": 0.8627450980392157,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6934984520123839
+      },
+      "passes": true
+    },
+    {
+      "area": "Al Barshaa South Second",
+      "registration": "Off-Plan",
+      "n": 354,
+      "metrics": {
+        "mae": 184685.68339850084,
+        "r2": 0.859469033520658,
+        "median_ape": 0.15823822886905714,
+        "baseline_mae": 152113.69560740978,
+        "interval_coverage": 0.9915254237288136,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.864406779661017
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Barshaa South Third",
+      "registration": "Off-Plan",
+      "n": 714,
+      "metrics": {
+        "mae": 120892.15453716315,
+        "r2": 0.7598079650452347,
+        "median_ape": 0.09108049528061328,
+        "baseline_mae": 207957.2780639992,
+        "interval_coverage": 0.9845938375350141,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8809523809523809
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Barshaa South Third",
+      "registration": "Ready",
+      "n": 491,
+      "metrics": {
+        "mae": 127344.46242744477,
+        "r2": 0.837658409500486,
+        "median_ape": 0.09391590761358207,
+        "baseline_mae": 234609.9218301342,
+        "interval_coverage": 0.9877800407331976,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8472505091649695
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah Fifth",
+      "registration": "Off-Plan",
+      "n": 1168,
+      "metrics": {
+        "mae": 62141.39425436064,
+        "r2": 0.94380393962567,
+        "median_ape": 0.04167153215479219,
+        "baseline_mae": 101223.99989029912,
+        "interval_coverage": 1.0,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9888698630136986
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah First",
+      "registration": "Off-Plan",
+      "n": 1254,
+      "metrics": {
+        "mae": 189451.9627327486,
+        "r2": 0.7745541734265003,
+        "median_ape": 0.13769679265560109,
+        "baseline_mae": 309010.5381760034,
+        "interval_coverage": 0.9864433811802232,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7033492822966507
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah Fourth",
+      "registration": "Off-Plan",
+      "n": 376,
+      "metrics": {
+        "mae": 127527.4106524327,
+        "r2": 0.8458294605371167,
+        "median_ape": 0.08817456022281019,
+        "baseline_mae": 165164.33224665668,
+        "interval_coverage": 0.973404255319149,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9281914893617021
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah Fourth",
+      "registration": "Ready",
+      "n": 441,
+      "metrics": {
+        "mae": 120093.34024625027,
+        "r2": 0.8127873922785329,
+        "median_ape": 0.10796341841707845,
+        "baseline_mae": 179891.66143451503,
+        "interval_coverage": 0.9750566893424036,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.764172335600907
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah Second",
+      "registration": "Off-Plan",
+      "n": 260,
+      "metrics": {
+        "mae": 78059.96575503421,
+        "r2": 0.8510198963601394,
+        "median_ape": 0.08665886674777037,
+        "baseline_mae": 93889.65615967495,
+        "interval_coverage": 1.0,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9307692307692308
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Hebiah Third",
+      "registration": "Off-Plan",
+      "n": 492,
+      "metrics": {
+        "mae": 102324.50781876728,
+        "r2": 0.8944080379106654,
+        "median_ape": 0.061561671994586564,
+        "baseline_mae": 130312.82749399573,
+        "interval_coverage": 1.0,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9613821138211383
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Jadaf",
+      "registration": "Off-Plan",
+      "n": 1477,
+      "metrics": {
+        "mae": 123315.6614431098,
+        "r2": 0.8267037549737989,
+        "median_ape": 0.07572145589674933,
+        "baseline_mae": 120943.47157930686,
+        "interval_coverage": 0.997291807718348,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9119837508463101
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Jadaf",
+      "registration": "Ready",
+      "n": 272,
+      "metrics": {
+        "mae": 267466.15817698033,
+        "r2": 0.8959046512992331,
+        "median_ape": 0.1667054951135048,
+        "baseline_mae": 437627.97043752146,
+        "interval_coverage": 0.9926470588235294,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.625
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Khairan First",
+      "registration": "Off-Plan",
+      "n": 734,
+      "metrics": {
+        "mae": 797736.1641284683,
+        "r2": 0.21828224609337532,
+        "median_ape": 0.2582876149776747,
+        "baseline_mae": 356016.117484083,
+        "interval_coverage": 0.9264305177111717,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.18664850136239783
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Khairan First",
+      "registration": "Ready",
+      "n": 440,
+      "metrics": {
+        "mae": 305666.75969860924,
+        "r2": 0.8275761927702843,
+        "median_ape": 0.07695236593743053,
+        "baseline_mae": 344239.1259597837,
+        "interval_coverage": 0.990909090909091,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8522727272727273
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Kifaf",
+      "registration": "Off-Plan",
+      "n": 227,
+      "metrics": {
+        "mae": 485047.5165853189,
+        "r2": 0.3268671431023459,
+        "median_ape": 0.17601375778372694,
+        "baseline_mae": 266235.3592999678,
+        "interval_coverage": 0.9955947136563876,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6607929515418502
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Merkadh",
+      "registration": "Off-Plan",
+      "n": 281,
+      "metrics": {
+        "mae": 218640.5599314126,
+        "r2": 0.9225229773934456,
+        "median_ape": 0.10803572992011466,
+        "baseline_mae": 361848.58059878025,
+        "interval_coverage": 0.9928825622775801,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7829181494661922
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Merkadh",
+      "registration": "Ready",
+      "n": 882,
+      "metrics": {
+        "mae": 209826.1732663521,
+        "r2": 0.8899876155671993,
+        "median_ape": 0.09673815399162596,
+        "baseline_mae": 213475.90246495674,
+        "interval_coverage": 0.9467120181405896,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7607709750566893
+      },
+      "passes": true
+    },
+    {
+      "area": "Al Satwa",
+      "registration": "Off-Plan",
+      "n": 207,
+      "metrics": {
+        "mae": 219775.28488556808,
+        "r2": 0.608760969240443,
+        "median_ape": 0.14172383591634402,
+        "baseline_mae": 197307.35983145237,
+        "interval_coverage": 0.9806763285024155,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6376811594202898
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Thanyah Fifth",
+      "registration": "Off-Plan",
+      "n": 652,
+      "metrics": {
+        "mae": 622429.4338585637,
+        "r2": 0.645686905344192,
+        "median_ape": 0.24115174784749127,
+        "baseline_mae": 520903.92156447325,
+        "interval_coverage": 0.9248466257668712,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.3343558282208589
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Thanyah Fifth",
+      "registration": "Ready",
+      "n": 331,
+      "metrics": {
+        "mae": 383372.0621244089,
+        "r2": 0.6114072863462161,
+        "median_ape": 0.13833285794092898,
+        "baseline_mae": 401123.0806484592,
+        "interval_coverage": 0.8429003021148036,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6132930513595166
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Thanyah Third",
+      "registration": "Ready",
+      "n": 207,
+      "metrics": {
+        "mae": 350478.6173207122,
+        "r2": 0.754366627420544,
+        "median_ape": 0.1092625575068071,
+        "baseline_mae": 458066.9101278273,
+        "interval_coverage": 0.961352657004831,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7246376811594203
+      },
+      "passes": true
+    },
+    {
+      "area": "Al Warsan First",
+      "registration": "Off-Plan",
+      "n": 230,
+      "metrics": {
+        "mae": 147048.36538084928,
+        "r2": -0.0809696113991567,
+        "median_ape": 0.1331385538378213,
+        "baseline_mae": 93792.26829304031,
+        "interval_coverage": 0.9956521739130435,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7478260869565218
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Warsan First",
+      "registration": "Ready",
+      "n": 544,
+      "metrics": {
+        "mae": 398477.22041540034,
+        "r2": -2.2104832521685136,
+        "median_ape": 0.9899778380474685,
+        "baseline_mae": 104845.85100300434,
+        "interval_coverage": 0.2536764705882353,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.0974264705882353
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Yelayiss 2",
+      "registration": "Off-Plan",
+      "n": 239,
+      "metrics": {
+        "mae": 131059.25048935266,
+        "r2": 0.8303066524846393,
+        "median_ape": 0.061604929459604635,
+        "baseline_mae": 330020.0681388232,
+        "interval_coverage": 0.9916317991631799,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.9079497907949791
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Yelayiss 2",
+      "registration": "Ready",
+      "n": 311,
+      "metrics": {
+        "mae": 203601.08955994272,
+        "r2": 0.7304360965513138,
+        "median_ape": 0.15877639274722108,
+        "baseline_mae": 234161.07527286437,
+        "interval_coverage": 0.9871382636655949,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6977491961414791
+      },
+      "passes": false
+    },
+    {
+      "area": "Al Yufrah 1",
+      "registration": "Off-Plan",
+      "n": 386,
+      "metrics": {
+        "mae": 30217.23452299891,
+        "r2": 0.9822614940487785,
+        "median_ape": 0.020045380790277637,
+        "baseline_mae": 163448.88084382212,
+        "interval_coverage": 1.0,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 1.0
+      },
+      "passes": false
+    },
+    {
+      "area": "Bukadra",
+      "registration": "Off-Plan",
+      "n": 663,
+      "metrics": {
+        "mae": 364530.8498875646,
+        "r2": 0.745793554414708,
+        "median_ape": 0.14905963858568771,
+        "baseline_mae": 237609.47419596766,
+        "interval_coverage": 0.9969834087481146,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6485671191553545
+      },
+      "passes": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "registration": "Ready",
+      "n": 669,
+      "metrics": {
+        "mae": 753156.3574488708,
+        "r2": 0.8042136866909675,
+        "median_ape": 0.15880775855391693,
+        "baseline_mae": 910836.4105926768,
+        "interval_coverage": 0.9252615844544095,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5769805680119582
+      },
+      "passes": true
+    },
+    {
+      "area": "Business Bay",
+      "registration": "Off-Plan",
+      "n": 592,
+      "metrics": {
+        "mae": 1203892.2229505347,
+        "r2": 0.6879607424205736,
+        "median_ape": 0.19882302623387488,
+        "baseline_mae": 1235364.8751931635,
+        "interval_coverage": 0.9324324324324325,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5050675675675675
+      },
+      "passes": true
+    },
+    {
+      "area": "Business Bay",
+      "registration": "Ready",
+      "n": 1138,
+      "metrics": {
+        "mae": 363672.44779684936,
+        "r2": 0.7676976475354257,
+        "median_ape": 0.1546439170091195,
+        "baseline_mae": 517382.22984529025,
+        "interval_coverage": 0.9595782073813708,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6221441124780316
+      },
+      "passes": true
+    },
+    {
+      "area": "Dubai Investment Park First",
+      "registration": "Off-Plan",
+      "n": 650,
+      "metrics": {
+        "mae": 513252.5141598093,
+        "r2": -4.722660595847415,
+        "median_ape": 0.664380356965651,
+        "baseline_mae": 233877.76863909254,
+        "interval_coverage": 0.4723076923076923,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.11692307692307692
+      },
+      "passes": false
+    },
+    {
+      "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+      "registration": "Off-Plan",
+      "n": 242,
+      "metrics": {
+        "mae": 395278.0234415902,
+        "r2": 0.8308319344712538,
+        "median_ape": 0.14153696791790665,
+        "baseline_mae": 295389.5808168822,
+        "interval_coverage": 0.9917355371900827,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7396694214876033
+      },
+      "passes": false
+    },
+    {
+      "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+      "registration": "Ready",
+      "n": 512,
+      "metrics": {
+        "mae": 308463.4111744318,
+        "r2": 0.8241602397683883,
+        "median_ape": 0.09586025732288811,
+        "baseline_mae": 358352.0323697997,
+        "interval_coverage": 0.94921875,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.826171875
+      },
+      "passes": true
+    },
+    {
+      "area": "Jabal Ali First",
+      "registration": "Off-Plan",
+      "n": 1354,
+      "metrics": {
+        "mae": 281758.59020724415,
+        "r2": 0.6628103118694461,
+        "median_ape": 0.07136401570814803,
+        "baseline_mae": 729352.0430484413,
+        "interval_coverage": 0.8508124076809453,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7909896602658789
+      },
+      "passes": true
+    },
+    {
+      "area": "Jabal Ali First",
+      "registration": "Ready",
+      "n": 709,
+      "metrics": {
+        "mae": 471093.63584904047,
+        "r2": -0.48136912668224596,
+        "median_ape": 0.5944385891058653,
+        "baseline_mae": 191732.80377228203,
+        "interval_coverage": 0.49506346967559944,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.29055007052186177
+      },
+      "passes": false
+    },
+    {
+      "area": "Jabal Ali Industrial Second",
+      "registration": "Off-Plan",
+      "n": 2380,
+      "metrics": {
+        "mae": 94220.91541533034,
+        "r2": 0.8054434828539501,
+        "median_ape": 0.06047945394060152,
+        "baseline_mae": 155222.59907946948,
+        "interval_coverage": 0.9810924369747899,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8621848739495799
+      },
+      "passes": false
+    },
+    {
+      "area": "Madinat Al Mataar",
+      "registration": "Off-Plan",
+      "n": 5927,
+      "metrics": {
+        "mae": 117606.01070374748,
+        "r2": 0.8744967509464414,
+        "median_ape": 0.07979021442609309,
+        "baseline_mae": 130083.91000018166,
+        "interval_coverage": 0.9848152522355323,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8272313143242788
+      },
+      "passes": false
+    },
+    {
+      "area": "Madinat Al Mataar",
+      "registration": "Ready",
+      "n": 259,
+      "metrics": {
+        "mae": 265855.8081828096,
+        "r2": 0.32376293598446615,
+        "median_ape": 0.2012811114018226,
+        "baseline_mae": 177644.85069920594,
+        "interval_coverage": 0.8262548262548263,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.4980694980694981
+      },
+      "passes": false
+    },
+    {
+      "area": "Madinat Dubai Almelaheyah",
+      "registration": "Off-Plan",
+      "n": 842,
+      "metrics": {
+        "mae": 688518.731768997,
+        "r2": 0.4114900869510827,
+        "median_ape": 0.25751519506967246,
+        "baseline_mae": 585534.8607595246,
+        "interval_coverage": 0.8467933491686461,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.40380047505938244
+      },
+      "passes": false
+    },
+    {
+      "area": "Marsa Dubai",
+      "registration": "Ready",
+      "n": 1128,
+      "metrics": {
+        "mae": 772548.9128956958,
+        "r2": 0.7645248600792871,
+        "median_ape": 0.21010157554514722,
+        "baseline_mae": 1142883.8934744517,
+        "interval_coverage": 0.7969858156028369,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.48138297872340424
+      },
+      "passes": false
+    },
+    {
+      "area": "Me'Aisem First",
+      "registration": "Off-Plan",
+      "n": 725,
+      "metrics": {
+        "mae": 145583.6683707418,
+        "r2": 0.7334084233234232,
+        "median_ape": 0.1095871527233793,
+        "baseline_mae": 113411.43054455724,
+        "interval_coverage": 0.9903448275862069,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7737931034482759
+      },
+      "passes": false
+    },
+    {
+      "area": "Me'Aisem First",
+      "registration": "Ready",
+      "n": 387,
+      "metrics": {
+        "mae": 149162.14067598796,
+        "r2": 0.7723475169310532,
+        "median_ape": 0.13907674981712825,
+        "baseline_mae": 220789.03017237046,
+        "interval_coverage": 0.958656330749354,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.7054263565891473
+      },
+      "passes": true
+    },
+    {
+      "area": "Nad Al Shiba First",
+      "registration": "Off-Plan",
+      "n": 626,
+      "metrics": {
+        "mae": 851298.9584156655,
+        "r2": 0.07078069752055116,
+        "median_ape": 0.4596905305119585,
+        "baseline_mae": 933893.0294908519,
+        "interval_coverage": 0.1501597444089457,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.12300319488817892
+      },
+      "passes": false
+    },
+    {
+      "area": "Nadd Hessa",
+      "registration": "Ready",
+      "n": 441,
+      "metrics": {
+        "mae": 222356.8041137279,
+        "r2": 0.4094493656303241,
+        "median_ape": 0.18757149443306811,
+        "baseline_mae": 207439.45562954916,
+        "interval_coverage": 0.891156462585034,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5419501133786848
+      },
+      "passes": false
+    },
+    {
+      "area": "Palm Deira",
+      "registration": "Off-Plan",
+      "n": 671,
+      "metrics": {
+        "mae": 805624.7442605493,
+        "r2": 0.43804206774414556,
+        "median_ape": 0.18096558333436752,
+        "baseline_mae": 718960.3748281213,
+        "interval_coverage": 0.7690014903129657,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5514157973174366
+      },
+      "passes": false
+    },
+    {
+      "area": "Palm Jabal Ali",
+      "registration": "Off-Plan",
+      "n": 212,
+      "metrics": {
+        "mae": 2400458.3915206157,
+        "r2": 0.036090005915296874,
+        "median_ape": 0.443233334560314,
+        "baseline_mae": 175457.53060593223,
+        "interval_coverage": 0.0,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.0
+      },
+      "passes": false
+    },
+    {
+      "area": "Palm Jumeirah",
+      "registration": "Ready",
+      "n": 259,
+      "metrics": {
+        "mae": 1690192.0092432646,
+        "r2": 0.7237360975761407,
+        "median_ape": 0.1892956851572117,
+        "baseline_mae": 2473347.510161863,
+        "interval_coverage": 0.8725868725868726,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.528957528957529
+      },
+      "passes": true
+    },
+    {
+      "area": "Saih Shuaib 2",
+      "registration": "Off-Plan",
+      "n": 378,
+      "metrics": {
+        "mae": 163175.30024946114,
+        "r2": 0.10582500895465907,
+        "median_ape": 0.19403260521872454,
+        "baseline_mae": 85359.82989194717,
+        "interval_coverage": 0.9338624338624338,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5185185185185185
+      },
+      "passes": false
+    },
+    {
+      "area": "Wadi Al Safa 2",
+      "registration": "Ready",
+      "n": 316,
+      "metrics": {
+        "mae": 413988.63442578394,
+        "r2": -0.8875563161195517,
+        "median_ape": 0.5063888513948881,
+        "baseline_mae": 238922.92992089372,
+        "interval_coverage": 0.9082278481012658,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.17088607594936708
+      },
+      "passes": false
+    },
+    {
+      "area": "Wadi Al Safa 3",
+      "registration": "Off-Plan",
+      "n": 1940,
+      "metrics": {
+        "mae": 220561.93577937162,
+        "r2": 0.7214885217673609,
+        "median_ape": 0.1929219694732,
+        "baseline_mae": 204804.16432371768,
+        "interval_coverage": 0.9608247422680413,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5283505154639175
+      },
+      "passes": false
+    },
+    {
+      "area": "Wadi Al Safa 3",
+      "registration": "Ready",
+      "n": 315,
+      "metrics": {
+        "mae": 280396.74188234785,
+        "r2": 0.753899679824776,
+        "median_ape": 0.13199614358180167,
+        "baseline_mae": 406708.7323636033,
+        "interval_coverage": 0.9206349206349206,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6222222222222222
+      },
+      "passes": true
+    },
+    {
+      "area": "Wadi Al Safa 4",
+      "registration": "Off-Plan",
+      "n": 2207,
+      "metrics": {
+        "mae": 120998.5920907475,
+        "r2": 0.9206739527660971,
+        "median_ape": 0.11153424883905606,
+        "baseline_mae": 140740.72297086054,
+        "interval_coverage": 0.9981875849569551,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.8536474852741278
+      },
+      "passes": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "registration": "Off-Plan",
+      "n": 1874,
+      "metrics": {
+        "mae": 173022.93655885805,
+        "r2": 0.728364538867497,
+        "median_ape": 0.11570540466266856,
+        "baseline_mae": 153083.78698568098,
+        "interval_coverage": 0.9711846318036286,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.6931696905016008
+      },
+      "passes": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "registration": "Ready",
+      "n": 254,
+      "metrics": {
+        "mae": 187856.63291354373,
+        "r2": -0.5093608306362538,
+        "median_ape": 0.18033171953355748,
+        "baseline_mae": 137254.2890705237,
+        "interval_coverage": 0.905511811023622,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.5748031496062992
+      },
+      "passes": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "registration": "Off-Plan",
+      "n": 501,
+      "metrics": {
+        "mae": 210441.98883043215,
+        "r2": -0.17880385171893343,
+        "median_ape": 0.2065614851194788,
+        "baseline_mae": 188973.37385269612,
+        "interval_coverage": 0.9221556886227545,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.4930139720558882
+      },
+      "passes": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "registration": "Ready",
+      "n": 225,
+      "metrics": {
+        "mae": 299174.976233194,
+        "r2": -1.192524181010922,
+        "median_ape": 0.5082766417589616,
+        "baseline_mae": 118364.33947624291,
+        "interval_coverage": 0.5422222222222223,
+        "median_relative_interval_width": 0.9609065096770805,
+        "within_20_percent": 0.3288888888888889
+      },
+      "passes": false
+    }
+  ],
+  "limitations": [
+    "Third-party mirror of DLD records; not a direct government feed.",
+    "No verified unit identity: a unit may transact in multiple periods. Temporal evaluation is not a property-disjoint test.",
+    "No bathrooms, condition, floor, view or service-charge features.",
+    "Registered procedure area is not independently surveyed interior area.",
+    "2026 snapshot; future market shifts can invalidate calibration.",
+    "Population restricted to residential Flat/Unit records with 0-4 bedrooms and 20-1000 square metres.",
+    "Model selection uses 2025 validation only; 2026 calibration and test periods are not used to select a candidate."
+  ]
+}
