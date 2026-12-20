@@ -3,6 +3,7 @@ import { useState } from "react";
 import { PageHeading } from "./ui";
 import model from "@/lib/generated/transaction-model.json";
 import challenger from "@/lib/generated/challenger-evaluation.json";
+import rentalStudy from "@/lib/generated/rental-feasibility.json";
 import { researchEstimate, type PortableModel } from "@/lib/research";
 const currency = (n: number) =>
   new Intl.NumberFormat("en-AE", {
@@ -70,6 +71,31 @@ export function ResearchLab() {
           automatically.{" "}
           <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/workflows/model-monitor.yml">
             Inspect monitoring runs and reports
+          </a>
+          .
+        </p>
+      </section>
+      <section className="notice" aria-label="Rental model feasibility audit">
+        <h2>Rental model: measured, not ready for release</h2>
+        <p>
+          The free 500-contract sample from{" "}
+          <a href={rentalStudy.source}>Happy Endpoint</a> yielded{" "}
+          {rentalStudy.counts.eligible} eligible residential records:{" "}
+          {rentalStudy.counts.training} for training,{" "}
+          {rentalStudy.counts.calibration} for calibration and{" "}
+          {rentalStudy.counts.test} for testing. The target is annualized
+          contractual rent, not an asking rent.
+        </p>
+        <p>
+          Model error was AED{" "}
+          {Math.round(rentalStudy.metrics.mae).toLocaleString()} versus AED{" "}
+          {Math.round(rentalStudy.metrics.baseline_mae).toLocaleString()} for
+          the baseline. The experiment fails the baseline comparison, minimum
+          test size and interval-width requirements.{" "}
+          <strong>No rental predictions are enabled.</strong> Source licence: CC
+          BY 4.0; credit Happy Endpoint.{" "}
+          <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/blob/main/reports/rental_feasibility.json">
+            Read the full evaluation
           </a>
           .
         </p>
