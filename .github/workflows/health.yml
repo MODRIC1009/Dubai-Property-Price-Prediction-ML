@@ -21,3 +21,15 @@ jobs:
         env:
           ATLAS_SMOKE_URL: https://uae-property-atlas.vercel.app
           ATLAS_REQUIRE_DATABASE: 'true'
+      - name: Verify API availability and model evidence
+        if: always()
+        run: node scripts/check-api-health.mjs
+        env:
+          ATLAS_EXPECT_MODEL: unavailable
+      - name: Preserve health evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: api-health
+          path: .local/api-health.json
+          retention-days: 7

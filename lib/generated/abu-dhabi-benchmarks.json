@@ -1,0 +1,334 @@
+{
+  "source": "EstateIQ (estateiq.ae), registered sales from ADREC",
+  "sourceUrl": "https://estateiq.ae/data",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "generated": "2026-12-20",
+  "sales": [
+    {
+      "district": "Fahid Island",
+      "period": "Sep–Nov 2026",
+      "sales": 30,
+      "medianPrice": 6833005.0,
+      "medianPricePerSqft": 3760.0
+    },
+    {
+      "district": "Ramhan Island",
+      "period": "Sep–Nov 2026",
+      "sales": 56,
+      "medianPrice": 14449888.0,
+      "medianPricePerSqft": 3749.0
+    },
+    {
+      "district": "Yas Island",
+      "period": "Sep–Nov 2026",
+      "sales": 944,
+      "medianPrice": 2441660.0,
+      "medianPricePerSqft": 2646.0
+    },
+    {
+      "district": "Ghantoot",
+      "period": "Sep–Nov 2026",
+      "sales": 44,
+      "medianPrice": 7742000.0,
+      "medianPricePerSqft": 2552.0
+    },
+    {
+      "district": "Al Saadiyat Island",
+      "period": "Sep–Nov 2026",
+      "sales": 495,
+      "medianPrice": 2997400.0,
+      "medianPricePerSqft": 2435.0
+    },
+    {
+      "district": "Al Bahyah",
+      "period": "Sep–Nov 2026",
+      "sales": 287,
+      "medianPrice": 1465732.0,
+      "medianPricePerSqft": 2337.0
+    },
+    {
+      "district": "Al Rahah",
+      "period": "Sep–Nov 2026",
+      "sales": 452,
+      "medianPrice": 4868750.0,
+      "medianPricePerSqft": 2324.0
+    },
+    {
+      "district": "Al Jubail Island",
+      "period": "Sep–Nov 2026",
+      "sales": 72,
+      "medianPrice": 9000000.0,
+      "medianPricePerSqft": 2062.0
+    },
+    {
+      "district": "Al Hudayriat Island",
+      "period": "Sep–Nov 2026",
+      "sales": 1300,
+      "medianPrice": 5652000.0,
+      "medianPricePerSqft": 1927.0
+    },
+    {
+      "district": "Al Maryah Island",
+      "period": "Sep–Nov 2026",
+      "sales": 77,
+      "medianPrice": 1721310.0,
+      "medianPricePerSqft": 1885.0
+    },
+    {
+      "district": "Zayed City",
+      "period": "Sep–Nov 2026",
+      "sales": 266,
+      "medianPrice": 1752100.0,
+      "medianPricePerSqft": 1781.0
+    },
+    {
+      "district": "Al Reem Island",
+      "period": "Sep–Nov 2026",
+      "sales": 1338,
+      "medianPrice": 1756776.0,
+      "medianPricePerSqft": 1714.0
+    },
+    {
+      "district": "Al Jurf",
+      "period": "Sep–Nov 2026",
+      "sales": 172,
+      "medianPrice": 3360277.0,
+      "medianPricePerSqft": 1628.0
+    },
+    {
+      "district": "Al Ghadeer",
+      "period": "Sep–Nov 2026",
+      "sales": 773,
+      "medianPrice": 2366065.0,
+      "medianPricePerSqft": 1460.0
+    },
+    {
+      "district": "Masdar City",
+      "period": "Sep–Nov 2026",
+      "sales": 242,
+      "medianPrice": 1334700.0,
+      "medianPricePerSqft": 1440.0
+    },
+    {
+      "district": "Al Shamkha",
+      "period": "Sep–Nov 2026",
+      "sales": 107,
+      "medianPrice": 930999.0,
+      "medianPricePerSqft": 1265.0
+    },
+    {
+      "district": "Al Reef",
+      "period": "Sep–Nov 2026",
+      "sales": 76,
+      "medianPrice": 1550000.0,
+      "medianPricePerSqft": 1033.0
+    }
+  ],
+  "rentals": [
+    {
+      "district": "Al Ghadeer",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 59000.0,
+      "medianRegisteredSale": 757500.0,
+      "listings": 23,
+      "sales12m": 48
+    },
+    {
+      "district": "Al Ghadeer",
+      "propertyType": "apartments",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 80000.0,
+      "medianRegisteredSale": 950000.0,
+      "listings": 21,
+      "sales12m": 35
+    },
+    {
+      "district": "Al Ghadeer",
+      "propertyType": "townhouses",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 109800.0,
+      "medianRegisteredSale": 1500000.0,
+      "listings": 27,
+      "sales12m": 25
+    },
+    {
+      "district": "Al Ghadeer",
+      "propertyType": "townhouses",
+      "bedrooms": "3-bedroom",
+      "annualAskingRent": 132500.0,
+      "medianRegisteredSale": 2100000.0,
+      "listings": 24,
+      "sales12m": 34
+    },
+    {
+      "district": "Al Raha (Beach and Gardens)",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 110000.0,
+      "medianRegisteredSale": 1540000.0,
+      "listings": 77,
+      "sales12m": 111
+    },
+    {
+      "district": "Al Raha (Beach and Gardens)",
+      "propertyType": "apartments",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 150000.0,
+      "medianRegisteredSale": 2350000.0,
+      "listings": 107,
+      "sales12m": 119
+    },
+    {
+      "district": "Al Raha (Beach and Gardens)",
+      "propertyType": "apartments",
+      "bedrooms": "3-bedroom",
+      "annualAskingRent": 193000.0,
+      "medianRegisteredSale": 3544000.0,
+      "listings": 33,
+      "sales12m": 61
+    },
+    {
+      "district": "Al Reef",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 72999.0,
+      "medianRegisteredSale": 837500.0,
+      "listings": 21,
+      "sales12m": 38
+    },
+    {
+      "district": "Al Reef",
+      "propertyType": "apartments",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 93500.0,
+      "medianRegisteredSale": 1150000.0,
+      "listings": 20,
+      "sales12m": 95
+    },
+    {
+      "district": "Al Reem Island",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 90000.0,
+      "medianRegisteredSale": 1200000.0,
+      "listings": 590,
+      "sales12m": 657
+    },
+    {
+      "district": "Al Reem Island",
+      "propertyType": "apartments",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 125000.0,
+      "medianRegisteredSale": 1750000.0,
+      "listings": 796,
+      "sales12m": 573
+    },
+    {
+      "district": "Al Reem Island",
+      "propertyType": "apartments",
+      "bedrooms": "3-bedroom",
+      "annualAskingRent": 160000.0,
+      "medianRegisteredSale": 2701170.0,
+      "listings": 354,
+      "sales12m": 189
+    },
+    {
+      "district": "Al Reem Island",
+      "propertyType": "apartments",
+      "bedrooms": "studio",
+      "annualAskingRent": 68000.0,
+      "medianRegisteredSale": 790000.0,
+      "listings": 151,
+      "sales12m": 66
+    },
+    {
+      "district": "Al Shamkha",
+      "propertyType": "apartments",
+      "bedrooms": "studio",
+      "annualAskingRent": 45000.0,
+      "medianRegisteredSale": 730000.0,
+      "listings": 26,
+      "sales12m": 29
+    },
+    {
+      "district": "Saadiyat Island",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 110000.0,
+      "medianRegisteredSale": 1550000.0,
+      "listings": 236,
+      "sales12m": 173
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "apartments",
+      "bedrooms": "1-bedroom",
+      "annualAskingRent": 100000.0,
+      "medianRegisteredSale": 1580000.0,
+      "listings": 175,
+      "sales12m": 95
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "apartments",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 160000.0,
+      "medianRegisteredSale": 2678093.0,
+      "listings": 201,
+      "sales12m": 75
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "apartments",
+      "bedrooms": "3-bedroom",
+      "annualAskingRent": 240000.0,
+      "medianRegisteredSale": 2950000.0,
+      "listings": 75,
+      "sales12m": 21
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "apartments",
+      "bedrooms": "studio",
+      "annualAskingRent": 90000.0,
+      "medianRegisteredSale": 1350000.0,
+      "listings": 94,
+      "sales12m": 44
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "townhouses",
+      "bedrooms": "2-bedroom",
+      "annualAskingRent": 180000.0,
+      "medianRegisteredSale": 4200000.0,
+      "listings": 45,
+      "sales12m": 23
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "townhouses",
+      "bedrooms": "3-bedroom",
+      "annualAskingRent": 260000.0,
+      "medianRegisteredSale": 3900000.0,
+      "listings": 38,
+      "sales12m": 22
+    },
+    {
+      "district": "Yas Island",
+      "propertyType": "villas",
+      "bedrooms": "4-bedroom",
+      "annualAskingRent": 366450.0,
+      "medianRegisteredSale": 6550000.0,
+      "listings": 110,
+      "sales12m": 28
+    }
+  ],
+  "methodologyUrl": "https://estateiq.ae/methodology",
+  "notes": "District aggregates. Rents are asking rents, not registered contracts. No property predictions or calculated yields.",
+  "sourceFiles": {
+    "abu-dhabi-district-prices.csv": "1d589eac4fe172a61ae97bed170403fb620db14ecb91c059d68306f4cfea1c4b",
+    "abu-dhabi-rental-yields.csv": "88a686ea27c810633b397e29fbf4fc35355a7423581acfbdaaa5254d05302971"
+  }
+}
