@@ -1,6 +1,6 @@
 ﻿:root {
   --ink: #203531;
-  --muted: #74817c;
+  --muted: #52665b;
   --teal: #18746c;
   --teal-dark: #135d56;
   --coral: #d96545;
@@ -160,7 +160,7 @@ small {
 .nav-label {
   font-size: 9px;
   letter-spacing: 1.5px;
-  color: #96a19b;
+  color: #58695f;
   margin: 49px 14px 16px;
 }
 .nav-item {
@@ -222,7 +222,7 @@ small {
 .sidebar-footer {
   font-size: 7px;
   letter-spacing: 1.2px;
-  color: #a0aaa4;
+  color: #58695f;
   display: block;
   padding: 13px 12px 0;
 }
@@ -242,7 +242,7 @@ small {
 }
 .topbar-title {
   font-size: 12px;
-  color: #839088;
+  color: #52665b;
 }
 .topbar-left,
 .topbar-right {
@@ -275,7 +275,7 @@ small {
   border: 1px solid #e7e1ce;
   padding: 4px 10px;
   border-radius: 20px;
-  color: #88784f;
+  color: #665736;
 }
 .page {
   max-width: 1500px;
@@ -1263,11 +1263,21 @@ td {
 .notice p {
   margin: 0;
   font-size: 12px;
-  color: #8c7c54;
+  color: #665736;
   line-height: 1.8;
 }
 .notice strong {
   color: #76633d;
+}
+.notice:has(> h2) {
+  display: block;
+}
+.notice > h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.notice p + p {
+  margin-top: 12px;
 }
 .form-grid {
   display: grid;

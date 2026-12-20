@@ -1,0 +1,36 @@
+{
+  "source": "https://huggingface.co/datasets/happyendpoint/dubai-rental-contracts-2021-2026",
+  "revision": "2fb61a0f5559c5d85061f0494e56bad9c4813d45",
+  "sourceSha256": "addc7a9cccb6c5994dcd00337596d3990f079cdef9183c7f2a95787cf6b2272f",
+  "attribution": "Happy Endpoint \u2014 Free Dubai Rental Contracts Dataset (500 Contracts, 2021-2026)",
+  "licence": "CC BY 4.0",
+  "target": "annualized contractual rent (monthly rent multiplied by 12)",
+  "dataThrough": "2026-11-17",
+  "counts": {
+    "input": 500,
+    "eligible": 302,
+    "training": 208,
+    "calibration": 47,
+    "test": 47
+  },
+  "releaseApproved": false,
+  "limitations": [
+    "Only 500 monthly-stratified contracts across all property categories, not the full market.",
+    "Publisher states built-up area semantics; not independently verified.",
+    "Contract IDs are not stable property identities: this is a temporal split, not property-disjoint.",
+    "No bathrooms, condition, view or service-charge features.",
+    "No rental predictions are enabled by this study."
+  ],
+  "status": "research_only",
+  "metrics": {
+    "mae": 18586.136601410053,
+    "r2": 0.5303342765437072,
+    "median_ape": 0.19006304532452578,
+    "baseline_mae": 16873.323556742696,
+    "interval_coverage": 0.9361702127659575,
+    "median_relative_interval_width": 1.4002402828925742,
+    "within_20_percent": 0.5106382978723404
+  },
+  "minimumTestObservations": 200,
+  "sufficientTestSize": false
+}

@@ -2,6 +2,8 @@
 
 The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
 
+20 December update: see [DATA_READINESS_2026-12-20.md](DATA_READINESS_2026-12-20.md). Added the licensed rental feasibility experiment, stronger future-cohort validation and performance alerts, six measured contrast pairs, and 53 passing automated tests. The rental experiment fails release thresholds; the sales publisher still has no new future cohort. These results do not complete production ML acceptance.
+
 | Workstream | Delivered | Still required for acceptance |
 | --- | --- | --- |
 | Production valuations | Frozen categorical gradient-boosting challenger; honest baseline comparison; calibration; reproducible training; checksum-verified local artifact; future-cohort evaluator | New outcomes beyond 2026-12-14, segment review, verified serving feature/area contract, production integration and approval |

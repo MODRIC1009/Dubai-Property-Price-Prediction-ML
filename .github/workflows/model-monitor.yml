@@ -1,5 +1,12 @@
 name: Free forward model monitoring
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend/monitor.py'
+      - 'backend/forward_evaluation.py'
+      - 'backend/train_rental_sample.py'
+      - '.github/workflows/model-monitor.yml'
   schedule:
     - cron: '43 5 * * 1'
   workflow_dispatch:
@@ -29,12 +36,18 @@ jobs:
         run: python -m backend.challenger
       - name: Evaluate new outcomes without retraining or promotion
         run: python -m backend.monitor
+      - name: Reproduce the free rental feasibility study
+        run: |
+          python scripts/acquire_rental_sample.py
+          python -m backend.train_rental_sample
       - name: Publish monitoring evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: forward-model-evidence
-          path: reports/*evaluation.json
+          path: |
+            reports/*evaluation.json
+            reports/rental_feasibility.json
           retention-days: 7
       - name: Publish forward report
         if: always()
