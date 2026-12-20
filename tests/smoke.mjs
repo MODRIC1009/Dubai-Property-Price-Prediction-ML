@@ -1,6 +1,6 @@
 ﻿import fs from 'node:fs';
 const base=process.env.ATLAS_SMOKE_URL || 'http://127.0.0.1:3000';
-const paths=['/','/explore','/research','/rentals','/market','/valuation','/calculator','/match','/saved','/compare?ids=dubai-marina,yas-island','/methodology','/communities/al-ain'];
+const paths=['/','/explore','/research','/rentals','/market','/market/abu-dhabi','/valuation','/calculator','/match','/saved','/compare?ids=dubai-marina,yas-island','/methodology','/communities/al-ain'];
 const results=[];
 for(const path of paths){const r=await fetch(base+path);const text=await r.text();if(r.status!==200||!text.includes('Property'))throw new Error(path+' failed '+r.status);results.push({path,status:r.status});}
 const invalid=await fetch(base+'/api/valuation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({areaSqft:-1})});if(invalid.status!==400)throw new Error('Invalid request accepted');
@@ -11,5 +11,6 @@ const market=await fetch(base+'/api/market?emirate=ras-al-khaimah').then(r=>r.js
 const absent=await fetch(base+'/api/market?emirate=fujairah').then(r=>r.json());if(absent.series.length!==0)throw new Error('Unsupported market series exposed');
 const dubai=await fetch(base+'/api/market?emirate=dubai').then(r=>r.json());if(dubai.series[0]?.observations.length<47)throw new Error('Dubai monthly series incomplete');
 const rentals=await fetch(base+'/api/rentals').then(r=>r.json());if(!rentals.rows?.length||rentals.rows.some(r=>r.contracts<30||r.annualRent<=0))throw new Error('Invalid rental evidence');
+const abuDhabi=await fetch(base+'/api/market/abu-dhabi').then(r=>r.json());if(abuDhabi.sales?.length!==17||abuDhabi.rentals?.length!==22||abuDhabi.propertyPredictions!==false||abuDhabi.license!=='CC BY 4.0')throw new Error('Abu Dhabi evidence contract mismatch');
 const status=await fetch(base+'/api/data-status').then(r=>r.json());if(process.env.ATLAS_REQUIRE_DATABASE==='true'&&(status.database!=='connected'||status.communities!==26||!market.storage.startsWith('postgres')))throw new Error('Production database not connected');
 console.log(JSON.stringify({base,pages:results,invalid_request:invalid.status,unsupported_valuation:data.status,directory_filter:'pass',missing_page:missing.status},null,2));

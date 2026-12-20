@@ -82,11 +82,29 @@ class ModelService:
         except Exception:
             self.errors = ["Model artifact unavailable or invalid"]
 
-    def predict(self, request: ValuationRequest):
+    def readiness(self):
+        """Recheck time-dependent evidence for health checks as well as predictions."""
         if not self.bundle or not self.card:
-            return unavailable()
-        if release_errors(self.card):
+            return False, self.errors or ["Model artifact unavailable"]
+        try:
+            errors = release_errors(self.card)
+        except (TypeError, ValueError, KeyError, AttributeError):
+            errors = ["Model card is invalid"]
+        return not errors, errors
+
+    def predict(self, request: ValuationRequest):
+        ready, _ = self.readiness()
+        if not ready:
             return unavailable("Model coverage has expired or no longer satisfies release criteria.")
+        try:
+            return self._predict(request)
+        except Exception:
+            # A failed artifact/inference never falls back to an unapproved estimate.
+            self.errors = ["Model inference failed; reload a verified artifact before serving"]
+            self.bundle = None
+            return unavailable("The valuation service could not validate an estimate. Please try again later.")
+
+    def _predict(self, request: ValuationRequest):
         target = "registered_sale_price" if request.purpose == "sale" else "annual_contract_rent"
         if self.card["target"] != target:
             return unavailable("This model does not support the requested valuation purpose.")

@@ -56,14 +56,16 @@ async def observe(request: Request, call_next):
 
 @app.get("/health")
 def health():
-    return {"status":"ok", "version":"0.1.0", "valuation_available":bool(app.state.model.bundle)}
+    ready, _ = app.state.model.readiness()
+    return {"status":"ok", "version":"0.1.0", "valuation_available":ready}
 
 
 @app.get("/v1/model-card")
 def model_card():
     service=app.state.model
-    if not service.bundle:
-        return {"status":"unavailable", "release_blockers":service.errors}
+    ready, errors = service.readiness()
+    if not ready:
+        return {"status":"unavailable", "release_blockers":errors}
     return {"status":"available", "model_version":service.card["model_version"], "target":service.card["target"], "data_through":service.card["data_through"], "metrics":service.card["metrics"]}
 
 

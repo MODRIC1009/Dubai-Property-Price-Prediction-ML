@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { PageHeading } from "./ui";
 import type { RentalSnapshot } from "@/lib/rental-validation";
 type Data = RentalSnapshot & {
@@ -28,6 +29,11 @@ export function RentalExplorer({ data }: { data: Data }) {
         title="Understand rents. See the sample."
         description="Dubai registered-contract medians by community and bedroom segment. Explore evidence before making assumptions."
       />
+      <p>
+        <Link href="/market/abu-dhabi" className="button secondary">
+          Explore Abu Dhabi asking-rent benchmarks
+        </Link>
+      </p>
       <div className="notice">
         <p>
           <strong>

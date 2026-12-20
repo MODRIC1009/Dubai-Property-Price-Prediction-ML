@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { emirates, emirateName } from "@/lib/atlas";
 import { type MarketSeries } from "@/lib/market";
 import { PageHeading, EmptyState } from "./ui";
@@ -29,6 +30,12 @@ export function MarketExplorer({
         title="See the market in context."
         description="Source-linked statistics with their scope and reporting period. Dubai uses an attributed transaction snapshot; RAK uses an official report."
       />
+      <p>
+        <Link href="/market/abu-dhabi" className="button secondary">
+          Abu Dhabi sales &amp; asking-rent benchmarks{" "}
+          <ArrowUpRight size={14} />
+        </Link>
+      </p>
       <div className="filter-panel">
         <label>
           Emirate
