@@ -2,7 +2,7 @@
 
 | Source | Verified capability | Unresolved dependency | Next action |
 | --- | --- | --- | --- |
-| DLD Real Estate Data | Public page advertises sales, rents and project tables with CSV controls | CAPTCHA/download workflow, history, licence, exact schema and joins | Obtain permitted exports; inspect mappings and metadata |
+| DLD Real Estate Data | Official transaction CSV acquired 20 December: 2,756 records through that date; see OFFICIAL_EXPORT_2026-12-20.md | Blank usage fields, marketing/cadastral area mapping, identity contract and direct-export terms | Verify the source contract before forward evaluation; raw export remains local |
 | ADREC | Market reports/dashboard and API enquiry page | Approved API scope, granular fields, history, price and permissions | Account owner applies for the relevant data access |
 | Ajman Data | Real estate registration asset listed | Sign-in/access request, target and granularity | Obtain access and inspect asset schema |
 | Sharjah registration department | Official authority identified | No usable bulk property-price feed verified | Request authorized data or a licensed partner feed |

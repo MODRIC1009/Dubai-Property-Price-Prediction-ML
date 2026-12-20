@@ -1,0 +1,32 @@
+{
+  "status": "source_contract_requires_review",
+  "releaseApproved": false,
+  "boundary": "2026-12-14",
+  "rows": 2756,
+  "sales": 1731,
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "futureSales": 1588,
+  "futureFlatCandidates": 1054,
+  "flatCandidatesWithMissingUsage": 1054,
+  "flatCandidatesWithUnmatchedAreaName": 681,
+  "hypothesizedIdentityMatches": 0,
+  "duplicateSalesIdentities": 0,
+  "failures": [
+    "identity_mapping_not_verified",
+    "official_area_mapping_not_verified",
+    "source_terms_require_review",
+    "missing_residential_usage"
+  ],
+  "limitations": [
+    "Candidate counts are not accepted evaluation observations.",
+    "Do not infer Residential usage from Flat subtype.",
+    "Do not equate marketing area names with cadastral names without evidence.",
+    "Transaction identity transformation requires independent verification.",
+    "No model was trained, evaluated, tuned, or promoted by this audit."
+  ],
+  "checkedAt": "2026-12-20T13:26:26.101831+00:00",
+  "source": "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+  "sourceSha256": "6bf328336a0b6dd1d8dae41c8464fd326d0d3b2806d6442204924482364c04c1",
+  "bytes": 654388
+}
