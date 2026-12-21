@@ -39,3 +39,14 @@ No model was fitted, evaluated, tuned or promoted using this export. A residenti
 filter is prepared in the portal; its renewed CAPTCHA approval is pending.
 Next requirements are verified usage, identity and area mappings, dataset terms,
 then frozen-model forward evaluation and segment review.
+
+## Residential-filter retry, 21 December
+
+The verification and download were completed with the Residential selector
+visibly selected and the same 15–20 December date range. The resulting file,
+`data/imports/official/transactions-2026-12-21.csv`, is byte-for-byte identical
+to the unfiltered export: 2,756 rows, all with blank `USAGE_EN`, SHA-256
+`6bf328336a0b6dd1d8dae41c8464fd326d0d3b2806d6442204924482364c04c1`.
+The UI filter therefore does not establish residential scope for these exported
+records. CAPTCHA access is no longer the immediate blocker; verified source
+semantics, identity/area mapping and reuse permission remain unresolved.
