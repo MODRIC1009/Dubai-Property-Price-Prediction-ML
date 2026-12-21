@@ -9,9 +9,9 @@ const replies =
     ok: true,
     json: async () =>
       url.pathname === "/health"
-        ? { status: "ok", valuation_available: available }
+        ? { status: "ok", valuation_available: available, rental_valuation_available: false }
         : {
-            status,
+            status: url.pathname === '/v1/rental-model-card' ? 'unavailable' : status,
             release_blockers: ["No approved model"],
             model_version: "fixture",
             data_through: "2026-12-20",
@@ -49,4 +49,14 @@ test("monitor rejects HTTP failure rather than treating it as no model", async (
     })),
     /HTTP 503/,
   );
+});
+
+test("monitor alerts when an approved rental model disappears", async () => {
+  await assert.rejects(checkApi("https://example.test", "unavailable", replies(false), "available"), /Expected available rental/);
+});
+
+test("monitor rejects contradictory rental evidence", async () => {
+  const fetcher = async (url: URL) => url.pathname === '/v1/rental-model-card'
+    ? {ok: true, json: async () => ({status: 'available'})} : replies(false)(url);
+  await assert.rejects(checkApi("https://example.test", "unavailable", fetcher), /Rental health.*disagree/);
 });
