@@ -2,6 +2,11 @@
 
 ## Public application
 
+22 December: the [separate rental serving contract](RENTAL_API_2026-12-22.md)
+and API monitoring are deployed with predictions disabled. 65 Python and 28
+TypeScript tests passed; live endpoint checks passed. Independent model
+validation and user/device test results are still required.
+
 21 December rental research update: [the larger rental registry experiment](RENTAL_REGISTRY_2026-12-21.md)
 acquired 2,838,966 licensed free contract rows and evaluated 470,288 eligible
 test observations. MAE improved 31.75% against its baseline. This replaces the

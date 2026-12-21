@@ -6,7 +6,15 @@ The Next.js public app is deployable independently. Its community catalogue is a
 
 FastAPI is a separately runnable model service. It starts without an artifact and returns an explicit unavailable response. Its public activation requires both `ATLAS_ENABLE_VALUATION=true` and a reviewed model card. A configured URL alone cannot enable predictions.
 
-The PostGIS migration is an optional warehouse foundation; it is not currently connected to the application. Do not describe it as a live database.
+The production catalogue and market aggregates use the connected read-only Neon
+database. It contains no approved property-level model or observation inventory.
+See DATABASE.md and the latest release notes for connection verification.
+
+The rental registry adapter has its own disabled-by-default activation flag,
+`ATLAS_ENABLE_RENTAL_VALUATION`, and artifact directory,
+`ATLAS_RENTAL_MODEL_DIR`. See RENTAL_API_2026-12-22.md for its distinct input
+contract and independent-evaluation requirements. Existing research artifacts
+remain ineligible; changing a flag alone does not approve them.
 
 ## Local run
 

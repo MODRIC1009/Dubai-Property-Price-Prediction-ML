@@ -56,7 +56,7 @@ calibration, strict request validation, disabled routes and rental monitor alert
 
 The user agreed to arrange a phone check and a second-person test. Results have
 not yet been received; neither is recorded as passed. Test tasks: filter a
-community, save two properties/communities and compare them, run a finance
+community, save two communities and compare them, run a finance
 scenario, inspect rental/research evidence, and operate the navigation. Report
 device, browser, task results, any errors, and screen-reader results if tested.
 No tester's identity or private financial information is needed.
@@ -71,3 +71,15 @@ During this review the current dataset/API pages redirected to asset pages with
 a sign-in/access-request notice. No restricted data was acquired, access request
 submitted or Ajman valuation coverage claimed. Public search snippets alone are
 not a verified training dataset. Broader-emirate coverage remains outstanding.
+
+## Production evidence
+
+- PR 6: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/6
+- Implementation `573f57858f0b899c456d4c857a1ca2d927c3229e`; merge `55c278d32779d05c6452857741187b48ad07c35b`.
+- Main CI passed: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/50893095453
+- API deployment `dpl_Gt52FXLNPeWir91TT9VTpj8wb1if`: READY; production domains assigned.
+- Live API: https://uae-property-atlas-api.vercel.app/docs
+- Production monitor passed at 2026-12-21 20:37 UTC (22 December in Dubai), with both models intentionally unavailable.
+- Live rental POST returned unavailable without an estimate. Fractional bedrooms and a non-Dubai emirate returned 422.
+- Updated sales monitor still reports `awaiting_future_cohort`, source through 2026-12-14.
+- No model activation, paid upgrade or paid data acquisition occurred.
