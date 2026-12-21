@@ -94,3 +94,19 @@ allowance. After the stated reset time, the same free download succeeded:
 so it does not establish identity against the frozen sales corpus. See
 `reports/datadubai_sales_audit.json`. No credits or paid upgrades were purchased.
 Public property valuations remain unavailable.
+
+## Deployed release evidence
+
+- PR 5 merged: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/5
+- Implementation: `35da7b5be77ceaa8c0bf809fe1cfc3cdc565928f`; merge: `259790754b1c2f77b4b8787d44bd9f77f5614f3d`.
+- Production web deployment: `dpl_4wBwgiUMd8i5q255bJSK84ZG1yBV`, READY with production domains assigned.
+- Public research page: https://uae-property-atlas.vercel.app/research
+- Local verification: 51 Python tests, 26 TypeScript tests, type checking and a 44-page production build passed.
+- Main CI passed: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/50884985615
+- Thirteen-page production smoke passed with the database required. Invalid input returned 400, missing community returned 404, and unsupported valuations returned unavailable without an estimate.
+- Live research HTML contained the new study, 470,288 test contracts, the non-approval notice and the detailed report link.
+- API monitor passed at 2026-12-21 19:52 UTC: service healthy, model unavailable. No API redeployment or paid infrastructure change was needed.
+
+This completes publication of this research update. It does not complete the
+remaining production valuation, wider-emirate data and independent user/device
+acceptance requirements in `FLAGSHIP_ACCEPTANCE.md`.
