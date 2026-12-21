@@ -2,6 +2,14 @@
 
 The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
 
+Latest local rental evidence: [RENTAL_REGISTRY_2026-12-21.md](RENTAL_REGISTRY_2026-12-21.md).
+The free individual-contract acquisition blocker is resolved for Dubai research:
+2,838,966 raw rows, 470,288 test observations, and MAE 31.75% below baseline.
+The 500-row study below is historical. Public rental serving still requires
+segment validation, verified input semantics and release integration. Other
+emirates remain separate data requirements. See RELEASE_2026-12-21.md for the
+deployed Abu Dhabi benchmark and monitoring improvements.
+
 20 December update: see [DATA_READINESS_2026-12-20.md](DATA_READINESS_2026-12-20.md). Added the licensed rental feasibility experiment, stronger future-cohort validation and performance alerts, six measured contrast pairs, and 53 passing automated tests. The rental experiment fails release thresholds; the sales publisher still has no new future cohort. These results do not complete production ML acceptance.
 
 | Workstream | Delivered | Still required for acceptance |

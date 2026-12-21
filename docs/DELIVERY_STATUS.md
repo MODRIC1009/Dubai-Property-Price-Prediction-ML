@@ -2,6 +2,13 @@
 
 ## Public application
 
+21 December rental research update: [the larger rental registry experiment](RENTAL_REGISTRY_2026-12-21.md)
+acquired 2,838,966 licensed free contract rows and evaluated 470,288 eligible
+test observations. MAE improved 31.75% against its baseline. This replaces the
+500-row sample as the strongest rental research evidence, but does not approve
+public valuations. The research page now includes the larger study; deployment
+evidence is recorded in the rental registry release note.
+
 Latest update: [21 December release evidence](RELEASE_2026-12-21.md) records the
 Abu Dhabi benchmark addition, official export audit, API readiness fixes, 70
 passing tests and current evidence limitations. Historical entries below describe
