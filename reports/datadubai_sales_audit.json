@@ -1,0 +1,57 @@
+{
+  "source": "https://datadubai.ae/transactions/",
+  "download": "https://datadubai.ae/data/dld/m/t/2026-12.json.gz",
+  "licence": "CC BY 4.0 \u2014 https://datadubai.ae/methodology/",
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "sha256": "f49a03613fa9e709db949e08c886f0ee87ab73990677d09186c8115722ced32d",
+  "rows": 8939,
+  "columns": [
+    "day",
+    "type",
+    "project",
+    "project_number",
+    "building",
+    "area",
+    "community",
+    "rooms",
+    "subtype",
+    "ptype",
+    "usage",
+    "offplan",
+    "sqft",
+    "amount_aed",
+    "aed_sqft",
+    "parking",
+    "metro"
+  ],
+  "typeDictionary": {
+    "S": "Sale",
+    "M": "Mortgage",
+    "G": "Gift"
+  },
+  "days": {
+    "1": 972,
+    "2": 297,
+    "3": 2,
+    "4": 105,
+    "7": 919,
+    "8": 430,
+    "9": 855,
+    "10": 791,
+    "11": 523,
+    "14": 1304,
+    "15": 552,
+    "16": 645,
+    "17": 583,
+    "18": 360,
+    "19": 63,
+    "20": 15,
+    "21": 523
+  },
+  "releaseApproved": false,
+  "blockers": [
+    "No transaction identifiers in this export: identity against the frozen sales corpus is not verified.",
+    "Published square-foot values require a verified conversion and area-semantics contract before use with the frozen model.",
+    "This schema audit does not evaluate or approve any model."
+  ]
+}

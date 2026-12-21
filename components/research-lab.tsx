@@ -4,6 +4,7 @@ import { PageHeading } from "./ui";
 import model from "@/lib/generated/transaction-model.json";
 import challenger from "@/lib/generated/challenger-evaluation.json";
 import rentalStudy from "@/lib/generated/rental-feasibility.json";
+import rentalRegistry from "@/lib/generated/rental-registry.json";
 import { researchEstimate, type PortableModel } from "@/lib/research";
 const currency = (n: number) =>
   new Intl.NumberFormat("en-AE", {
@@ -75,8 +76,41 @@ export function ResearchLab() {
           .
         </p>
       </section>
-      <section className="notice" aria-label="Rental model feasibility audit">
-        <h2>Rental model: measured, not ready for release</h2>
+      <section className="panel section" aria-label="Rental registry model audit">
+        <h2>Rental research: 2.84 million registered contracts</h2>
+        <p>
+          A fixed Ridge model was trained on January 2024–June 2025 leases,
+          calibrated on July–December 2025 and tested on January–November 2026.
+          The eligible population is Dubai residential single-unit flats with
+          zero to four bedrooms. No paid data or inference service was used.
+        </p>
+        <div className="research-table">
+          <table>
+            <caption>Retrospective rental evaluation · {rentalRegistry.counts.test.toLocaleString()} test contracts</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Model mean absolute error</th><td>{currency(rentalRegistry.metrics.mae)}</td></tr>
+              <tr><th scope="row">Segmented median baseline error</th><td>{currency(rentalRegistry.metrics.baseline_mae)}</td></tr>
+              <tr><th scope="row">Median percentage error</th><td>{(rentalRegistry.metrics.median_ape * 100).toFixed(2)}%</td></tr>
+              <tr><th scope="row">Observed coverage of 90% intervals</th><td>{(rentalRegistry.metrics.interval_coverage * 100).toFixed(2)}%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          {rentalRegistry.segmentSummary.numericalCriteriaPass} of {rentalRegistry.segmentSummary.atLeast200TestRows} segments
+          with at least 200 test records passed the provisional numerical criteria.
+          <strong> No segment is approved for public valuations.</strong> Dates
+          describe lease starts, not registration times; property identities and
+          interior-area semantics are not independently verified. Passing segments
+          need a new evaluation after selection.
+        </p>
+        <p>
+          <a href={rentalRegistry.source}>{rentalRegistry.attribution}</a> · {rentalRegistry.licence}.{" "}
+          <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/blob/main/reports/rental_registry_evaluation.json">Read metrics, segment results and source checksums</a>.
+        </p>
+      </section>
+      <section className="notice" aria-label="Earlier rental model feasibility audit">
+        <h2>Earlier feasibility study: the 500-contract sample</h2>
         <p>
           The free 500-contract sample from{" "}
           <a href={rentalStudy.source}>Happy Endpoint</a> yielded{" "}

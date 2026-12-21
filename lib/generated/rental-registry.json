@@ -1,0 +1,44 @@
+{
+  "status": "research_only",
+  "releaseApproved": false,
+  "source": "https://datadubai.ae/transactions/rent/",
+  "licence": "CC BY 4.0",
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "counts": {
+    "input": 2838966,
+    "eligible": 1475783,
+    "training": 741684,
+    "calibration": 263811,
+    "test": 470288
+  },
+  "split": {
+    "training": "2024-01 to 2025-06",
+    "calibration": "2025-07 to 2025-12",
+    "test": "2026-01 to 2026-11"
+  },
+  "model": "Ridge alpha=10; log annual rent per sqft; no test-based parameter selection",
+  "metrics": {
+    "mae": 12931.274800685736,
+    "r2": 0.7360134145200199,
+    "median_ape": 0.12630359873828545,
+    "baseline_mae": 18946.21242764017,
+    "interval_coverage": 0.8827080427312626,
+    "median_relative_interval_width": 0.6601410069765147,
+    "within_20_percent": 0.7149406321232946
+  },
+  "segmentSummary": {
+    "total": 1094,
+    "atLeast200TestRows": 417,
+    "numericalCriteriaPass": 206,
+    "approved": 0
+  },
+  "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
+  "limitations": [
+    "Dates are lease starts, not registration timestamps; historical availability is unknown.",
+    "No contract or property IDs; identical rows may represent different contracts and are retained.",
+    "No property-disjoint validation or independently verified interior-area semantics.",
+    "Only Dubai residential single-unit flats with zero to four bedrooms are included.",
+    "Current revisions can change earlier months; this report pins local source checksums.",
+    "No public model or serving approval is created by this experiment."
+  ]
+}
