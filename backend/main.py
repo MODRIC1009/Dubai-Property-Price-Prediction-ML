@@ -11,8 +11,9 @@ from threading import Lock
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from backend.schema import ValuationRequest
+from backend.schema import ValuationRequest, RentalValuationRequest
 from backend.service import ModelService
+from backend.rental_service import RentalModelService
 
 logger = logging.getLogger("atlas.api")
 
@@ -20,6 +21,7 @@ logger = logging.getLogger("atlas.api")
 @asynccontextmanager
 async def lifespan(app):
     app.state.model = ModelService(Path(os.getenv("ATLAS_MODEL_DIR", "artifacts/current")), os.getenv("ATLAS_ENABLE_VALUATION") == "true")
+    app.state.rental = RentalModelService(Path(os.getenv('ATLAS_RENTAL_MODEL_DIR', 'artifacts/rental-current')), os.getenv('ATLAS_ENABLE_RENTAL_VALUATION') == 'true')
     yield
 
 
@@ -57,7 +59,8 @@ async def observe(request: Request, call_next):
 @app.get("/health")
 def health():
     ready, _ = app.state.model.readiness()
-    return {"status":"ok", "version":"0.1.0", "valuation_available":ready}
+    rental_ready, _ = app.state.rental.readiness()
+    return {"status":"ok", "version":"0.1.0", "valuation_available":ready, 'rental_valuation_available': rental_ready}
 
 
 @app.get("/v1/model-card")
@@ -72,3 +75,19 @@ def model_card():
 @app.post("/v1/valuation")
 def valuation(request:ValuationRequest):
     return app.state.model.predict(request)
+
+
+@app.get('/v1/rental-model-card')
+def rental_model_card():
+    service = app.state.rental
+    ready, errors = service.readiness()
+    if not ready:
+        return {'status': 'unavailable', 'release_blockers': errors}
+    return {'status': 'available', 'model_version': service.card['model_version'],
+            'target': service.card['target'], 'data_through': service.card['data_through'],
+            'metrics': service.card['metrics']}
+
+
+@app.post('/v1/rental-valuation')
+def rental_valuation(request: RentalValuationRequest):
+    return app.state.rental.predict(request)

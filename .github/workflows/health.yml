@@ -26,6 +26,7 @@ jobs:
         run: node scripts/check-api-health.mjs
         env:
           ATLAS_EXPECT_MODEL: unavailable
+          ATLAS_EXPECT_RENTAL_MODEL: unavailable
       - name: Preserve health evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

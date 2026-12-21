@@ -5,8 +5,9 @@ export async function checkApi(
   base,
   expected = "unavailable",
   fetcher = fetch,
+  expectedRental = "unavailable",
 ) {
-  if (!["available", "unavailable"].includes(expected))
+  if (!["available", "unavailable"].includes(expected) || !["available", "unavailable"].includes(expectedRental))
     throw new Error("Invalid expected model state");
   async function json(path) {
     const r = await fetcher(new URL(path, base), {
@@ -16,9 +17,10 @@ export async function checkApi(
     if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
     return r.json();
   }
-  const [health, card] = await Promise.all([
+  const [health, card, rentalCard] = await Promise.all([
     json("/health"),
     json("/v1/model-card"),
+    json("/v1/rental-model-card"),
   ]);
   if (health.status !== "ok" || typeof health.valuation_available !== "boolean")
     throw new Error("Invalid API health response");
@@ -37,10 +39,22 @@ export async function checkApi(
     (!Array.isArray(card.release_blockers) || !card.release_blockers.length)
   )
     throw new Error("Missing unavailability explanation");
+  if (typeof health.rental_valuation_available !== "boolean")
+    throw new Error("Missing rental health state");
+  const rentalState = health.rental_valuation_available ? "available" : "unavailable";
+  if (rentalCard.status !== rentalState)
+    throw new Error("Rental health and model-card availability disagree");
+  if (rentalState !== expectedRental)
+    throw new Error(`Expected ${expectedRental} rental model, received ${rentalState}`);
+  if (rentalState === "available" && (!rentalCard.model_version || !rentalCard.data_through || !rentalCard.metrics))
+    throw new Error("Missing rental model evidence");
+  if (rentalState === "unavailable" && (!Array.isArray(rentalCard.release_blockers) || !rentalCard.release_blockers.length))
+    throw new Error("Missing rental unavailability explanation");
   return {
     status: "pass",
     service: "healthy",
     model: state,
+    rentalModel: rentalState,
     checkedAt: new Date().toISOString(),
   };
 }
@@ -52,6 +66,8 @@ async function main() {
       process.env.ATLAS_API_HEALTH_URL ||
         "https://uae-property-atlas-api.vercel.app",
       process.env.ATLAS_EXPECT_MODEL || "unavailable",
+      fetch,
+      process.env.ATLAS_EXPECT_RENTAL_MODEL || "unavailable",
     );
   } catch (error) {
     report = {

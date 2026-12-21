@@ -15,7 +15,7 @@ def unavailable(message="No approved, current model supports this property."):
     return {"status": "unavailable", "message": message}
 
 
-def release_errors(card, today=None):
+def release_errors(card, today=None, features=FEATURES):
     today = today or date.today()
     errors = []
     if card.get("approved_for_serving") is not True:
@@ -28,7 +28,7 @@ def release_errors(card, today=None):
         errors.append("Individual unit area semantics not verified")
     if card.get("target") not in {"registered_sale_price", "annual_contract_rent"}:
         errors.append("Unsupported public valuation target")
-    if card.get("features") != FEATURES:
+    if card.get("features") != features:
         errors.append("Feature contract mismatch")
     try:
         age = (today-date.fromisoformat(card["data_through"])).days
@@ -70,7 +70,7 @@ class ModelService:
             return
         try:
             self.card = json.loads((model_dir/"model-card.json").read_text(encoding="utf-8"))
-            self.errors = release_errors(self.card)
+            self.errors = self.release_errors()
             if self.errors:
                 return
             path = model_dir/"model.joblib"
@@ -82,12 +82,15 @@ class ModelService:
         except Exception:
             self.errors = ["Model artifact unavailable or invalid"]
 
+    def release_errors(self):
+        return release_errors(self.card)
+
     def readiness(self):
         """Recheck time-dependent evidence for health checks as well as predictions."""
         if not self.bundle or not self.card:
             return False, self.errors or ["Model artifact unavailable"]
         try:
-            errors = release_errors(self.card)
+            errors = self.release_errors()
         except (TypeError, ValueError, KeyError, AttributeError):
             errors = ["Model card is invalid"]
         return not errors, errors
