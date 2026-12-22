@@ -1,0 +1,50 @@
+{
+  "status": "retrospective_holdout_only",
+  "releaseApproved": false,
+  "source": {
+    "url": "https://datadubai.ae/data/dld/m/r/2026-12.json.gz",
+    "licence": "CC BY 4.0",
+    "source": "https://datadubai.ae/transactions/rent/",
+    "terms": "https://datadubai.ae/terms/",
+    "sha256": "2598d7296b94547a46a93a71b355752866d210c97926f8597d649b17c3faed98",
+    "rows": 48144,
+    "bytes": 300653,
+    "month": "2026-12",
+    "maximumLeaseStart": "2026-12-21"
+  },
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
+  "selectionReportSha256": "00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1",
+  "dateFrom": "2026-12-01",
+  "dateThrough": "2026-12-21",
+  "eligibleRows": 24475,
+  "unknownCategoryRows": 1778,
+  "metrics": {
+    "mae": 12927.996896382825,
+    "r2": 0.7470148091413249,
+    "median_ape": 0.12343593334163279,
+    "baseline_mae": 18678.292243351894,
+    "interval_coverage": 0.8872727272727273,
+    "median_relative_interval_width": 0.6601410069765147,
+    "within_20_percent": 0.724535240040858
+  },
+  "preselectedSegments": 206,
+  "preselectedRows": 14142,
+  "preselectedMetrics": {
+    "mae": 10403.059470732589,
+    "r2": 0.7470125390945379,
+    "median_ape": 0.11250691918479436,
+    "baseline_mae": 16416.197343724823,
+    "interval_coverage": 0.9220760854193183,
+    "median_relative_interval_width": 0.6601410069765147,
+    "within_20_percent": 0.7662989676141988
+  },
+  "limitations": [
+    "December is incomplete; results do not represent a complete month.",
+    "No fitting, recalibration or selection using December errors.",
+    "Lease start is not registration date; source availability at historical prediction time remains unverified.",
+    "No stable unit or contract identity; this is not property-disjoint evaluation.",
+    "The artifact was frozen after some December events occurred; this is not a prospective live trial.",
+    "No segment or public valuation is approved by this report."
+  ]
+}
