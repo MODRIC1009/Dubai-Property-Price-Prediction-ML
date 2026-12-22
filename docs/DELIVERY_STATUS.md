@@ -2,6 +2,11 @@
 
 ## Public application
 
+22 December coverage update: [official Ajman unit sales](AJMAN_2026-12-22.md)
+adds 29 reported quarters of licensed aggregate evidence and a dedicated market
+page. The public API worked without login; this supersedes the earlier inferred
+access blocker. The data is aggregate, not individual valuation coverage.
+
 22 December validation update: [December rental holdout](RENTAL_HOLDOUT_2026-12-22.md)
 evaluated the unchanged model on 24,475 eligible contracts excluded from earlier
 training, calibration and testing. MAE was AED 12,928 versus AED 18,678 for the

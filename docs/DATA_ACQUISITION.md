@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | DLD Real Estate Data | Official transaction CSV acquired 20 December: 2,756 records through that date; see OFFICIAL_EXPORT_2026-12-20.md | Blank usage fields, marketing/cadastral area mapping, identity contract and direct-export terms | Verify the source contract before forward evaluation; raw export remains local |
 | ADREC | Market reports/dashboard and API enquiry page | Approved API scope, granular fields, history, price and permissions | Account owner applies for the relevant data access |
-| Ajman Data | Real estate registration asset listed | Sign-in/access request, target and granularity | Obtain access and inspect asset schema |
+| Ajman Data | Public API acquired without login: 6,075 licensed quarterly unit-sales aggregate rows; see AJMAN_2026-12-22.md | Individual property targets, floor area and event identity absent | Publish the verified aggregate snapshot; do not treat it as unit-level valuation data |
 | Sharjah registration department | Official authority identified | No usable bulk property-price feed verified | Request authorized data or a licensed partner feed |
 | RAK Municipality | Aggregate transaction reports | Unit-level targets and features not established | Use aggregate reporting only until licensed records exist |
 | Fujairah Statistics Centre | Contextual housing/population resources | Property-level price/rent data | Obtain an appropriate authorized feed |
