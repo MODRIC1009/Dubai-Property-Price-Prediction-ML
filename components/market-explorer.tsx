@@ -35,6 +35,7 @@ export function MarketExplorer({
           Abu Dhabi sales &amp; asking-rent benchmarks{" "}
           <ArrowUpRight size={14} />
         </Link>
+        {" "}<Link href="/market/ajman" className="button secondary">Ajman quarterly unit sales <ArrowUpRight size={14} /></Link>
       </p>
       <div className="filter-panel">
         <label>
@@ -85,12 +86,14 @@ export function MarketExplorer({
       </div>
       {!selected ? (
         <EmptyState
-          title={`No verified market series connected for ${emirateName(emirate)}.`}
+          title={`No verified monthly series connected for ${emirateName(emirate)}.`}
         >
           <p>
             Missing data is not zero activity. We will add a chart only when its
             source, period and scope are established.
           </p>
+          {emirate === "ajman" && <p><Link className="text-link" href="/market/ajman">Open the verified quarterly unit-sales dataset</Link></p>}
+          {emirate === "abu-dhabi" && <p><Link className="text-link" href="/market/abu-dhabi">Open Abu Dhabi benchmark tables</Link></p>}
           <a
             href={emirates.find((e) => e.id === emirate)!.source}
             className="button secondary"

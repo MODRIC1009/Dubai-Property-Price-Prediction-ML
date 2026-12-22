@@ -1,0 +1,6035 @@
+{
+  "source": "https://data.ajman.ae/explore/dataset/real-estate-units-sales/",
+  "license": "CC BY 4.0",
+  "attribution": "Ajman Department of Land and Real Estate Regulation / Ajman Data",
+  "retrieved": "2026-12-22",
+  "dataProcessed": "2026-08-21T04:37:58.396000+00:00",
+  "propertyPredictions": false,
+  "periods": [
+    "2019-Q1",
+    "2019-Q2",
+    "2019-Q3",
+    "2019-Q4",
+    "2020-Q1",
+    "2020-Q2",
+    "2020-Q3",
+    "2020-Q4",
+    "2021-Q1",
+    "2021-Q3",
+    "2021-Q4",
+    "2022-Q1",
+    "2022-Q2",
+    "2022-Q3",
+    "2022-Q4",
+    "2023-Q1",
+    "2023-Q2",
+    "2023-Q3",
+    "2023-Q4",
+    "2024-Q1",
+    "2024-Q2",
+    "2024-Q3",
+    "2024-Q4",
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2"
+  ],
+  "missingPeriods": [
+    "2021-Q2"
+  ],
+  "sourceRows": 6075,
+  "retainedSourceRows": 6073,
+  "ambiguousRowsExcluded": 2,
+  "swappedLanguageRows": 371,
+  "rows": [
+    {
+      "period": "2019-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 69,
+      "totalValue": 12649714.0,
+      "meanValue": 183329.19,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 4852000.0,
+      "meanValue": 210956.52,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 355000.0,
+      "meanValue": 118333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 20,
+      "totalValue": 6853000.0,
+      "meanValue": 342650.0,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 845000.0,
+      "meanValue": 211250.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 500000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 55,
+      "totalValue": 17266000.0,
+      "meanValue": 313927.27,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 398000.0,
+      "meanValue": 199000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1050000.0,
+      "meanValue": 175000.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 34,
+      "totalValue": 11020000.0,
+      "meanValue": 324117.65,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 378495.0,
+      "meanValue": 378495.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 960000.0,
+      "meanValue": 160000.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 29,
+      "totalValue": 11710111.0,
+      "meanValue": 403796.93,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1320000.0,
+      "meanValue": 220000.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 3857269.0,
+      "meanValue": 642878.17,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 400000.0,
+      "meanValue": 400000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 5,
+      "totalValue": 2871535.0,
+      "meanValue": 574307.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2019-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 2100000.0,
+      "meanValue": 2100000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 39,
+      "totalValue": 8719644.0,
+      "meanValue": 223580.62,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 16,
+      "totalValue": 3110000.0,
+      "meanValue": 194375.0,
+      "sourceGroups": 13
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 2,
+      "totalValue": 1444872.0,
+      "meanValue": 722436.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 619624.0,
+      "meanValue": 619624.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 364356.0,
+      "meanValue": 182178.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 11,
+      "totalValue": 3309000.0,
+      "meanValue": 300818.18,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 632000.0,
+      "meanValue": 210666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 9,
+      "totalValue": 2555000.0,
+      "meanValue": 283888.89,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 53,
+      "totalValue": 15613000.0,
+      "meanValue": 294584.91,
+      "sourceGroups": 30
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 367000.0,
+      "meanValue": 183500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1487500.0,
+      "meanValue": 165277.78,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 21,
+      "totalValue": 6303955.16,
+      "meanValue": 300188.34,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 315000.0,
+      "meanValue": 157500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 41,
+      "totalValue": 17795000.0,
+      "meanValue": 434024.39,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 2210500.0,
+      "meanValue": 221050.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 3830000.0,
+      "meanValue": 638333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 3,
+      "totalValue": 1200000.0,
+      "meanValue": 400000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2019-Q2",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 2582435.0,
+      "meanValue": 2582435.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 29,
+      "totalValue": 5605000.0,
+      "meanValue": 193275.86,
+      "sourceGroups": 13
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 17,
+      "totalValue": 3694000.0,
+      "meanValue": 217294.12,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 316000.0,
+      "meanValue": 158000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 280000.0,
+      "meanValue": 280000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 14,
+      "totalValue": 5282000.0,
+      "meanValue": 377285.71,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 515000.0,
+      "meanValue": 171666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 13,
+      "totalValue": 3735000.0,
+      "meanValue": 287307.69,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 49,
+      "totalValue": 14763300.0,
+      "meanValue": 301291.84,
+      "sourceGroups": 30
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 656250.0,
+      "meanValue": 218750.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1741000.0,
+      "meanValue": 174100.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 28,
+      "totalValue": 7985000.0,
+      "meanValue": 285178.57,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 400000.0,
+      "meanValue": 200000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 170000.0,
+      "meanValue": 170000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 43,
+      "totalValue": 16071675.0,
+      "meanValue": 373759.88,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1108000.0,
+      "meanValue": 221600.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 9,
+      "totalValue": 6264708.0,
+      "meanValue": 696078.67,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2019-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 600000.0,
+      "meanValue": 600000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 45,
+      "totalValue": 9592000.0,
+      "meanValue": 213155.56,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 230000.0,
+      "meanValue": 230000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 4261024.0,
+      "meanValue": 224264.42,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 700000.0,
+      "meanValue": 700000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 160000.0,
+      "meanValue": 160000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 1840000.0,
+      "meanValue": 230000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 455000.0,
+      "meanValue": 151666.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 2235000.0,
+      "meanValue": 319285.71,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 904000.0,
+      "meanValue": 180800.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 1580000.0,
+      "meanValue": 263333.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 54,
+      "totalValue": 16134500.0,
+      "meanValue": 298787.04,
+      "sourceGroups": 30
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 4,
+      "totalValue": 760000.0,
+      "meanValue": 190000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 654000.0,
+      "meanValue": 163500.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 25,
+      "totalValue": 7555000.0,
+      "meanValue": 302200.0,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 910000.0,
+      "meanValue": 303333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 290000.0,
+      "meanValue": 145000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 51,
+      "totalValue": 19206000.0,
+      "meanValue": 376588.24,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 2311300.0,
+      "meanValue": 210118.18,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 4135000.0,
+      "meanValue": 516875.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Zahya",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 121708.0,
+      "meanValue": 121708.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2019-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 250000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 36,
+      "totalValue": 5722000.0,
+      "meanValue": 158944.44,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 180000.0,
+      "meanValue": 180000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 1730000.0,
+      "meanValue": 576666.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 15,
+      "totalValue": 2866000.0,
+      "meanValue": 191066.67,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 1120000.0,
+      "meanValue": 280000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 330000.0,
+      "meanValue": 165000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 15,
+      "totalValue": 4786596.0,
+      "meanValue": 319106.4,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 750000.0,
+      "meanValue": 187500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 2295000.0,
+      "meanValue": 327857.14,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 16588000.0,
+      "meanValue": 271934.43,
+      "sourceGroups": 31
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 570000.0,
+      "meanValue": 190000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 996937.0,
+      "meanValue": 166156.17,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 32,
+      "totalValue": 8808500.0,
+      "meanValue": 275265.62,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 310000.0,
+      "meanValue": 155000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 34,
+      "totalValue": 13576769.0,
+      "meanValue": 399316.74,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1244077.0,
+      "meanValue": 207346.17,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 5435000.0,
+      "meanValue": 679375.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2020-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 790000.0,
+      "meanValue": 395000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 17,
+      "totalValue": 2761500.0,
+      "meanValue": 162441.18,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 1100000.0,
+      "meanValue": 550000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 9,
+      "totalValue": 1475000.0,
+      "meanValue": 163888.89,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 200000.0,
+      "meanValue": 200000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 1450000.0,
+      "meanValue": 362500.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 300000.0,
+      "meanValue": 150000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 525000.0,
+      "meanValue": 262500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 30,
+      "totalValue": 7938500.0,
+      "meanValue": 264616.67,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 435000.0,
+      "meanValue": 145000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 1918000.0,
+      "meanValue": 239750.0,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 220000.0,
+      "meanValue": 220000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 20,
+      "totalValue": 6795000.0,
+      "meanValue": 339750.0,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1120000.0,
+      "meanValue": 186666.67,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 805000.0,
+      "meanValue": 402500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 720000.0,
+      "meanValue": 360000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 52,
+      "totalValue": 9170000.0,
+      "meanValue": 176346.15,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 550000.0,
+      "meanValue": 550000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 128000.0,
+      "meanValue": 128000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 2626000.0,
+      "meanValue": 525200.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 22,
+      "totalValue": 3783000.0,
+      "meanValue": 171954.55,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 130000.0,
+      "meanValue": 130000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 9,
+      "totalValue": 2789000.0,
+      "meanValue": 309888.89,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 477000.0,
+      "meanValue": 159000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 1188000.0,
+      "meanValue": 237600.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 60,
+      "totalValue": 17452689.0,
+      "meanValue": 290878.15,
+      "sourceGroups": 30
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 680000.0,
+      "meanValue": 226666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1627500.0,
+      "meanValue": 162750.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 27,
+      "totalValue": 7429000.0,
+      "meanValue": 275148.15,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 415000.0,
+      "meanValue": 207500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 150000.0,
+      "meanValue": 150000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 21625225.0,
+      "meanValue": 354511.89,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 2295000.0,
+      "meanValue": 191250.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 4903000.0,
+      "meanValue": 700428.57,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 4,
+      "totalValue": 960000.0,
+      "meanValue": 240000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2020-Q3",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 4000000.0,
+      "meanValue": 4000000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 58,
+      "totalValue": 10192892.0,
+      "meanValue": 175739.52,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 527663.0,
+      "meanValue": 263831.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 810000.0,
+      "meanValue": 810000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 13,
+      "totalValue": 2377000.0,
+      "meanValue": 182846.15,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 17,
+      "totalValue": 5312000.0,
+      "meanValue": 312470.59,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 190000.0,
+      "meanValue": 190000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 4176750.0,
+      "meanValue": 219828.95,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 74,
+      "totalValue": 21157500.0,
+      "meanValue": 285912.16,
+      "sourceGroups": 32
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 310000.0,
+      "meanValue": 310000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1572500.0,
+      "meanValue": 157250.0,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 6609300.0,
+      "meanValue": 287360.87,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 425000.0,
+      "meanValue": 141666.67,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 15532500.0,
+      "meanValue": 337663.04,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1783000.0,
+      "meanValue": 198111.11,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 10,
+      "totalValue": 6270000.0,
+      "meanValue": 627000.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 250000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2020-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 5,
+      "totalValue": 1590000.0,
+      "meanValue": 318000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 54,
+      "totalValue": 8960500.0,
+      "meanValue": 165935.19,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 698000.0,
+      "meanValue": 99714.29,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 1560000.0,
+      "meanValue": 780000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 20,
+      "totalValue": 3844000.0,
+      "meanValue": 192200.0,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 619823.0,
+      "meanValue": 619823.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 290000.0,
+      "meanValue": 145000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 20,
+      "totalValue": 6674550.0,
+      "meanValue": 333727.5,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 355000.0,
+      "meanValue": 177500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 5372228.0,
+      "meanValue": 282748.84,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 57,
+      "totalValue": 16910000.0,
+      "meanValue": 296666.67,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 705000.0,
+      "meanValue": 235000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 1644000.0,
+      "meanValue": 149454.55,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 28,
+      "totalValue": 7959000.0,
+      "meanValue": 284250.0,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 610000.0,
+      "meanValue": 203333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1161450.0,
+      "meanValue": 165921.43,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 62,
+      "totalValue": 22686891.0,
+      "meanValue": 365917.6,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 16,
+      "totalValue": 3007000.0,
+      "meanValue": 187937.5,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 13,
+      "totalValue": 8044590.0,
+      "meanValue": 618814.62,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 300000.0,
+      "meanValue": 300000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 13,
+      "totalValue": 3240000.0,
+      "meanValue": 249230.77,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2021-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 3750000.0,
+      "meanValue": 3750000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 10804000.0,
+      "meanValue": 177114.75,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 200000.0,
+      "meanValue": 200000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 298000.0,
+      "meanValue": 99333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 500000.0,
+      "meanValue": 500000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 17,
+      "totalValue": 3176000.0,
+      "meanValue": 186823.53,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 390000.0,
+      "meanValue": 390000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 190000.0,
+      "meanValue": 190000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 7901000.0,
+      "meanValue": 329208.33,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 800000.0,
+      "meanValue": 800000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 724000.0,
+      "meanValue": 181000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 12,
+      "totalValue": 3279861.0,
+      "meanValue": 273321.75,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 64,
+      "totalValue": 17959730.0,
+      "meanValue": 280620.78,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 940000.0,
+      "meanValue": 156666.67,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 26,
+      "totalValue": 7086570.0,
+      "meanValue": 272560.38,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 21912000.0,
+      "meanValue": 359213.11,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1831000.0,
+      "meanValue": 183100.0,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 15,
+      "totalValue": 12350000.0,
+      "meanValue": 823333.33,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2021-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 12,
+      "totalValue": 3545000.0,
+      "meanValue": 295416.67,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 57,
+      "totalValue": 10824734.0,
+      "meanValue": 189907.61,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 300000.0,
+      "meanValue": 300000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 140000.0,
+      "meanValue": 140000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Ajman Industrial 1",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 2500882.0,
+      "meanValue": 833627.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 22,
+      "totalValue": 3888500.0,
+      "meanValue": 176750.0,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 5,
+      "totalValue": 2350000.0,
+      "meanValue": 470000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 135000.0,
+      "meanValue": 135000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 2982084.0,
+      "meanValue": 372760.5,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 190000.0,
+      "meanValue": 190000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 26,
+      "totalValue": 8327450.0,
+      "meanValue": 320286.54,
+      "sourceGroups": 13
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 755000.0,
+      "meanValue": 151000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 6929559.0,
+      "meanValue": 288731.62,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 84,
+      "totalValue": 23512764.0,
+      "meanValue": 279913.86,
+      "sourceGroups": 40
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 785000.0,
+      "meanValue": 261666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1104000.0,
+      "meanValue": 157714.29,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 29,
+      "totalValue": 7207000.0,
+      "meanValue": 248517.24,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 540000.0,
+      "meanValue": 180000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 51,
+      "totalValue": 18438640.0,
+      "meanValue": 361541.96,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 35,
+      "totalValue": 6482000.0,
+      "meanValue": 185200.0,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 27,
+      "totalValue": 16088000.0,
+      "meanValue": 595851.85,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 197000.0,
+      "meanValue": 197000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 13,
+      "totalValue": 3525000.0,
+      "meanValue": 271153.85,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2021-Q4",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 4628847.0,
+      "meanValue": 2314423.5,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 9155852.0,
+      "meanValue": 199040.26,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 733000.0,
+      "meanValue": 146600.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 600000.0,
+      "meanValue": 600000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 3593800.0,
+      "meanValue": 189147.37,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 460000.0,
+      "meanValue": 115000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 2884129.0,
+      "meanValue": 480688.17,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 250000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 13,
+      "totalValue": 4002000.0,
+      "meanValue": 307846.15,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 3,
+      "totalValue": 1675000.0,
+      "meanValue": 558333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 450000.0,
+      "meanValue": 150000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 7811019.0,
+      "meanValue": 339609.52,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 73,
+      "totalValue": 21657560.0,
+      "meanValue": 296678.9,
+      "sourceGroups": 36
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 20,
+      "totalValue": 3080700.0,
+      "meanValue": 154035.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 30,
+      "totalValue": 7732250.0,
+      "meanValue": 257741.67,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 235000.0,
+      "meanValue": 235000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 525000.0,
+      "meanValue": 175000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 67,
+      "totalValue": 25981500.0,
+      "meanValue": 387783.58,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 19,
+      "totalValue": 3763000.0,
+      "meanValue": 198052.63,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 22,
+      "totalValue": 16371000.0,
+      "meanValue": 744136.36,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 6,
+      "totalValue": 1710000.0,
+      "meanValue": 285000.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2022-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 1842060.0,
+      "meanValue": 1842060.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 85,
+      "totalValue": 14345644.0,
+      "meanValue": 168772.28,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 500000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 200000.0,
+      "meanValue": 200000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1180000.0,
+      "meanValue": 131111.11,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 2081884.0,
+      "meanValue": 693961.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 20,
+      "totalValue": 3729000.0,
+      "meanValue": 186450.0,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 352000.0,
+      "meanValue": 117333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 1784123.0,
+      "meanValue": 594707.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 360000.0,
+      "meanValue": 360000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 21,
+      "totalValue": 6765000.0,
+      "meanValue": 322142.86,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1126250.0,
+      "meanValue": 160892.86,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 6106985.0,
+      "meanValue": 321420.26,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 62,
+      "totalValue": 18754570.0,
+      "meanValue": 302493.06,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 15,
+      "totalValue": 2362500.0,
+      "meanValue": 157500.0,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 25,
+      "totalValue": 6717000.0,
+      "meanValue": 268680.0,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 475000.0,
+      "meanValue": 237500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 350000.0,
+      "meanValue": 175000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 43,
+      "totalValue": 17858000.0,
+      "meanValue": 415302.33,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 14,
+      "totalValue": 2840000.0,
+      "meanValue": 202857.14,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 11,
+      "totalValue": 6920000.0,
+      "meanValue": 629090.91,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 5,
+      "totalValue": 1373000.0,
+      "meanValue": 274600.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 88,
+      "totalValue": 15820500.0,
+      "meanValue": 179778.41,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 90000.0,
+      "meanValue": 90000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 1956884.0,
+      "meanValue": 652294.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 14,
+      "totalValue": 2594000.0,
+      "meanValue": 185285.71,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 3690367.0,
+      "meanValue": 527195.29,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 925000.0,
+      "meanValue": 231250.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 18,
+      "totalValue": 5869000.0,
+      "meanValue": 326055.56,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 500000.0,
+      "meanValue": 500000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1050000.0,
+      "meanValue": 150000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 22,
+      "totalValue": 6509969.0,
+      "meanValue": 295907.68,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 102,
+      "totalValue": 32407407.0,
+      "meanValue": 317719.68,
+      "sourceGroups": 38
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 6,
+      "totalValue": 1330000.0,
+      "meanValue": 221666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 1667000.0,
+      "meanValue": 151545.45,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 27,
+      "totalValue": 7546880.0,
+      "meanValue": 279514.07,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 14,
+      "totalValue": 5296863.0,
+      "meanValue": 378347.36,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 1351000.0,
+      "meanValue": 168875.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 49,
+      "totalValue": 19482934.0,
+      "meanValue": 397610.9,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 18,
+      "totalValue": 3545000.0,
+      "meanValue": 196944.44,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 16793368.0,
+      "meanValue": 699723.67,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 479867.0,
+      "meanValue": 239933.5,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 56,
+      "totalValue": 26825000.0,
+      "meanValue": 479017.86,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 83,
+      "totalValue": 14703219.0,
+      "meanValue": 177147.22,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 675000.0,
+      "meanValue": 112500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 2119940.0,
+      "meanValue": 706646.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 355699.0,
+      "meanValue": 355699.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 25,
+      "totalValue": 4555250.0,
+      "meanValue": 182210.0,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 370500.0,
+      "meanValue": 123500.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 530000.0,
+      "meanValue": 265000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 700000.0,
+      "meanValue": 233333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 15,
+      "totalValue": 4746442.0,
+      "meanValue": 316429.47,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1372000.0,
+      "meanValue": 152444.44,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 32,
+      "totalValue": 9651853.0,
+      "meanValue": 301620.41,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 91,
+      "totalValue": 29103276.0,
+      "meanValue": 319816.22,
+      "sourceGroups": 37
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 4,
+      "totalValue": 925600.0,
+      "meanValue": 231400.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 1861500.0,
+      "meanValue": 155125.0,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 33,
+      "totalValue": 8587000.0,
+      "meanValue": 260212.12,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 500000.0,
+      "meanValue": 250000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 175000.0,
+      "meanValue": 175000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 62,
+      "totalValue": 24455774.0,
+      "meanValue": 394447.97,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 16,
+      "totalValue": 3097000.0,
+      "meanValue": 193562.5,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 35,
+      "totalValue": 26308134.0,
+      "meanValue": 751660.97,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 849000.0,
+      "meanValue": 212250.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 28,
+      "totalValue": 21860000.0,
+      "meanValue": 780714.29,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2022-Q4",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 2550000.0,
+      "meanValue": 2550000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 104,
+      "totalValue": 18177924.0,
+      "meanValue": 174787.73,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 2,
+      "totalValue": 480000.0,
+      "meanValue": 240000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 1115000.0,
+      "meanValue": 139375.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 4923854.0,
+      "meanValue": 820642.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 29,
+      "totalValue": 4959500.0,
+      "meanValue": 171017.24,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 290000.0,
+      "meanValue": 145000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 11,
+      "totalValue": 4935384.0,
+      "meanValue": 448671.27,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1232000.0,
+      "meanValue": 176000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 16,
+      "totalValue": 5803152.0,
+      "meanValue": 362697.0,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 2,
+      "totalValue": 1400000.0,
+      "meanValue": 700000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 14,
+      "totalValue": 2243500.0,
+      "meanValue": 160250.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 37,
+      "totalValue": 12112867.0,
+      "meanValue": 327374.78,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 67,
+      "totalValue": 21328378.0,
+      "meanValue": 318334.0,
+      "sourceGroups": 39
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 23,
+      "totalValue": 4908000.0,
+      "meanValue": 213391.3,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 19,
+      "totalValue": 3063460.0,
+      "meanValue": 161234.74,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 31,
+      "totalValue": 8013520.0,
+      "meanValue": 258500.65,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 628000.0,
+      "meanValue": 209333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 270000.0,
+      "meanValue": 135000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 76,
+      "totalValue": 31541199.0,
+      "meanValue": 415015.78,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 18,
+      "totalValue": 3658000.0,
+      "meanValue": 203222.22,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 45,
+      "totalValue": 34654345.0,
+      "meanValue": 770096.56,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1149223.0,
+      "meanValue": 229844.6,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 7,
+      "totalValue": 1970000.0,
+      "meanValue": 281428.57,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2023-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 5698444.0,
+      "meanValue": 5698444.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 103,
+      "totalValue": 19947680.0,
+      "meanValue": 193666.8,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 200000.0,
+      "meanValue": 200000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 340000.0,
+      "meanValue": 170000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 2381482.0,
+      "meanValue": 793827.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 26,
+      "totalValue": 4797000.0,
+      "meanValue": 184500.0,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 271000.0,
+      "meanValue": 135500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 10,
+      "totalValue": 4474318.0,
+      "meanValue": 447431.8,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1804719.0,
+      "meanValue": 257817.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 34,
+      "totalValue": 11836935.0,
+      "meanValue": 348145.15,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1444000.0,
+      "meanValue": 160444.44,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 52,
+      "totalValue": 16758355.0,
+      "meanValue": 322276.06,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 95,
+      "totalValue": 32004886.0,
+      "meanValue": 336893.54,
+      "sourceGroups": 39
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 4,
+      "totalValue": 982000.0,
+      "meanValue": 245500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 28,
+      "totalValue": 4631000.0,
+      "meanValue": 165392.86,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 42,
+      "totalValue": 10705000.0,
+      "meanValue": 254880.95,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 5,
+      "totalValue": 1060000.0,
+      "meanValue": 212000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1186250.0,
+      "meanValue": 169464.29,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 86,
+      "totalValue": 36959623.0,
+      "meanValue": 429763.06,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 23,
+      "totalValue": 4872000.0,
+      "meanValue": 211826.09,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 39,
+      "totalValue": 30649795.0,
+      "meanValue": 785892.18,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 282000.0,
+      "meanValue": 282000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 9,
+      "totalValue": 2900000.0,
+      "meanValue": 322222.22,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2023-Q2",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 1700000.0,
+      "meanValue": 1700000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 107,
+      "totalValue": 21767992.0,
+      "meanValue": 203439.18,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 620000.0,
+      "meanValue": 155000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 4216277.0,
+      "meanValue": 702712.83,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 4595000.0,
+      "meanValue": 191458.33,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 15,
+      "totalValue": 7609612.0,
+      "meanValue": 507307.47,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 990000.0,
+      "meanValue": 198000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 30,
+      "totalValue": 8946138.0,
+      "meanValue": 298204.6,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 14,
+      "totalValue": 2608000.0,
+      "meanValue": 186285.71,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 93,
+      "totalValue": 32849908.0,
+      "meanValue": 353224.82,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 116,
+      "totalValue": 39467870.0,
+      "meanValue": 340240.26,
+      "sourceGroups": 45
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 11,
+      "totalValue": 2618000.0,
+      "meanValue": 238000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 22,
+      "totalValue": 3774630.0,
+      "meanValue": 171574.09,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 41,
+      "totalValue": 11220500.0,
+      "meanValue": 273670.73,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1078651.0,
+      "meanValue": 154093.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 69,
+      "totalValue": 30097415.0,
+      "meanValue": 436194.42,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 14,
+      "totalValue": 2986000.0,
+      "meanValue": 213285.71,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 68,
+      "totalValue": 55046409.0,
+      "meanValue": 809506.01,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 764118.0,
+      "meanValue": 254706.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 306000.0,
+      "meanValue": 306000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 3,
+      "totalValue": 880000.0,
+      "meanValue": 293333.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 114,
+      "totalValue": 23839145.0,
+      "meanValue": 209115.31,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1560000.0,
+      "meanValue": 173333.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 2640208.0,
+      "meanValue": 880069.33,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 570000.0,
+      "meanValue": 285000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 39,
+      "totalValue": 7618822.0,
+      "meanValue": 195354.41,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 555000.0,
+      "meanValue": 138750.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 11817767.0,
+      "meanValue": 513815.96,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 2762602.0,
+      "meanValue": 306955.78,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 47,
+      "totalValue": 17839150.0,
+      "meanValue": 379556.38,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 520000.0,
+      "meanValue": 520000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 20,
+      "totalValue": 3574948.0,
+      "meanValue": 178747.4,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 113,
+      "totalValue": 43866966.0,
+      "meanValue": 388203.24,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 108,
+      "totalValue": 42130006.0,
+      "meanValue": 390092.65,
+      "sourceGroups": 37
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 5,
+      "totalValue": 1282000.0,
+      "meanValue": 256400.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 21,
+      "totalValue": 3517250.0,
+      "meanValue": 167488.1,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 49,
+      "totalValue": 13023824.0,
+      "meanValue": 265792.33,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 965000.0,
+      "meanValue": 160833.33,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 78,
+      "totalValue": 36956412.0,
+      "meanValue": 473800.15,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 20,
+      "totalValue": 4497000.0,
+      "meanValue": 224850.0,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 48,
+      "totalValue": 42746633.0,
+      "meanValue": 890554.85,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 1064629.0,
+      "meanValue": 266157.25,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 843795.0,
+      "meanValue": 421897.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 230000.0,
+      "meanValue": 230000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2023-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 335000.0,
+      "meanValue": 335000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 135,
+      "totalValue": 30003054.0,
+      "meanValue": 222244.84,
+      "sourceGroups": 26
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1780000.0,
+      "meanValue": 178000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 2939830.0,
+      "meanValue": 734957.5,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 40,
+      "totalValue": 8022856.0,
+      "meanValue": 200571.4,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 453000.0,
+      "meanValue": 151000.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 11711652.0,
+      "meanValue": 509202.26,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 569369.0,
+      "meanValue": 284684.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 47,
+      "totalValue": 15408478.0,
+      "meanValue": 327839.96,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 3,
+      "totalValue": 2217000.0,
+      "meanValue": 739000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1100432.0,
+      "meanValue": 183405.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 110,
+      "totalValue": 41079393.0,
+      "meanValue": 373449.03,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 132,
+      "totalValue": 47098905.0,
+      "meanValue": 356809.89,
+      "sourceGroups": 47
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 13,
+      "totalValue": 3991250.0,
+      "meanValue": 307019.23,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 28,
+      "totalValue": 4604832.0,
+      "meanValue": 164458.29,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 50,
+      "totalValue": 14659361.0,
+      "meanValue": 293187.22,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 7,
+      "totalValue": 2167710.0,
+      "meanValue": 309672.86,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 600000.0,
+      "meanValue": 150000.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 97,
+      "totalValue": 45117525.0,
+      "meanValue": 465129.12,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 42,
+      "totalValue": 8659000.0,
+      "meanValue": 206166.67,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 50,
+      "totalValue": 42829883.0,
+      "meanValue": 856597.66,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 556000.0,
+      "meanValue": 278000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 2102184.0,
+      "meanValue": 420436.8,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1686547.0,
+      "meanValue": 240935.29,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 6,
+      "totalValue": 2165000.0,
+      "meanValue": 360833.33,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 4470000.0,
+      "meanValue": 1490000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 2000000.0,
+      "meanValue": 2000000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 162,
+      "totalValue": 35964771.0,
+      "meanValue": 222004.76,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 1829307.0,
+      "meanValue": 182930.7,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 5502126.0,
+      "meanValue": 917021.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 28,
+      "totalValue": 5547763.0,
+      "meanValue": 198134.39,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 338000.0,
+      "meanValue": 112666.67,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 26,
+      "totalValue": 14123845.0,
+      "meanValue": 543224.81,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 2784671.0,
+      "meanValue": 309407.89,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 39,
+      "totalValue": 15120015.0,
+      "meanValue": 387692.69,
+      "sourceGroups": 13
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 1000000.0,
+      "meanValue": 1000000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 14,
+      "totalValue": 2844400.0,
+      "meanValue": 203171.43,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 105,
+      "totalValue": 40063087.0,
+      "meanValue": 381553.21,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 118,
+      "totalValue": 49676543.0,
+      "meanValue": 420987.65,
+      "sourceGroups": 45
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 9,
+      "totalValue": 3014050.0,
+      "meanValue": 334894.44,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 25,
+      "totalValue": 4720000.0,
+      "meanValue": 188800.0,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 43,
+      "totalValue": 13303663.0,
+      "meanValue": 309387.51,
+      "sourceGroups": 26
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 5,
+      "totalValue": 1620000.0,
+      "meanValue": 324000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 107,
+      "totalValue": 53406865.0,
+      "meanValue": 499129.58,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 19,
+      "totalValue": 4480000.0,
+      "meanValue": 235789.47,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 53727503.0,
+      "meanValue": 880778.74,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 2109142.0,
+      "meanValue": 263642.75,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 8,
+      "totalValue": 3612924.0,
+      "meanValue": 451615.5,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 742404.0,
+      "meanValue": 247468.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 8,
+      "totalValue": 2890000.0,
+      "meanValue": 361250.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 1963663.0,
+      "meanValue": 1963663.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q2",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 6920000.0,
+      "meanValue": 6920000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 190,
+      "totalValue": 45185153.0,
+      "meanValue": 237816.59,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 3,
+      "totalValue": 1700000.0,
+      "meanValue": 566666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 2,
+      "totalValue": 1500000.0,
+      "meanValue": 750000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1516406.0,
+      "meanValue": 168489.56,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 10,
+      "totalValue": 8900735.0,
+      "meanValue": 890073.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 36,
+      "totalValue": 7996702.0,
+      "meanValue": 222130.61,
+      "sourceGroups": 20
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 865000.0,
+      "meanValue": 144166.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 42,
+      "totalValue": 21035988.0,
+      "meanValue": 500856.86,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 2107079.0,
+      "meanValue": 301011.29,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 45,
+      "totalValue": 18362760.0,
+      "meanValue": 408061.33,
+      "sourceGroups": 13
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1304000.0,
+      "meanValue": 217333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 103,
+      "totalValue": 39339253.0,
+      "meanValue": 381934.5,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 155,
+      "totalValue": 68213396.0,
+      "meanValue": 440086.43,
+      "sourceGroups": 45
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 14,
+      "totalValue": 4412500.0,
+      "meanValue": 315178.57,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 34,
+      "totalValue": 6599130.0,
+      "meanValue": 194092.06,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 55,
+      "totalValue": 17340500.0,
+      "meanValue": 315281.82,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 7,
+      "totalValue": 2220000.0,
+      "meanValue": 317142.86,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 959250.0,
+      "meanValue": 191850.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 119,
+      "totalValue": 61432864.0,
+      "meanValue": 516242.55,
+      "sourceGroups": 30
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 19,
+      "totalValue": 4601000.0,
+      "meanValue": 242157.89,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 57,
+      "totalValue": 57470779.0,
+      "meanValue": 1008259.28,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1300000.0,
+      "meanValue": 260000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 2867423.0,
+      "meanValue": 409631.86,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 753707.0,
+      "meanValue": 251235.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 300000.0,
+      "meanValue": 300000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 19,
+      "totalValue": 9497050.0,
+      "meanValue": 499844.74,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 744630.0,
+      "meanValue": 744630.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q3",
+      "district": "Zorah",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 399000.0,
+      "meanValue": 399000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 180,
+      "totalValue": 48432958.0,
+      "meanValue": 269071.99,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 2315369.0,
+      "meanValue": 210488.09,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 1880000.0,
+      "meanValue": 1880000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 10,
+      "totalValue": 7646516.0,
+      "meanValue": 764651.6,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 1000000.0,
+      "meanValue": 333333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 47,
+      "totalValue": 10193000.0,
+      "meanValue": 216872.34,
+      "sourceGroups": 19
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 120000.0,
+      "meanValue": 120000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 43,
+      "totalValue": 26236553.0,
+      "meanValue": 610152.4,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 2285721.0,
+      "meanValue": 326531.57,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 31,
+      "totalValue": 12910078.0,
+      "meanValue": 416454.13,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 2035010.0,
+      "meanValue": 226112.22,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 125,
+      "totalValue": 47561915.0,
+      "meanValue": 380495.32,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 158,
+      "totalValue": 70043772.0,
+      "meanValue": 443315.01,
+      "sourceGroups": 49
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 10,
+      "totalValue": 3528000.0,
+      "meanValue": 352800.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 42,
+      "totalValue": 8606260.0,
+      "meanValue": 204910.95,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 58,
+      "totalValue": 19933720.0,
+      "meanValue": 343684.83,
+      "sourceGroups": 34
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 7,
+      "totalValue": 2456510.0,
+      "meanValue": 350930.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 2391000.0,
+      "meanValue": 199250.0,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 96,
+      "totalValue": 47229602.0,
+      "meanValue": 491975.02,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 28,
+      "totalValue": 7387019.0,
+      "meanValue": 263822.11,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 58,
+      "totalValue": 54382907.0,
+      "meanValue": 937636.33,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 820000.0,
+      "meanValue": 273333.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 10,
+      "totalValue": 4369493.0,
+      "meanValue": 436949.3,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 485013.0,
+      "meanValue": 242506.5,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Zahya",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 300000.0,
+      "meanValue": 300000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 60,
+      "totalValue": 40731253.0,
+      "meanValue": 678854.22,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2024-Q4",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 5057602.0,
+      "meanValue": 1011520.4,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 188,
+      "totalValue": 50445618.0,
+      "meanValue": 268327.76,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 9,
+      "totalValue": 1977739.0,
+      "meanValue": 219748.78,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 3150000.0,
+      "meanValue": 787500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 1150000.0,
+      "meanValue": 383333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 35,
+      "totalValue": 8403076.0,
+      "meanValue": 240087.89,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 1177000.0,
+      "meanValue": 147125.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 26669619.0,
+      "meanValue": 579774.33,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 3645452.0,
+      "meanValue": 303787.67,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 9268246.0,
+      "meanValue": 386176.92,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 2685912.0,
+      "meanValue": 244173.82,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 94,
+      "totalValue": 34948007.0,
+      "meanValue": 371787.31,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 108,
+      "totalValue": 52039570.0,
+      "meanValue": 481847.87,
+      "sourceGroups": 41
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 6,
+      "totalValue": 2300000.0,
+      "meanValue": 383333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 32,
+      "totalValue": 7020903.0,
+      "meanValue": 219403.22,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 41,
+      "totalValue": 14497750.0,
+      "meanValue": 353603.66,
+      "sourceGroups": 26
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 6,
+      "totalValue": 1900000.0,
+      "meanValue": 316666.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 613000.0,
+      "meanValue": 204333.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 96,
+      "totalValue": 49477915.0,
+      "meanValue": 515394.95,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 23,
+      "totalValue": 6232765.0,
+      "meanValue": 270989.78,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 56,
+      "totalValue": 53167812.0,
+      "meanValue": 949425.21,
+      "sourceGroups": 16
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 1070000.0,
+      "meanValue": 267500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 2689106.0,
+      "meanValue": 448184.33,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 506432.0,
+      "meanValue": 253216.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 29,
+      "totalValue": 19924408.0,
+      "meanValue": 687048.55,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2025-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 4,
+      "totalValue": 22847300.0,
+      "meanValue": 5711825.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Aalia",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 2061920.0,
+      "meanValue": 515480.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 169,
+      "totalValue": 50014797.0,
+      "meanValue": 295945.54,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 540000.0,
+      "meanValue": 540000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 2670689.0,
+      "meanValue": 242789.91,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 16,
+      "totalValue": 29027809.0,
+      "meanValue": 1814238.06,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 6,
+      "totalValue": 4940122.0,
+      "meanValue": 823353.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 245000.0,
+      "meanValue": 245000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 55,
+      "totalValue": 12818500.0,
+      "meanValue": 233063.64,
+      "sourceGroups": 22
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 923500.0,
+      "meanValue": 184700.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 35,
+      "totalValue": 19937694.0,
+      "meanValue": 569648.4,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 3405779.0,
+      "meanValue": 340577.9,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 32,
+      "totalValue": 13707302.0,
+      "meanValue": 428353.19,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 2439330.0,
+      "meanValue": 243933.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 86,
+      "totalValue": 34741445.0,
+      "meanValue": 403970.29,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 122,
+      "totalValue": 57812188.0,
+      "meanValue": 473870.39,
+      "sourceGroups": 43
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 9,
+      "totalValue": 3805000.0,
+      "meanValue": 422777.78,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 34,
+      "totalValue": 7281500.0,
+      "meanValue": 214161.76,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 16608375.0,
+      "meanValue": 361051.63,
+      "sourceGroups": 27
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 7,
+      "totalValue": 2483048.0,
+      "meanValue": 354721.14,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 1500000.0,
+      "meanValue": 187500.0,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 116,
+      "totalValue": 65194069.0,
+      "meanValue": 562017.84,
+      "sourceGroups": 36
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 3510850.0,
+      "meanValue": 292570.83,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 44170518.0,
+      "meanValue": 960228.65,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 260000.0,
+      "meanValue": 260000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 3627709.0,
+      "meanValue": 518244.14,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 723541.0,
+      "meanValue": 241180.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 20,
+      "totalValue": 15319100.0,
+      "meanValue": 765955.0,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 28886685.0,
+      "meanValue": 4126669.29,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2025-Q2",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 25694193.0,
+      "meanValue": 12847096.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Aalia",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 1192740.0,
+      "meanValue": 596370.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 206,
+      "totalValue": 68095783.0,
+      "meanValue": 330562.05,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 16,
+      "totalValue": 3519483.0,
+      "meanValue": 219967.69,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 7,
+      "totalValue": 12831528.0,
+      "meanValue": 1833075.43,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 3297594.0,
+      "meanValue": 824398.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 400000.0,
+      "meanValue": 400000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 54,
+      "totalValue": 13771500.0,
+      "meanValue": 255027.78,
+      "sourceGroups": 25
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 738000.0,
+      "meanValue": 184500.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 24,
+      "totalValue": 14420340.0,
+      "meanValue": 600847.5,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1551139.0,
+      "meanValue": 310227.8,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 55,
+      "totalValue": 24921504.0,
+      "meanValue": 453118.25,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 19,
+      "totalValue": 4557550.0,
+      "meanValue": 239871.05,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 147,
+      "totalValue": 58143909.0,
+      "meanValue": 395536.8,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 140,
+      "totalValue": 69047152.0,
+      "meanValue": 493193.94,
+      "sourceGroups": 47
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 12,
+      "totalValue": 5021000.0,
+      "meanValue": 418416.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 31,
+      "totalValue": 7137874.0,
+      "meanValue": 230254.0,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 45,
+      "totalValue": 16358660.0,
+      "meanValue": 363525.78,
+      "sourceGroups": 26
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 15,
+      "totalValue": 5152310.0,
+      "meanValue": 343487.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 13,
+      "totalValue": 2853139.0,
+      "meanValue": 219472.23,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 132,
+      "totalValue": 75073804.0,
+      "meanValue": 568740.94,
+      "sourceGroups": 36
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 17,
+      "totalValue": 4981000.0,
+      "meanValue": 293000.0,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 46,
+      "totalValue": 42479786.0,
+      "meanValue": 923473.61,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1770000.0,
+      "meanValue": 354000.0,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 12,
+      "totalValue": 5392925.0,
+      "meanValue": 449410.42,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 905000.0,
+      "meanValue": 301666.67,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 750000.0,
+      "meanValue": 750000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 21,
+      "totalValue": 11905688.0,
+      "meanValue": 566937.52,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2025-Q3",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 3802950.0,
+      "meanValue": 3802950.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Aalia",
+      "propertyType": "Apartment",
+      "sales": 2,
+      "totalValue": 950500.0,
+      "meanValue": 475250.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 169,
+      "totalValue": 62224701.0,
+      "meanValue": 368193.5,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 500000.0,
+      "meanValue": 500000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 35,
+      "totalValue": 9368762.0,
+      "meanValue": 267678.91,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 8,
+      "totalValue": 15990000.0,
+      "meanValue": 1998750.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 13,
+      "totalValue": 9936056.0,
+      "meanValue": 764312.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 220000.0,
+      "meanValue": 220000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 40,
+      "totalValue": 11189999.0,
+      "meanValue": 279749.97,
+      "sourceGroups": 23
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 350000.0,
+      "meanValue": 350000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 4,
+      "totalValue": 790000.0,
+      "meanValue": 197500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 33,
+      "totalValue": 18477707.0,
+      "meanValue": 559930.52,
+      "sourceGroups": 7
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 3863059.0,
+      "meanValue": 321921.58,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 35,
+      "totalValue": 17667971.0,
+      "meanValue": 504799.17,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 20,
+      "totalValue": 5356628.0,
+      "meanValue": 267831.4,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 96,
+      "totalValue": 39428973.0,
+      "meanValue": 410718.47,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 146,
+      "totalValue": 74972022.0,
+      "meanValue": 513507.0,
+      "sourceGroups": 46
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 8,
+      "totalValue": 3410000.0,
+      "meanValue": 426250.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 27,
+      "totalValue": 6025000.0,
+      "meanValue": 223148.15,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 54,
+      "totalValue": 20809500.0,
+      "meanValue": 385361.11,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 14,
+      "totalValue": 6305000.0,
+      "meanValue": 450357.14,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 2743000.0,
+      "meanValue": 228583.33,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 122,
+      "totalValue": 70916237.0,
+      "meanValue": 581280.63,
+      "sourceGroups": 33
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 24,
+      "totalValue": 6935949.0,
+      "meanValue": 288997.88,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 56,
+      "totalValue": 62124795.0,
+      "meanValue": 1109371.34,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 2143000.0,
+      "meanValue": 357166.67,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 18,
+      "totalValue": 8654787.0,
+      "meanValue": 480821.5,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 6,
+      "totalValue": 1789283.0,
+      "meanValue": 298213.83,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Zahya",
+      "propertyType": "Apartment",
+      "sales": 1,
+      "totalValue": 485000.0,
+      "meanValue": 485000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 39,
+      "totalValue": 27325285.0,
+      "meanValue": 700648.33,
+      "sourceGroups": 12
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 6637285.0,
+      "meanValue": 2212428.33,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2025-Q4",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 1,
+      "totalValue": 2750000.0,
+      "meanValue": 2750000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Aalia",
+      "propertyType": "Apartment",
+      "sales": 3,
+      "totalValue": 1627100.0,
+      "meanValue": 542366.67,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 145,
+      "totalValue": 56138304.0,
+      "meanValue": 387160.72,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 31,
+      "totalValue": 7452607.0,
+      "meanValue": 240406.68,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 3655000.0,
+      "meanValue": 1827500.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 7,
+      "totalValue": 4950884.0,
+      "meanValue": 707269.14,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 400000.0,
+      "meanValue": 400000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 38,
+      "totalValue": 11719250.0,
+      "meanValue": 308401.32,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 730000.0,
+      "meanValue": 730000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1410000.0,
+      "meanValue": 201428.57,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 25,
+      "totalValue": 12517399.0,
+      "meanValue": 500695.96,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 3,
+      "totalValue": 1009139.0,
+      "meanValue": 336379.67,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 38,
+      "totalValue": 18947499.0,
+      "meanValue": 498618.39,
+      "sourceGroups": 15
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 11,
+      "totalValue": 3030310.0,
+      "meanValue": 275482.73,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 96,
+      "totalValue": 39430262.0,
+      "meanValue": 410731.9,
+      "sourceGroups": 18
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 107,
+      "totalValue": 55367410.0,
+      "meanValue": 517452.43,
+      "sourceGroups": 45
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 12,
+      "totalValue": 4480000.0,
+      "meanValue": 373333.33,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 12,
+      "totalValue": 2799000.0,
+      "meanValue": 233250.0,
+      "sourceGroups": 8
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 34,
+      "totalValue": 13619250.0,
+      "meanValue": 400566.18,
+      "sourceGroups": 24
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 9,
+      "totalValue": 4525000.0,
+      "meanValue": 502777.78,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 8,
+      "totalValue": 2004000.0,
+      "meanValue": 250500.0,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 83,
+      "totalValue": 53180250.0,
+      "meanValue": 640725.9,
+      "sourceGroups": 29
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 18,
+      "totalValue": 5452217.0,
+      "meanValue": 302900.94,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 61,
+      "totalValue": 61506418.0,
+      "meanValue": 1008301.93,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 580000.0,
+      "meanValue": 290000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 28,
+      "totalValue": 15962088.0,
+      "meanValue": 570074.57,
+      "sourceGroups": 21
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 10,
+      "totalValue": 3412283.0,
+      "meanValue": 341228.3,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 20,
+      "totalValue": 12570557.0,
+      "meanValue": 628527.85,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 8365209.0,
+      "meanValue": 1673041.8,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2026-Q1",
+      "district": "Zorah",
+      "propertyType": "Villa",
+      "sales": 2,
+      "totalValue": 19700000.0,
+      "meanValue": 9850000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aalia",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 2122057.0,
+      "meanValue": 530514.25,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aamra",
+      "propertyType": "Apartment",
+      "sales": 95,
+      "totalValue": 33659359.0,
+      "meanValue": 354309.04,
+      "sourceGroups": 26
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aamra",
+      "propertyType": "Office",
+      "sales": 1,
+      "totalValue": 450000.0,
+      "meanValue": 450000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aamra",
+      "propertyType": "Shop",
+      "sales": 1,
+      "totalValue": 650000.0,
+      "meanValue": 650000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aamra",
+      "propertyType": "Studio",
+      "sales": 16,
+      "totalValue": 4075600.0,
+      "meanValue": 254725.0,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Aamra",
+      "propertyType": "Villa",
+      "sales": 7,
+      "totalValue": 13562155.0,
+      "meanValue": 1937450.71,
+      "sourceGroups": 3
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Ajman Industrial 2",
+      "propertyType": "Apartment",
+      "sales": 4,
+      "totalValue": 3523214.0,
+      "meanValue": 880803.5,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Apartment",
+      "sales": 35,
+      "totalValue": 10213809.0,
+      "meanValue": 291823.11,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Humaideya 1",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1451000.0,
+      "meanValue": 207285.71,
+      "sourceGroups": 4
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Apartment",
+      "sales": 17,
+      "totalValue": 10521469.0,
+      "meanValue": 618909.94,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Liwara 2",
+      "propertyType": "Studio",
+      "sales": 1,
+      "totalValue": 290000.0,
+      "meanValue": 290000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Apartment",
+      "sales": 23,
+      "totalValue": 10626200.0,
+      "meanValue": 462008.7,
+      "sourceGroups": 11
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Nuaimeya 1",
+      "propertyType": "Studio",
+      "sales": 5,
+      "totalValue": 1434710.0,
+      "meanValue": 286942.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Nuaimeya 3",
+      "propertyType": "Apartment",
+      "sales": 64,
+      "totalValue": 25479494.0,
+      "meanValue": 398117.09,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Apartment",
+      "sales": 79,
+      "totalValue": 38560927.0,
+      "meanValue": 488113.0,
+      "sourceGroups": 40
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Office",
+      "sales": 4,
+      "totalValue": 2140000.0,
+      "meanValue": 535000.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 1",
+      "propertyType": "Studio",
+      "sales": 15,
+      "totalValue": 3704500.0,
+      "meanValue": 246966.67,
+      "sourceGroups": 9
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Apartment",
+      "sales": 28,
+      "totalValue": 10391867.0,
+      "meanValue": 371138.11,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Office",
+      "sales": 10,
+      "totalValue": 4805000.0,
+      "meanValue": 480500.0,
+      "sourceGroups": 1
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 2",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 1749000.0,
+      "meanValue": 249857.14,
+      "sourceGroups": 5
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Apartment",
+      "sales": 62,
+      "totalValue": 38985471.0,
+      "meanValue": 628797.92,
+      "sourceGroups": 28
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rashideya 3",
+      "propertyType": "Studio",
+      "sales": 23,
+      "totalValue": 7210944.0,
+      "meanValue": 313519.3,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Apartment",
+      "sales": 37,
+      "totalValue": 37770174.0,
+      "meanValue": 1020815.51,
+      "sourceGroups": 14
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Rumaila 2",
+      "propertyType": "Studio",
+      "sales": 2,
+      "totalValue": 972000.0,
+      "meanValue": 486000.0,
+      "sourceGroups": 2
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Apartment",
+      "sales": 19,
+      "totalValue": 10132537.0,
+      "meanValue": 533291.42,
+      "sourceGroups": 17
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Yasmeen",
+      "propertyType": "Studio",
+      "sales": 7,
+      "totalValue": 2466500.0,
+      "meanValue": 352357.14,
+      "sourceGroups": 6
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Zahya",
+      "propertyType": "Villa",
+      "sales": 11,
+      "totalValue": 9088914.0,
+      "meanValue": 826264.91,
+      "sourceGroups": 10
+    },
+    {
+      "period": "2026-Q2",
+      "district": "Zorah",
+      "propertyType": "Apartment",
+      "sales": 5,
+      "totalValue": 9001106.0,
+      "meanValue": 1800221.2,
+      "sourceGroups": 4
+    }
+  ],
+  "sourceSha256": "801cafef1f269d919ace2282f4f5cec8e7a021ce0241eba040f904a9fd672afd",
+  "metadataSha256": "fda4ed9247db891ad2bd189be3e2176c1442603ae14f8d712ce0eb0d4bfdc336"
+}
