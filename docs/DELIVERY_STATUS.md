@@ -2,6 +2,12 @@
 
 ## Public application
 
+22 December validation update: [December rental holdout](RENTAL_HOLDOUT_2026-12-22.md)
+evaluated the unchanged model on 24,475 eligible contracts excluded from earlier
+training, calibration and testing. MAE was AED 12,928 versus AED 18,678 for the
+baseline. This is a separate retrospective cohort, not a prospective live trial
+or approval of every selected segment.
+
 22 December: the [separate rental serving contract](RENTAL_API_2026-12-22.md)
 and API monitoring are deployed with predictions disabled. 65 Python and 28
 TypeScript tests passed; live endpoint checks passed. Independent model
