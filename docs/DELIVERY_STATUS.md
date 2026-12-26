@@ -2,6 +2,12 @@
 
 ## Public application
 
+26 December model update: [post-freeze rental audit](RENTAL_FORWARD_2026-12-26.md)
+evaluates 2,535 contracts starting 23-25 December with the frozen model and prior
+segment selection. MAE is AED 12,083 versus AED 16,609 for the baseline. No
+individual segment reaches 200 new observations, so no production approval is
+inferred. The sales source still ends on 14 December.
+
 Current acceptance, 26 December: CI passed 88 Python tests, 28 TypeScript tests
 and a 48-page build. [Browser acceptance](BROWSER_ACCEPTANCE_2026-12-26.md) adds
 37 passing desktop/mobile cases in CI, including accessibility scans, layout,
