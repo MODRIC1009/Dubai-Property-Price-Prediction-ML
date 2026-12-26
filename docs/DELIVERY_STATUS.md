@@ -3,7 +3,9 @@
 ## Public application
 
 Current acceptance, 26 December: CI passed 88 Python tests, 28 TypeScript tests
-and a 48-page build. Production checks passed across 15 pages with the database
+and a 48-page build. [Browser acceptance](BROWSER_ACCEPTANCE_2026-12-26.md) adds
+37 passing desktop/mobile cases in CI, including accessibility scans, layout,
+runtime errors and core interaction journeys. Production checks passed across 15 pages with the database
 required. API health passed with both models unavailable. All seven emirates
 have official historical housing-support counts, distinct from market prices.
 
