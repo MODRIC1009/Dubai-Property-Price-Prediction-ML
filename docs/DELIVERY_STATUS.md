@@ -2,6 +2,11 @@
 
 ## Public application
 
+26 December: [seven-emirate housing-support evidence](HOUSING_SUPPORT_2026-12-26.md)
+adds verified CC BY 4.0 policy counts for 2020–2022. This is historical public
+housing data for every emirate, explicitly distinct from current sales/rental
+coverage or approved valuations.
+
 22 December coverage update: [official Ajman unit sales](AJMAN_2026-12-22.md)
 adds 29 reported quarters of licensed aggregate evidence and a dedicated market
 page. The public API worked without login; this supersedes the earlier inferred

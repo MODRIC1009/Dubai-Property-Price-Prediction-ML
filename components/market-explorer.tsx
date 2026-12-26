@@ -36,6 +36,7 @@ export function MarketExplorer({
           <ArrowUpRight size={14} />
         </Link>
         {" "}<Link href="/market/ajman" className="button secondary">Ajman quarterly unit sales <ArrowUpRight size={14} /></Link>
+        {" "}<Link href="/market/housing-support" className="button secondary">Seven-emirate housing support · 2020–2022 <ArrowUpRight size={14} /></Link>
       </p>
       <div className="filter-panel">
         <label>
