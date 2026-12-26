@@ -103,7 +103,7 @@ export function RentalExplorer({ data }: { data: Data }) {
                 <th scope="row">{r.community}</th>
                 <td>{r.segment}</td>
                 <td>{money(r.annualRent)}</td>
-                <td>{r.contracts.toLocaleString()}</td>
+                <td>{r.contracts.toLocaleString("en-AE")}</td>
                 <td>
                   <a href={r.url} target="_blank" rel="noreferrer">
                     Source

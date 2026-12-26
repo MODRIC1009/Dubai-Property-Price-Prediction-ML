@@ -160,7 +160,8 @@ export function MarketExplorer({
             </div>
             <div
               className="market-bars"
-              role="img"
+              role="region"
+              tabIndex={0}
               aria-label="Monthly registered sales values. Exact values are in the table below."
             >
               {rows.map((r) => (

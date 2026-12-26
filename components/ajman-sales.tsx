@@ -24,7 +24,7 @@ export function AjmanSales() {
       <label>Search district<input value={query} onChange={e => setQuery(e.target.value)} placeholder="Rashideya" /></label>
     </div>
     <div className="stat-strip">
-      <div><span>REPORTED SALES IN SELECTION</span><strong className="stat-text">{rows.length ? sales.toLocaleString() : "Not reported"}</strong></div>
+      <div><span>REPORTED SALES IN SELECTION</span><strong className="stat-text">{rows.length ? sales.toLocaleString("en-AE") : "Not reported"}</strong></div>
       <div><span>REPORTED VALUE</span><strong className="stat-text">{rows.length ? money(total) : "Not reported"}</strong></div>
       <div><span>MEAN VALUE PER SALE</span><strong className="stat-text">{sales ? money(total/sales) : "Not available"}</strong></div>
     </div>
@@ -32,14 +32,14 @@ export function AjmanSales() {
     <div className="research-table" role="region" aria-label="Ajman quarterly sales, scroll horizontally for all columns" tabIndex={0}>
       <table><caption>{period} · reported unit sales in development projects · AED</caption>
         <thead><tr><th scope="col">District</th><th scope="col">Type</th><th scope="col">Sales</th><th scope="col">Total value</th><th scope="col">Mean value per sale</th></tr></thead>
-        <tbody>{rows.map(r => <tr key={`${r.district}|${r.propertyType}`}><th scope="row">{r.district}</th><td>{r.propertyType}</td><td>{r.sales.toLocaleString()}</td><td>{money(r.totalValue)}</td><td>{money(r.meanValue)}</td></tr>)}</tbody>
+        <tbody>{rows.map(r => <tr key={`${r.district}|${r.propertyType}`}><th scope="row">{r.district}</th><td>{r.propertyType}</td><td>{r.sales.toLocaleString("en-AE")}</td><td>{money(r.totalValue)}</td><td>{money(r.meanValue)}</td></tr>)}</tbody>
       </table>
     </div>
     {!rows.length && <p>No groups match. Clear the district search or choose another property type.</p>}
     <section className="panel section"><h2>Source and quality notes</h2>
       <p><a href={data.source}>{data.attribution}</a> · {data.license}. Source data processed {data.dataProcessed.slice(0,10)}; snapshot retrieved {data.retrieved}. This is a versioned snapshot, not a live transaction feed.</p>
       <ul className="prose-list">
-        <li>{data.sourceRows.toLocaleString()} source groups; {data.ambiguousRowsExcluded} rows with repeated group keys were excluded to avoid an ambiguous total.</li>
+        <li>{data.sourceRows.toLocaleString("en-AE")} source groups; {data.ambiguousRowsExcluded} rows with repeated group keys were excluded to avoid an ambiguous total.</li>
         <li>{data.swappedLanguageRows} rows had English/Arabic labels swapped. Display labels use the source’s supplied Latin value where the swap was explicit.</li>
         <li>No records were supplied for {data.missingPeriods.join(", ")}. Missing periods are not zero sales.</li>
         <li>The source has no unit size, individual transaction date or persistent property identity. These aggregates are not property-level ML training labels.</li>

@@ -85,9 +85,9 @@ export function AbuDhabiBenchmarks() {
               {sales.map((r) => (
                 <tr key={r.district}>
                   <th scope="row">{r.district}</th>
-                  <td>{r.sales.toLocaleString()}</td>
+                  <td>{r.sales.toLocaleString("en-AE")}</td>
                   <td>{money(r.medianPrice)}</td>
-                  <td>{r.medianPricePerSqft.toLocaleString()}</td>
+                  <td>{r.medianPricePerSqft.toLocaleString("en-AE")}</td>
                 </tr>
               ))}
             </tbody>
