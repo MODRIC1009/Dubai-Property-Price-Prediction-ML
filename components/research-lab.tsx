@@ -54,11 +54,11 @@ export function ResearchLab() {
         <h2>New challenger: stronger historical results</h2>
         <p>
           A separate categorical gradient-boosting model achieved AED{" "}
-          {Math.round(challenger.metrics.mae).toLocaleString()} mean absolute
+          {Math.round(challenger.metrics.mae).toLocaleString("en-AE")} mean absolute
           error versus AED{" "}
-          {Math.round(challenger.metrics.baseline_mae).toLocaleString()} for its
+          {Math.round(challenger.metrics.baseline_mae).toLocaleString("en-AE")} for its
           baseline, with {(challenger.metrics.median_ape * 100).toFixed(1)}%
-          median percentage error across {challenger.test_n.toLocaleString()}{" "}
+          median percentage error across {challenger.test_n.toLocaleString("en-AE")}{" "}
           transactions. Its 90% interval covered{" "}
           {(challenger.metrics.interval_coverage * 100).toFixed(1)}% of
           observations.
@@ -86,7 +86,7 @@ export function ResearchLab() {
         </p>
         <div className="research-table">
           <table>
-            <caption>Retrospective rental evaluation · {rentalRegistry.counts.test.toLocaleString()} test contracts</caption>
+            <caption>Retrospective rental evaluation · {rentalRegistry.counts.test.toLocaleString("en-AE")} test contracts</caption>
             <thead><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead>
             <tbody>
               <tr><th scope="row">Model mean absolute error</th><td>{currency(rentalRegistry.metrics.mae)}</td></tr>
@@ -122,8 +122,8 @@ export function ResearchLab() {
         </p>
         <p>
           Model error was AED{" "}
-          {Math.round(rentalStudy.metrics.mae).toLocaleString()} versus AED{" "}
-          {Math.round(rentalStudy.metrics.baseline_mae).toLocaleString()} for
+          {Math.round(rentalStudy.metrics.mae).toLocaleString("en-AE")} versus AED{" "}
+          {Math.round(rentalStudy.metrics.baseline_mae).toLocaleString("en-AE")} for
           the baseline. The experiment fails the baseline comparison, minimum
           test size and interval-width requirements.{" "}
           <strong>No rental predictions are enabled.</strong> Source licence: CC
@@ -146,7 +146,7 @@ export function ResearchLab() {
       <div className="stat-strip">
         <div>
           <span>HELD-OUT TRANSACTIONS</span>
-          <strong>{report.audit.test.toLocaleString()}</strong>
+          <strong>{report.audit.test.toLocaleString("en-AE")}</strong>
         </div>
         <div>
           <span>MEDIAN PERCENTAGE ERROR</span>
@@ -311,8 +311,8 @@ export function ResearchLab() {
       <section className="panel section">
         <h2>Data provenance and limitations</h2>
         <p>
-          {report.audit.inputRows.toLocaleString()} source rows;{" "}
-          {report.audit.retainedRows.toLocaleString()} retained after the
+          {report.audit.inputRows.toLocaleString("en-AE")} source rows;{" "}
+          {report.audit.retainedRows.toLocaleString("en-AE")} retained after the
           documented population filters. No synthetic transactions were added.
         </p>
         <ul className="prose-list">
