@@ -47,3 +47,13 @@ feature. Connected property-market data still covers four at differing levels:
 Dubai, Abu Dhabi, Ajman and RAK. Sharjah, Fujairah and UAQ do not gain sales/rental
 valuation coverage from housing-support counts. No production model approval or
 independent user-test result is created by this release.
+
+## Production verification - 26 December 2026
+
+- PR #9 merged; implementation `eea17b20535f130b27f908ce11add8cc67f92dd3`, merge `bb871fbcafc43220b860727d357adb7cee5523f9`.
+- Implementation CI run `51934346728` passed: 88 Python tests, 28 TypeScript tests and a 48-page build. Main CI run `51934490122` also passed.
+- Local full-suite verification encountered memory exhaustion; successful cloud CI supplies full-suite validation. Ten new housing tests passed locally.
+- Deployment `dpl_hrGdXBdPmXo83DMKSfYhd96WQ2HD` reached READY with the production domain assigned.
+- Production smoke checks passed for 15 pages with the database required, including housing snapshot assertions for seven emirates, 21 records and 6,537 decisions.
+- API health passed at `2026-12-26T10:29:43.930Z`; both production models remain unavailable as intended.
+- No paid plan, data source or inference provider was introduced. These checks are not independent user acceptance or real-device certification.

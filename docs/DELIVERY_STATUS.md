@@ -2,6 +2,19 @@
 
 ## Public application
 
+Current acceptance, 26 December: CI passed 88 Python tests, 28 TypeScript tests
+and a 48-page build. Production checks passed across 15 pages with the database
+required. API health passed with both models unavailable. All seven emirates
+have official historical housing-support counts, distinct from market prices.
+
+Still required for full flagship acceptance: suitable licensed sales/rental data
+for Sharjah, Fujairah and Umm Al Quwain; verified model identity/input semantics
+and release validation; approved inference and outcome monitoring; real-device,
+screen-reader and independent user acceptance evidence. The user agreed to
+arrange phone and second-person checks; no results were received. Broader
+proposed features listed below remain outside the delivered beta. Older dated
+entries retain their original evidence rather than current test counts.
+
 26 December: [seven-emirate housing-support evidence](HOUSING_SUPPORT_2026-12-26.md)
 adds verified CC BY 4.0 policy counts for 2020–2022. This is historical public
 housing data for every emirate, explicitly distinct from current sales/rental
@@ -80,13 +93,13 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 
 This is a functional beta, not the complete proposed flagship.
 
-1. Expand beyond the acquired free Dubai sale snapshot to licensed rental and other-emirate datasets. No CAPTCHA was bypassed or data-access application submitted.
+1. Dubai rental research, Abu Dhabi benchmarks, Ajman sales aggregates and RAK activity aggregates are connected. Obtain suitable licensed sales/rental evidence for Sharjah, Fujairah and Umm Al Quwain. Historical housing counts do not substitute for those datasets.
 2. Resolve property identity, unit-size definitions and authorized enrichment. Some official exports may lack bathrooms or stable unit IDs. Do not fabricate them; either join authorized sources or revise and re-evaluate the feature contract.
-3. Approve current models only after fresh forward evaluation. Both research models fail an overall release criterion. Do not lower thresholds or cherry-pick test segments to claim completion.
+3. Sales awaits a verified future cohort and serving-contract review. Rental research beats its baseline and has a separate December retrospective holdout, but identity, input semantics, source availability and independent segment validation remain unresolved. Do not lower thresholds or cherry-pick test segments to claim completion.
 4. Build genuine time-series market indices/forecasts only after longitudinal data is available. No simulated market trends are shown.
 5. Add scheduled property-level ingestion after obtaining an authorized source. The production warehouse is connected and seeded with geographic and aggregate report data, but contains no property-level observations or approved models.
 6. Obtain appropriate routing and amenity data before adding traffic-aware commutes or quantitative school/amenity scores.
-7. A daily public-repository health workflow is implemented; scheduling starts when merged to the default branch. Research inference is browser-side, with no paid endpoint. Outcome-based model monitoring awaits an approved model and future observed outcomes.
+7. Daily public-repository health and weekly frozen-sales evaluation workflows are merged. Research inference is browser-side, with no paid endpoint. Outcome-based model monitoring awaits an approved model and future observed outcomes.
 8. Conduct browser/mobile/accessibility and user acceptance testing. No interviews or real-user validation have been claimed.
 9. A conversational assistant, learned recommendations, listing anomaly models and image analysis are not implemented. They are subsequent features, not hidden mock endpoints.
 
