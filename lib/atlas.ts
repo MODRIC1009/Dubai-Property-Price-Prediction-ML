@@ -58,7 +58,7 @@ export const emirates: {
     name: "Ajman",
     arabic: "عجمان",
     source: "https://data.ajman.ae/",
-    access: "Dataset access request required",
+    access: "Official quarterly sales aggregates connected",
     description:
       "Coastal apartments and established residential communities in the northern emirates.",
   },

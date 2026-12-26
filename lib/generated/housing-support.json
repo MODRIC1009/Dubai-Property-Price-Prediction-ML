@@ -1,0 +1,149 @@
+{
+  "source": "https://data.ajman.ae/explore/dataset/2020-2022-housing-support-decision-issued-by-emirate/",
+  "license": "CC BY 4.0",
+  "publisher": "Ministry of Energy & Infrastructure",
+  "attribution": "Ministry of Energy & Infrastructure, via Ajman Data",
+  "retrieved": "2026-12-26",
+  "sourceProcessed": "2026-12-01T16:07:25.589000+00:00",
+  "dataCategory": "historical_housing_policy",
+  "metric": "housing_support_loan_decisions",
+  "unit": "decisions",
+  "years": [
+    2020,
+    2021,
+    2022
+  ],
+  "sourceRows": 21,
+  "propertyPredictions": false,
+  "priceData": false,
+  "rows": [
+    {
+      "emirate": "abu-dhabi",
+      "name": "Abu Dhabi",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 27
+        },
+        {
+          "year": 2021,
+          "decisions": 2
+        },
+        {
+          "year": 2022,
+          "decisions": 1
+        }
+      ]
+    },
+    {
+      "emirate": "dubai",
+      "name": "Dubai",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 235
+        },
+        {
+          "year": 2021,
+          "decisions": 108
+        },
+        {
+          "year": 2022,
+          "decisions": 16
+        }
+      ]
+    },
+    {
+      "emirate": "sharjah",
+      "name": "Sharjah",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 346
+        },
+        {
+          "year": 2021,
+          "decisions": 0
+        },
+        {
+          "year": 2022,
+          "decisions": 373
+        }
+      ]
+    },
+    {
+      "emirate": "ajman",
+      "name": "Ajman",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 426
+        },
+        {
+          "year": 2021,
+          "decisions": 385
+        },
+        {
+          "year": 2022,
+          "decisions": 584
+        }
+      ]
+    },
+    {
+      "emirate": "ras-al-khaimah",
+      "name": "Ras Al Khaimah",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 554
+        },
+        {
+          "year": 2021,
+          "decisions": 361
+        },
+        {
+          "year": 2022,
+          "decisions": 1375
+        }
+      ]
+    },
+    {
+      "emirate": "fujairah",
+      "name": "Fujairah",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 367
+        },
+        {
+          "year": 2021,
+          "decisions": 1
+        },
+        {
+          "year": 2022,
+          "decisions": 1042
+        }
+      ]
+    },
+    {
+      "emirate": "umm-al-quwain",
+      "name": "Umm Al Quwain",
+      "observations": [
+        {
+          "year": 2020,
+          "decisions": 87
+        },
+        {
+          "year": 2021,
+          "decisions": 9
+        },
+        {
+          "year": 2022,
+          "decisions": 238
+        }
+      ]
+    }
+  ],
+  "sourceSha256": "a9e85e2752d461f80f06cbde9687efeced59da30931be69c7be9dccb1ae36e9d",
+  "metadataSha256": "2e08363f67c51460294bf05398fb4c29aafb0cd51805513ff6264d5106b2d8bb"
+}
