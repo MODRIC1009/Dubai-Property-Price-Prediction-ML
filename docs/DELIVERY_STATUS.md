@@ -2,6 +2,11 @@
 
 ## Public application
 
+27 December: [frozen rental monitoring](RENTAL_MONITOR_2026-12-27.md) adds
+non-executable JSON inference with full-cohort parity and bounded weekly research
+checks. Monitoring never enables serving. Local verification now includes 108
+Python tests; cloud rollout evidence is recorded in the linked release note.
+
 26 December model update: [post-freeze rental audit](RENTAL_FORWARD_2026-12-26.md)
 evaluates 2,535 contracts starting 23-25 December with the frozen model and prior
 segment selection. MAE is AED 12,083 versus AED 16,609 for the baseline. No
