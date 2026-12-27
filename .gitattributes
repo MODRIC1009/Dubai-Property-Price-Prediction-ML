@@ -1,0 +1,4 @@
+# Preserve byte-level integrity of model and evaluation JSON across platforms.
+data/models/*.json text eol=lf
+data/models/*.sha256 text eol=lf
+reports/*.json text eol=lf
