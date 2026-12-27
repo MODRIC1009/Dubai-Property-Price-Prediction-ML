@@ -30,10 +30,28 @@ selected segments with 200 new rows. Sales still ended on 14 December at revisio
 
 Production compilation and TypeScript passed (49 generated pages). Initial
 sandboxed test launches failed at `uv_os_get_passwd` with ENOMEM before executing
-tests; those attempts are not passing results. Final test and deployment evidence
-will be recorded below when observed.
+tests; those attempts are not passing results. Final successful evidence follows.
 
 Local unrestricted verification: 31 TypeScript/domain tests passed. Five focused
 browser cases passed across desktop/mobile (guide axe scans, responsive layout,
 question/abstention/reset journey, mobile navigation); the desktop drawer case
 was correctly skipped. These are automated checks, not human acceptance.
+
+## Released and verified
+
+- [PR 14](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/14)
+  merged as `30e183e117c5a20d548e28729096deab6a43a227`.
+- Implementation `1aff5e95c01435b828ec5512d93802a6862f8948` passed
+  [CI run 52181943782](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52181943782):
+  109 Python tests, 31 domain tests, 41 browser tests and production build.
+  One desktop drawer case skipped as inapplicable.
+- Production deployment `dpl_3uMakBmDxVoNrXirG2fS41crs5qE` reached READY and
+  received the primary alias. [Live guide](https://uae-property-atlas.vercel.app/guide).
+  Source upload contained 74 allowlisted application files, without raw research
+  records, model binaries or environment files.
+- Live desktop/mobile checks passed five applicable cases. Database-required
+  smoke checks passed all 16 routes, filtering, source contracts, invalid input
+  rejection, unavailable valuation and unknown-community 404 behaviour.
+- Existing free deployment configuration was retained. API model-serving settings
+  were not changed. Missing market feeds, model acceptance and human/device
+  acceptance remain unresolved; this release does not claim flagship completion.
