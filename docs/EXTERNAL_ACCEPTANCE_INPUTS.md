@@ -4,6 +4,11 @@ No request below has been sent, and no test result is implied. All requests are
 for free access only. Existing historical housing-policy data covers all seven
 emirates; it cannot substitute for the missing market data or model evidence.
 
+The [27 December independent search](SOURCE_SEARCH_2026-12-27.md) identifies
+verified source routes and distinguishes candidates from acquired datasets.
+Sharjah's official statistical-data service lists no fee; a response and suitable
+reuse terms are still needed. No correspondence has been sent.
+
 ## Ready-to-use data request
 
 Recipients by remit: Sharjah Real Estate Registration Department; Fujairah

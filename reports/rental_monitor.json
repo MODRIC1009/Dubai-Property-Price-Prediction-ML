@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T11:06:09.091911+00:00",
+  "checkedAt": "2026-12-27T22:30:24.287551+00:00",
   "releaseApproved": false,
   "boundaryExclusive": "2026-12-22",
   "licence": "CC BY 4.0",
@@ -2100,5 +2100,6 @@
   ],
   "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
   "selectionReportSha256": "00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1",
+  "selectionCanonicalSha256": "7bd13fcd8a5760a04f2f66a01759d2747ffa927ede8e9538a63b7a46a412fe7f",
   "status": "research_monitor_complete"
 }

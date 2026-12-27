@@ -33,6 +33,7 @@ export default function Page() {
               community centres.
             </li>
             <li>Search, maps, side-by-side comparison and local shortlists.</li>
+            <li><Link href="/guide">A local evidence guide</Link> that retrieves authored explanations and community pages, with explicit abstention for unsupported questions. It does not generate financial advice.</li>
             <li><Link href="/market/housing-support">Official housing-support counts for all seven emirates</Link> for 2020–2022. These are policy statistics, not property prices.</li>
             <li>
               <Link href="/market">Official aggregate market statistics</Link>{" "}
