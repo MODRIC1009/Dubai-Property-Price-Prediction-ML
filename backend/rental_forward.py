@@ -19,12 +19,18 @@ from backend.rental_holdout import score, measured
 BOUNDARY = '2026-12-22'
 ARTIFACT_SHA = 'bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c'
 SELECTION_SHA = '00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1'
+# The original Windows report used CRLF; Git stores the same document as LF.
+SELECTION_LF_SHA = '7bd13fcd8a5760a04f2f66a01759d2747ffa927ede8e9538a63b7a46a412fe7f'
 URL = 'https://datadubai.ae/data/dld/m/r/2026-12.json.gz'
 ROOT = Path('data/imports/datadubai-rental-forward')
 
 
 def digest(value):
     return hashlib.sha256(value).hexdigest()
+
+
+def selection_matches(value):
+    return digest(value.replace(b'\r\n', b'\n')) == SELECTION_LF_SHA
 
 
 def cohort(payload, manifest, today=None):
@@ -60,7 +66,7 @@ def acquire():
 
 
 def frozen_inputs(artifact_bytes, selection_bytes):
-    if digest(artifact_bytes) != ARTIFACT_SHA or digest(selection_bytes) != SELECTION_SHA:
+    if digest(artifact_bytes) != ARTIFACT_SHA or not selection_matches(selection_bytes):
         raise ValueError('Frozen model or segment selection changed')
     prior = json.loads(selection_bytes)
     if prior.get('artifactSha256') != ARTIFACT_SHA or prior.get('releaseApproved') is not False:
