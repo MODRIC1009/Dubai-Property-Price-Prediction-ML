@@ -1,4 +1,4 @@
-﻿import fs from 'node:fs';
+import fs from 'node:fs';
 const base=process.env.ATLAS_SMOKE_URL || 'http://127.0.0.1:3000';
 const paths=['/','/explore','/research','/guide','/rentals','/market','/market/abu-dhabi','/market/ajman','/market/housing-support','/valuation','/calculator','/match','/saved','/compare?ids=dubai-marina,yas-island','/methodology','/communities/al-ain'];
 const results=[];
@@ -16,4 +16,3 @@ const ajman=await fetch(base+'/api/market/ajman').then(r=>r.json());if(ajman.pro
 const housing=await fetch(base+'/api/housing-support').then(r=>r.json());if(housing.propertyPredictions!==false||housing.priceData!==false||housing.license!=='CC BY 4.0'||housing.sourceRows!==21||new Set(housing.rows?.map(r=>r.emirate)).size!==7||housing.rows.reduce((sum,r)=>sum+r.observations.reduce((n,o)=>n+o.decisions,0),0)!==6537)throw new Error('Housing policy data contract mismatch');
 const status=await fetch(base+'/api/data-status').then(r=>r.json());if(process.env.ATLAS_REQUIRE_DATABASE==='true'&&(status.database!=='connected'||status.communities!==26||!market.storage.startsWith('postgres')))throw new Error('Production database not connected');
 console.log(JSON.stringify({base,pages:results,invalid_request:invalid.status,unsupported_valuation:data.status,directory_filter:'pass',missing_page:missing.status},null,2));
-
