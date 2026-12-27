@@ -4,7 +4,7 @@ The four requested workstreams are acceptance requirements, not labels to mark c
 
 27 December update: the public research page includes a post-freeze rental audit,
 all seven emirates have official historical housing-policy counts, and bounded
-weekly frozen rental monitoring is implemented. Current CI evidence is 108 Python,
+weekly frozen rental monitoring is implemented and verified in the cloud. Current CI evidence is 109 Python,
 28 TypeScript and 37 browser tests. See DELIVERY_STATUS.md and
 RENTAL_MONITOR_2026-12-27.md for current releases; older sections below retain
 their original evidence. [External acceptance inputs](EXTERNAL_ACCEPTANCE_INPUTS.md)

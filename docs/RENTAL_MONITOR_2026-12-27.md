@@ -62,3 +62,12 @@ frozen document. Validation now pins the independently verified LF SHA-256
 after normalizing only CRLF to LF. Any other byte change still fails. Reports
 record both the actual input hash and canonical hash; model weights and thresholds
 are unchanged. A regression test covers Windows/Linux line endings and mutation.
+
+## Observed cloud acceptance
+
+- PR #12 introduced monitoring; PR #13 corrected line-ending integrity.
+- Final implementation: `9a66eee4311c28089a010ee83c152cfff30671cb`; merge: `b103bbdfab34b9db0cb29094a0267c590fc77577`.
+- CI run `52099949518` passed, including 109 Python tests, 28 TypeScript tests, 37 browser cases and the production build.
+- Cloud monitor run [52100246301](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52100246301) completed successfully and retained its report.
+- The cloud job evaluated 2,535 leases through 25 December, reproduced MAE AED 12,082.63 versus baseline AED 16,609.20, and reported `insufficient_segment_evidence` with zero segments reaching 200 rows. This was an executed evaluation, not only a workflow configuration check.
+- The public deployment passed 15 database-required smoke checks, API health and two research-page browser/accessibility checks on 27 December. Sales and rental serving remain unavailable as intended.
