@@ -1,0 +1,2104 @@
+{
+  "checkedAt": "2026-12-27T11:06:09.091911+00:00",
+  "releaseApproved": false,
+  "boundaryExclusive": "2026-12-22",
+  "licence": "CC BY 4.0",
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "terms": "https://datadubai.ae/terms/",
+  "months": [
+    {
+      "month": "2026-12",
+      "source": "https://datadubai.ae/data/dld/m/r/2026-12.json.gz",
+      "sourceSha256": "2e8fc4d9bdf3bef331a280610dd4343b41b292a9e77ad9da8bcde5b70a2c341c",
+      "sourceRows": 59654,
+      "eligibleRows": 2535,
+      "dataThrough": "2026-12-25",
+      "releaseApproved": false,
+      "status": "insufficient_segment_evidence",
+      "metrics": {
+        "mae": 12082.633869926496,
+        "r2": 0.7737486422782773,
+        "median_ape": 0.13134953234948357,
+        "baseline_mae": 16609.19768735921,
+        "interval_coverage": 0.8915187376725838,
+        "median_relative_interval_width": 0.6601410069765147,
+        "within_20_percent": 0.7041420118343196
+      },
+      "thresholdFailures": [],
+      "unknownCategoryRows": 150,
+      "preselectedSegments": 206,
+      "segmentsWith200Rows": 0,
+      "segments": [
+        {
+          "area": "AL QUSAIS",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "AL QUSAIS",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "AL QUSAIS",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 11,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 11,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 17,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha First",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fifth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 28,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 12,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 56,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barsha South Fourth",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barshaa South Third",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barshaa South Third",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barshaa South Third",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Barshaa South Third",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Goze Fourth",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Goze Fourth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Goze Fourth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hamriya",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fifth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fifth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Fourth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Second",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hebiah Third",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hudaiba",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hudaiba",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Hudaiba",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Jadaf",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Karama",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Khairan First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Khairan First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Khairan First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Mararr",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 64,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Mararr",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Merkadh",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 12,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Merkadh",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Murqabat",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Muteena",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Muteena",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Muteena",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 11,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 12,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 13,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda First",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda Second",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 12,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda Second",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda Second",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda Second",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 16,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Nahda Second",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Qusais Industrial Fifth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Qusais Industrial First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Qusais Industrial Fourth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Raffa",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Rega",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Rega",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Satwa",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Satwa",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Satwa",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Fifth",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Third",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Thanyah Third",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warqa First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warqa First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 13,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warqa First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warqa First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 29,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 26,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 17,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 28,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Warsan First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Yelayiss 2",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al Yelayiss 2",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al-Cornich",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Al-Cornich",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 27,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 13,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Burj Khalifa",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 25,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 18,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 18,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Business Bay",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Dubai Investment Park First",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Dubai Investment Park Second",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Dubai Investment Park Second",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Eyal Nasser",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Eyal Nasser",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Hor Al Anz East",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Hor Al Anz East",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Hor Al Anz East",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 32,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 30,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 18,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 33,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 32,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali First",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Jabal Ali Industrial Second",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Madinat Al Mataar",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Madinat Al Mataar",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Madinat Dubai Almelaheyah",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 3,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mankhool",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Marsa Dubai",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Marsa Dubai",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Marsa Dubai",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Me'Aisem First",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 11,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Me'Aisem First",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Me'Aisem First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Me'Aisem First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Me'Aisem First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mirdif",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 10,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Mirdif",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nad Al Hamar",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nad Al Hamar",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nad Al Shiba First",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nad Al Shiba First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nad Al Shiba First",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nadd Hessa",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nadd Hessa",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 16,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nadd Hessa",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 12,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nadd Hessa",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Nadd Hessa",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Naif",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Oud Metha",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Oud Metha",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Oud Metha",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Oud Metha",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Oud Metha",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Palm Jumeirah",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Palm Jumeirah",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Palm Jumeirah",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Ras Al Khor Industrial Third",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 19,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Rega Al Buteen",
+          "bedrooms": 3,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Trade Center First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Trade Center First",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Trade Center Second",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Um Hurair First",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 2",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 2",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 2",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 9,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 2",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 2",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 3",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 3",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 3",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 3",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 3,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 3",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 5,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 0,
+          "renewal": 1,
+          "rows": 7,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 15,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 6,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 8,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Wadi Al Safa 5",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 0,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Warsan Fourth",
+          "bedrooms": 0,
+          "renewal": 0,
+          "rows": 14,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Warsan Fourth",
+          "bedrooms": 1,
+          "renewal": 0,
+          "rows": 16,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Warsan Fourth",
+          "bedrooms": 1,
+          "renewal": 1,
+          "rows": 4,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Warsan Fourth",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 2,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Warsan Fourth",
+          "bedrooms": 2,
+          "renewal": 1,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        },
+        {
+          "area": "Zaabeel Second",
+          "bedrooms": 2,
+          "renewal": 0,
+          "rows": 1,
+          "status": "insufficient_observations",
+          "metrics": null,
+          "approved": false,
+          "thresholdFailures": []
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Research monitoring only; no artifact or approval is deployed.",
+    "Lease starts are not registration/publication timestamps; source availability remains unverified.",
+    "Stable property and contract IDs are absent; performance is not property-disjoint.",
+    "Small or absent segments remain unapproved; pooled metrics cannot replace their evidence."
+  ],
+  "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
+  "selectionReportSha256": "00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1",
+  "status": "research_monitor_complete"
+}

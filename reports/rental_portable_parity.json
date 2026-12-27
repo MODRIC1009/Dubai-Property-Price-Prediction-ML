@@ -1,0 +1,9 @@
+{
+  "rows": 2535,
+  "sourceSha256": "2e8fc4d9bdf3bef331a280610dd4343b41b292a9e77ad9da8bcde5b70a2c341c",
+  "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
+  "portableSha256": "8a8e43cc35d6d0341d2711ba35d480ad684b2db8faacc99b6a671a2e897c7acf",
+  "maxAbsoluteDifferenceAED": 8.731149137020111e-10,
+  "releaseApproved": false,
+  "format": "JSON coefficients; no executable artifact"
+}

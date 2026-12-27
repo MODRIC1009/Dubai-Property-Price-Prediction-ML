@@ -10,6 +10,9 @@ Verified 19 December 2026: the NIHAL09 Vercel dashboard shows **Hobby**. Neon or
 - Maps: Leaflet/OpenStreetMap with attribution. Do not bulk-download tiles or add offline tile scraping. The list remains available if tiles cannot load.
 - Monitoring: a three-minute-limited daily HTTP smoke workflow for public GitHub repositories only. Schedules take effect after the workflow reaches the default branch. No paid uptime vendor. GitHub may delay or suspend inactive schedules; it is not an SLA.
 - Saved lists: browser localStorage, avoiding authentication/email-provider fees.
+- Frozen rental monitoring: a five-minute weekly public-runner job uses a 131 KB
+  JSON model and at most two bounded monthly downloads. No retraining, paid
+  inference or executable model artifact is required. See RENTAL_MONITOR_2026-12-27.md.
 
 No zero-cost deployment can promise unlimited traffic or permanent free provider terms. If quotas are exhausted, wait for the reset or run the application locally; do not enable paid overages. Review plan names and terms before future releases or commercialization.
 
