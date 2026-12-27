@@ -39,9 +39,15 @@ def decode(payload, month):
     if len(payload) > MAX_COMPRESSED:
         raise ValueError('Compressed file too large')
     with gzip.GzipFile(fileobj=io.BytesIO(payload)) as stream:
-        raw = stream.read(MAX_EXPANDED + 1)
-    if len(raw) > MAX_EXPANDED:
-        raise ValueError('Expanded file too large')
+        # A single read(limit) can preallocate the full 100 MB even for a tiny
+        # month or test fixture. Read bounded chunks while retaining the cap.
+        chunks, total = [], 0
+        while chunk := stream.read(min(1_048_576, MAX_EXPANDED + 1 - total)):
+            total += len(chunk)
+            if total > MAX_EXPANDED:
+                raise ValueError('Expanded file too large')
+            chunks.append(chunk)
+        raw = b''.join(chunks)
     obj = json.loads(raw)
     if obj.get('month') != month or obj.get('cols') != COLS:
         raise ValueError('Monthly schema mismatch')

@@ -5,6 +5,7 @@ import model from "@/lib/generated/transaction-model.json";
 import challenger from "@/lib/generated/challenger-evaluation.json";
 import rentalStudy from "@/lib/generated/rental-feasibility.json";
 import rentalRegistry from "@/lib/generated/rental-registry.json";
+import rentalForward from "@/lib/generated/rental-forward.json";
 import { researchEstimate, type PortableModel } from "@/lib/research";
 const currency = (n: number) =>
   new Intl.NumberFormat("en-AE", {
@@ -108,6 +109,38 @@ export function ResearchLab() {
           <a href={rentalRegistry.source}>{rentalRegistry.attribution}</a> · {rentalRegistry.licence}.{" "}
           <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/blob/main/reports/rental_registry_evaluation.json">Read metrics, segment results and source checksums</a>.
         </p>
+      </section>
+      <section className="panel section" aria-label="Post-freeze rental evaluation">
+        <h2>Fresh rental audit: lease starts after the model freeze</h2>
+        <p>
+          The unchanged model was evaluated on {rentalForward.eligibleRows.toLocaleString("en-AE")} eligible
+          contracts starting {rentalForward.dateFrom} to {rentalForward.dateThrough},
+          after the {rentalForward.boundaryExclusive} freeze boundary. The model,
+          calibration, baseline and selection of {rentalForward.preselectedSegments} segments
+          were fixed before these outcomes were evaluated.
+        </p>
+        <div className="research-table">
+          <table>
+            <caption>Post-freeze lease-start audit: overall cohort, not approved valuations</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Model mean absolute error</th><td>{currency(rentalForward.metrics.mae)}</td></tr>
+              <tr><th scope="row">Frozen baseline error</th><td>{currency(rentalForward.metrics.baseline_mae)}</td></tr>
+              <tr><th scope="row">Median percentage error</th><td>{(rentalForward.metrics.median_ape * 100).toFixed(2)}%</td></tr>
+              <tr><th scope="row">Observed coverage of 90% intervals</th><td>{(rentalForward.metrics.interval_coverage * 100).toFixed(2)}%</td></tr>
+              <tr><th scope="row">Preselected segments reaching 200 new observations</th><td>{rentalForward.segmentsWith200Rows} of {rentalForward.preselectedSegments}</td></tr>
+              <tr><th scope="row">Rows with an unfamiliar area or project</th><td>{rentalForward.unknownCategoryRows}</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Individual segments still lack enough new observations.</strong> Overall
+          error improvement does not establish reliable performance for every
+          neighbourhood. This is a short, incomplete-month sample. Lease starts
+          are not registration timestamps, and stable property IDs are absent;
+          the audit does not prove point-in-time or property-disjoint performance.
+          Public rental predictions remain unavailable.</p>
+        <p><a href={rentalForward.sourcePage}>{rentalForward.attribution}</a>,
+          CC BY 4.0. <a href="https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/blob/main/reports/rental_forward_evaluation.json">Inspect every preselected segment and the frozen checksums</a>.</p>
       </section>
       <section className="notice" aria-label="Earlier rental model feasibility audit">
         <h2>Earlier feasibility study: the 500-contract sample</h2>

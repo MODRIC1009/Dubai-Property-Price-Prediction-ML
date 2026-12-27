@@ -1,0 +1,53 @@
+{
+  "status": "post_freeze_lease_start_audit",
+  "releaseApproved": false,
+  "boundaryExclusive": "2026-12-22",
+  "source": {
+    "url": "https://datadubai.ae/data/dld/m/r/2026-12.json.gz",
+    "month": "2026-12",
+    "licence": "CC BY 4.0",
+    "sha256": "2e8fc4d9bdf3bef331a280610dd4343b41b292a9e77ad9da8bcde5b70a2c341c",
+    "rows": 59654,
+    "bytes": 363752,
+    "maximumLeaseStart": "2026-12-25",
+    "retrievedAt": "2026-12-26T17:05:07.806993+00:00"
+  },
+  "sourcePage": "https://datadubai.ae/transactions/rent/",
+  "terms": "https://datadubai.ae/terms/",
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
+  "selectionReportSha256": "00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1",
+  "dateFrom": "2026-12-23",
+  "dateThrough": "2026-12-25",
+  "eligibleRows": 2535,
+  "unknownCategoryRows": 150,
+  "metrics": {
+    "mae": 12082.633869926494,
+    "r2": 0.7737486422782774,
+    "median_ape": 0.13134953234948357,
+    "baseline_mae": 16609.19768735921,
+    "interval_coverage": 0.8915187376725838,
+    "median_relative_interval_width": 0.6601410069765147,
+    "within_20_percent": 0.7041420118343196
+  },
+  "preselectedSegments": 206,
+  "preselectedRows": 1411,
+  "preselectedMetrics": {
+    "mae": 10624.22768416131,
+    "r2": 0.7223574073905034,
+    "median_ape": 0.11969297623082684,
+    "baseline_mae": 17488.588895632955,
+    "interval_coverage": 0.9064493267186393,
+    "median_relative_interval_width": 0.6601410069765147,
+    "within_20_percent": 0.7505315379163714
+  },
+  "segmentsWith200Rows": 0,
+  "limitations": [
+    "Lease starts after the model freeze; no fitting, recalibration or new segment selection.",
+    "Dates are lease starts, not registration or publication dates; not point-in-time validation.",
+    "No stable contract/property IDs; date-disjoint is not property-disjoint.",
+    "Short incomplete-month cohort; not evidence of seasonal robustness.",
+    "Unknown categories remain in overall evaluation; no serving coverage is inferred.",
+    "Pooled metrics do not approve individual segments. Public predictions remain disabled."
+  ]
+}
