@@ -8,7 +8,7 @@ from urllib.request import urlopen
 
 import pandas as pd
 
-from backend.rental_forward import BOUNDARY, SELECTION_SHA, segment_diagnostics
+from backend.rental_forward import BOUNDARY, SELECTION_LF_SHA, selection_matches, segment_diagnostics
 from backend.rental_holdout import measured
 from backend.rental_portable import load_model, score_portable
 from backend.rental_registry import BASE, MAX_COMPRESSED, decode, eligible
@@ -72,11 +72,12 @@ def main():
     try:
         model = load_model()
         prior_bytes = Path('reports/rental_registry_evaluation.json').read_bytes()
-        if hashlib.sha256(prior_bytes).hexdigest() != SELECTION_SHA:
+        if not selection_matches(prior_bytes):
             raise ValueError('Frozen segment selection changed')
         selected = {(s['area'], s['bedrooms'], int(s['renewal'])) for s in json.loads(prior_bytes)['segments'] if s['candidatePass']}
         report['artifactSha256'] = model['artifactSha256']
-        report['selectionReportSha256'] = SELECTION_SHA
+        report['selectionReportSha256'] = hashlib.sha256(prior_bytes).hexdigest()
+        report['selectionCanonicalSha256'] = SELECTION_LF_SHA
         for month in months_to_check(now.date()):
             try:
                 with urlopen(BASE+month+'.json.gz', timeout=30) as response:
@@ -92,6 +93,8 @@ def main():
     except Exception as error:
         failed = True
         report.update(status='source_or_validation_failure', error=type(error).__name__)
+        if isinstance(error, ValueError):
+            report['validationDetail'] = str(error)[:240]
     Path('reports/rental_monitor.json').write_text(json.dumps(report, indent=2, allow_nan=False)+'\n', encoding='utf8')
     print(json.dumps({**report, 'months': [{k:v for k,v in m.items() if k != 'segments'} for m in report['months']]}, indent=2))
     if failed:

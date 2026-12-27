@@ -54,3 +54,11 @@ Workflow reports do not silently overwrite the versioned public research page.
 
 Run `python -m backend.rental_monitor` to reproduce. Inspect the retained
 `rental-monitor-evidence` artifact for monthly metrics and every selected segment.
+
+The first cloud run correctly rejected the selection-report byte hash: its
+original Windows file used CRLF, while Git stored LF. Both represent the same
+frozen document. Validation now pins the independently verified LF SHA-256
+`7bd13fcd8a5760a04f2f66a01759d2747ffa927ede8e9538a63b7a46a412fe7f`
+after normalizing only CRLF to LF. Any other byte change still fails. Reports
+record both the actual input hash and canonical hash; model weights and thresholds
+are unchanged. A regression test covers Windows/Linux line endings and mutation.

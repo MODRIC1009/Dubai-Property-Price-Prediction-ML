@@ -2,6 +2,15 @@
 
 The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
 
+27 December update: the public research page includes a post-freeze rental audit,
+all seven emirates have official historical housing-policy counts, and bounded
+weekly frozen rental monitoring is implemented. Current CI evidence is 108 Python,
+28 TypeScript and 37 browser tests. See DELIVERY_STATUS.md and
+RENTAL_MONITOR_2026-12-27.md for current releases; older sections below retain
+their original evidence. [External acceptance inputs](EXTERNAL_ACCEPTANCE_INPUTS.md)
+contains the exact data request and real-user test record still needed. No human
+test, absent market feed or production model approval has been inferred.
+
 Latest local rental evidence: [RENTAL_REGISTRY_2026-12-21.md](RENTAL_REGISTRY_2026-12-21.md).
 The free individual-contract acquisition blocker is resolved for Dubai research:
 2,838,966 raw rows, 470,288 test observations, and MAE 31.75% below baseline.

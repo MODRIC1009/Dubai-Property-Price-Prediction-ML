@@ -1,5 +1,6 @@
 from copy import deepcopy
 from datetime import date
+from pathlib import Path
 import json
 import numpy as np
 import pandas as pd
@@ -79,3 +80,12 @@ def test_frozen_thresholds_flag_underperformance():
     assert threshold_failures({**good, 'mae': 20, 'median_ape': .21,
         'interval_coverage': .84, 'median_relative_interval_width': 1.01}) == [
             'baseline_comparison', 'median_percentage_error', 'interval_coverage', 'interval_width']
+
+
+def test_frozen_selection_accepts_only_original_document_with_either_line_ending():
+    from backend.rental_forward import selection_matches
+    original = Path('reports/rental_registry_evaluation.json').read_bytes()
+    lf = original.replace(b'\r\n', b'\n')
+    assert selection_matches(lf)
+    assert selection_matches(lf.replace(b'\n', b'\r\n'))
+    assert not selection_matches(lf + b' ')
