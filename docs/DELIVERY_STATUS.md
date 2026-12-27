@@ -2,6 +2,13 @@
 
 ## Public application
 
+28 December implementation: `/guide` adds local question-based retrieval of
+authored coverage, research and tool explanations plus community guides. It
+requires no AI provider, credentials or paid inference. This is a bounded
+evidence navigator, not a generative conversational adviser. Release validation
+is recorded in EVIDENCE_GUIDE_2026-12-28.md. The fresh source check still found
+rental data through 25 December and sales through 14 December; no model approved.
+
 27 December: [frozen rental monitoring](RENTAL_MONITOR_2026-12-27.md) adds
 non-executable JSON inference with full-cohort parity and bounded weekly research
 checks. Monitoring never enables serving. CI passed 109 Python tests, 28

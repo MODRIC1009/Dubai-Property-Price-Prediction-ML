@@ -2492,3 +2492,8 @@ summary {
   text-align: left;
   border-bottom: 1px solid var(--line);
 }
+.guide-form { display: grid; gap: 12px; }
+.guide-form input { width: 100%; min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.guide-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.guide-actions .button { white-space: normal; text-align: left; }
+.guide-results h2 { overflow-wrap: anywhere; }

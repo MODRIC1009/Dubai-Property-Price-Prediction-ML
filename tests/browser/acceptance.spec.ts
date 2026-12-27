@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const routes = ["/", "/explore", "/research", "/rentals", "/market",
+const routes = ["/", "/explore", "/research", "/guide", "/rentals", "/market",
   "/market/abu-dhabi", "/market/ajman", "/market/housing-support",
   "/valuation", "/calculator", "/match", "/saved",
   "/compare?ids=dubai-marina,yas-island", "/methodology", "/communities/al-ain"];
@@ -86,4 +86,16 @@ test("mobile navigation traps focus and restores it on Escape", async ({ page, i
   await page.keyboard.press("Escape");
   await expect(open).toBeFocused();
   await expect(open).toHaveAttribute("aria-expanded", "false");
+});
+
+test("evidence guide answers coverage, abstains and clears", async ({ page }) => {
+  await page.goto("/guide");
+  await page.getByRole("button", { name: "Which emirates have data?", exact: true }).click();
+  await expect(page.getByRole("region", { name: "Guide answers" })).toContainText("still missing");
+  await page.getByLabel("Your question").fill("Tomorrow's lottery numbers");
+  await page.getByRole("button", { name: "Find answers", exact: true }).click();
+  await expect(page.getByRole("status")).toContainText("No supported answer");
+  await page.getByRole("button", { name: "Clear question", exact: true }).click();
+  await expect(page.getByLabel("Your question")).toHaveValue("");
+  await expect(page.getByRole("region", { name: "Guide answers" })).toHaveCount(0);
 });

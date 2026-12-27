@@ -1,5 +1,9 @@
 ﻿# Data acquisition register
 
+Latest investigation: [27 December independent source search](SOURCE_SEARCH_2026-12-27.md)
+records official free routes, excluded sources, access failures and a Dubai
+crosswalk candidate. No new market feed was approved or imported by that search.
+
 | Source | Verified capability | Unresolved dependency | Next action |
 | --- | --- | --- | --- |
 | DLD Real Estate Data | Official transaction CSV acquired 20 December: 2,756 records through that date; see OFFICIAL_EXPORT_2026-12-20.md | Blank usage fields, marketing/cadastral area mapping, identity contract and direct-export terms | Verify the source contract before forward evaluation; raw export remains local |
