@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import { PageHeading } from "./ui";
 import model from "@/lib/generated/transaction-model.json";
 import challenger from "@/lib/generated/challenger-evaluation.json";
@@ -49,8 +50,13 @@ export function ResearchLab() {
       <PageHeading
         eyebrow="REPRODUCIBLE MACHINE LEARNING"
         title="Inspect the evidence. Explore the model."
-        description="A free, browser-run research model of Dubai registered apartment transactions. The dataset, evaluation and limitations are visible."
+        description="Free research on Dubai registered apartment transactions, rentals and aggregate sales activity. The datasets, evaluation and limitations are visible."
       />
+      <section className="panel section" aria-label="Sales activity research">
+        <h2>Historical sales activity forecasts</h2>
+        <p>Compare four fixed methods across twelve months of observed aggregate sales value, using earlier months only for each prediction. This is an activity study, not a property-price index or current forecast.</p>
+        <Link className="button" href="/research/activity">Inspect the time-series audit</Link>
+      </section>
       <section className="notice" aria-label="Challenger model audit">
         <h2>New challenger: stronger historical results</h2>
         <p>
