@@ -2,6 +2,11 @@
 
 ## Public application
 
+29 December sourcing decision: use free publicly accessible internet sources
+only. No request emails or contact forms; the earlier draft-email task is
+cancelled. Public-source research continues without changing data-quality or
+model-release requirements. See PUBLIC_SOURCE_REVIEW_2026-12-29.md.
+
 29 December: [rental evidence refresh](RENTAL_REFRESH_2026-12-29.md) evaluates
 4,326 post-freeze leases through 28 December with the unchanged model. MAE is
 AED 11,598 versus AED 16,098 for the frozen baseline. No selected segment reaches

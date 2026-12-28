@@ -1,5 +1,10 @@
 # Free-data request preparation — 28 December 2026
 
+**Superseded on 29 December:** the user explicitly prohibited request emails.
+Do not send either draft, submit contact forms, or request permission again.
+Use free publicly accessible sources only. Existing drafts remain unsent; this
+file retains the historical contact research and is not an outreach plan.
+
 Two unsent Gmail drafts were prepared to progress missing market-data access.
 Explicit send permission was requested; general implementation approval was not
 treated as permission to contact third parties. No dataset acquisition, response

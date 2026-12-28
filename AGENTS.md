@@ -1,3 +1,14 @@
+## Project constraints from the user
+
+- All project services, data acquisition and deployment must remain free. Do not
+  enable paid plans, trials requiring payment, paid APIs or paid overages.
+- As of 29 December 2026, use public internet information only for data sourcing.
+  Do not send request emails, submit outreach/contact forms, or ask again to send
+  the previously prepared Gmail drafts. Those drafts are cancelled and unsent.
+- Verify source scope, dates and permitted reuse. Public visibility alone is not
+  an open-data licence. Keep news summaries, asking-price evidence, administrative
+  statistics and registered transactions distinct; never invent missing records.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

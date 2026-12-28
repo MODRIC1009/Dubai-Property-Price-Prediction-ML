@@ -1,7 +1,8 @@
 ﻿# Data acquisition register
 
-Latest action: [28 December contact preparation](DATA_CONTACTS_2026-12-28.md)
-records two unsent free-data requests awaiting explicit send permission.
+Current instruction, 29 December: public-source research only. No request emails
+or contact-form submissions. The [earlier drafts](DATA_CONTACTS_2026-12-28.md)
+remain unsent and must not be treated as pending outreach approval.
 
 Source investigation: [27 December independent source search](SOURCE_SEARCH_2026-12-27.md)
 records official free routes, excluded sources, access failures and a Dubai

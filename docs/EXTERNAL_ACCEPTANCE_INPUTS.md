@@ -1,5 +1,10 @@
 # Evidence needed to close the remaining acceptance requirements
 
+**29 December instruction:** no request emails or outreach forms may be sent.
+Use free public sources only. The request text below is historical reference for
+the data fields needed, not an authorised action or a pending approval request.
+The two Gmail drafts remain unsent and are cancelled as an outreach task.
+
 No request below has been sent, and no test result is implied. All requests are
 for free access only. Existing historical housing-policy data covers all seven
 emirates; it cannot substitute for the missing market data or model evidence.
