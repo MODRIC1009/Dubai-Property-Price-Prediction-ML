@@ -30,3 +30,19 @@ The public research summary was regenerated from the archived source using
 `python -m backend.rental_forward --acquire` followed by
 `python -m backend.rental_forward`. Full segment diagnostics stay in
 `reports/rental_forward_evaluation.json`; raw lease records are not deployed.
+
+## Published verification
+
+- [PR 17](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/17)
+  merged as `621ac1163afc279ab7e42cc101852a547a040b53`.
+- Implementation `821660b004a79e8e9415e9fd20c179a02d408e7b` passed
+  [CI run 52390112828](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52390112828).
+  Web evidence: 31 domain tests and 43 browser cases passed, one inapplicable
+  desktop drawer case skipped. The backend job also passed.
+- Production deployment `dpl_6vzLWr4gq2mDAKvu7d7dSYfYvorY` reached READY and
+  received the primary alias. The upload contained 76 allowlisted files.
+- Live research HTML confirms 4,326 observations and the 28 December endpoint.
+  Desktop/mobile research accessibility checks both passed. All 17
+  database-required production smoke routes and validation contracts passed.
+- The two data-request emails remain unsent. No outbound contact permission or
+  independent user/device acceptance is inferred from this release.
