@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "releaseApproved": false,
+  "metric": "registered_sales_value",
+  "unit": "AED_million",
+  "sourceUrl": "https://huggingface.co/datasets/dubairealestatedata/dubai-real-estate-sales-transactions/tree/1d8e648348368bb4deef29c239db151243445a5c",
+  "sourceCanonicalSha256": "9e2da59c1700c6db11770588f0e223615f522d59b1a185bcceec576612cb19ee",
+  "scope": "Residential Flat/Unit sales in a third-party DLD-derived snapshot, 20\u20131,000 square metres and AED 10,000\u2013100m. Ready and off-plan combined; excludes partial December 2026",
+  "sourceRows": 47,
+  "dataThrough": "2026-11-01",
+  "horizonMonths": 1,
+  "evaluationMonths": 12,
+  "initialHistoryMonths": 35,
+  "baseline": "last_month",
+  "metrics": {
+    "last_month": {
+      "mae": 2589.9775000000004,
+      "rmse": 3616.4835799606503,
+      "wape": 0.1361177896854141
+    },
+    "seasonal_naive": {
+      "mae": 9996.299166666668,
+      "rmse": 11328.590636785246,
+      "wape": 0.52536137769568
+    },
+    "trailing_mean_3": {
+      "mae": 2719.4175000000005,
+      "rmse": 3732.624843911851,
+      "wape": 0.14292058495945797
+    },
+    "linear_trend_12": {
+      "mae": 4157.826881313131,
+      "rmse": 5135.838103465508,
+      "wape": 0.21851703537152034
+    }
+  },
+  "trials": [
+    {
+      "period": "2025-12-01",
+      "historyThrough": "2025-11-01",
+      "actual": 28564.31,
+      "predictions": {
+        "last_month": 30294.84,
+        "seasonal_naive": 20889.32,
+        "trailing_mean_3": 30247.623333333333,
+        "linear_trend_12": 33005.22348484848
+      }
+    },
+    {
+      "period": "2026-01-01",
+      "historyThrough": "2025-12-01",
+      "actual": 24786.87,
+      "predictions": {
+        "last_month": 28564.31,
+        "seasonal_naive": 17579.59,
+        "trailing_mean_3": 29352.350000000002,
+        "linear_trend_12": 32984.16893939394
+      }
+    },
+    {
+      "period": "2026-02-01",
+      "historyThrough": "2026-01-01",
+      "actual": 26035.86,
+      "predictions": {
+        "last_month": 24786.87,
+        "seasonal_naive": 20484.65,
+        "trailing_mean_3": 27882.006666666668,
+        "linear_trend_12": 30653.040606060604
+      }
+    },
+    {
+      "period": "2026-03-01",
+      "historyThrough": "2026-02-01",
+      "actual": 20928.69,
+      "predictions": {
+        "last_month": 26035.86,
+        "seasonal_naive": 22011.55,
+        "trailing_mean_3": 26462.346666666668,
+        "linear_trend_12": 29026.863484848483
+      }
+    },
+    {
+      "period": "2026-04-01",
+      "historyThrough": "2026-03-01",
+      "actual": 23282.59,
+      "predictions": {
+        "last_month": 20928.69,
+        "seasonal_naive": 25592.43,
+        "trailing_mean_3": 23917.14,
+        "linear_trend_12": 25769.856515151514
+      }
+    },
+    {
+      "period": "2026-05-01",
+      "historyThrough": "2026-04-01",
+      "actual": 13734.85,
+      "predictions": {
+        "last_month": 23282.59,
+        "seasonal_naive": 27874.46,
+        "trailing_mean_3": 23415.713333333333,
+        "linear_trend_12": 24106.284393939393
+      }
+    },
+    {
+      "period": "2026-06-01",
+      "historyThrough": "2026-05-01",
+      "actual": 16835.62,
+      "predictions": {
+        "last_month": 13734.85,
+        "seasonal_naive": 23647.96,
+        "trailing_mean_3": 19315.376666666667,
+        "linear_trend_12": 19849.19196969697
+      }
+    },
+    {
+      "period": "2026-07-01",
+      "historyThrough": "2026-06-01",
+      "actual": 17214.45,
+      "predictions": {
+        "last_month": 16835.62,
+        "seasonal_naive": 30135.14,
+        "trailing_mean_3": 17951.02,
+        "linear_trend_12": 16371.86878787879
+      }
+    },
+    {
+      "period": "2026-08-01",
+      "historyThrough": "2026-07-01",
+      "actual": 15213.36,
+      "predictions": {
+        "last_month": 17214.45,
+        "seasonal_naive": 28460.33,
+        "trailing_mean_3": 15928.306666666667,
+        "linear_trend_12": 14706.542575757574
+      }
+    },
+    {
+      "period": "2026-09-01",
+      "historyThrough": "2026-08-01",
+      "actual": 14214.81,
+      "predictions": {
+        "last_month": 15213.36,
+        "seasonal_naive": 31250.13,
+        "trailing_mean_3": 16421.143333333333,
+        "linear_trend_12": 12606.227727272728
+      }
+    },
+    {
+      "period": "2026-10-01",
+      "historyThrough": "2026-09-01",
+      "actual": 14138.17,
+      "predictions": {
+        "last_month": 14214.81,
+        "seasonal_naive": 29197.9,
+        "trailing_mean_3": 15547.54,
+        "linear_trend_12": 11366.973636363637
+      }
+    },
+    {
+      "period": "2026-11-01",
+      "historyThrough": "2026-10-01",
+      "actual": 13380.09,
+      "predictions": {
+        "last_month": 14138.17,
+        "seasonal_naive": 30294.84,
+        "trailing_mean_3": 14522.113333333333,
+        "linear_trend_12": 10441.18409090909
+      }
+    }
+  ],
+  "limitations": [
+    "Retrospective rolling-origin comparison on an already inspected snapshot; not a prospective trial.",
+    "Each forecast uses earlier months only. The fixed methods are compared without tuning or selecting a production winner.",
+    "Monthly source availability and revisions are not reconstructed; this is not a point-in-time backtest.",
+    "Aggregate sales value changes with transaction volume and property mix. It is not a house-price index.",
+    "Twelve evaluation months are insufficient to establish robust seasonal performance or calibrated prediction intervals.",
+    "No forecast beyond the source period, property valuation or production approval is published."
+  ]
+}

@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const routes = ["/", "/explore", "/research", "/guide", "/rentals", "/market",
+const routes = ["/", "/explore", "/research", "/research/activity", "/guide", "/rentals", "/market",
   "/market/abu-dhabi", "/market/ajman", "/market/housing-support",
   "/valuation", "/calculator", "/match", "/saved",
   "/compare?ids=dubai-marina,yas-island", "/methodology", "/communities/al-ain"];

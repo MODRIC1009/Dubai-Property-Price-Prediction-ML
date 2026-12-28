@@ -2,6 +2,12 @@
 
 ## Public application
 
+28 December time-series implementation: [activity backtest](ACTIVITY_BACKTEST_2026-12-28.md)
+adds a reproducible rolling one-month comparison using the existing 47-month
+Dubai aggregate series. This delivers retrospective activity forecasting research,
+not an adjusted house-price index or approved future forecast. Baseline and
+all evaluated months are retained; no model is promoted.
+
 28 December budget decision: [free-only scope audit](FREE_SCOPE_AUDIT_2026-12-28.md)
 excludes all paid implementation paths. Current hosting and database plans were
 reverified as Hobby/Free. CI now skips private repositories to avoid private
@@ -123,7 +129,7 @@ This is a functional beta, not the complete proposed flagship.
 1. Dubai rental research, Abu Dhabi benchmarks, Ajman sales aggregates and RAK activity aggregates are connected. Obtain suitable licensed sales/rental evidence for Sharjah, Fujairah and Umm Al Quwain. Historical housing counts do not substitute for those datasets.
 2. Resolve property identity, unit-size definitions and authorized enrichment. Some official exports may lack bathrooms or stable unit IDs. Do not fabricate them; either join authorized sources or revise and re-evaluate the feature contract.
 3. Sales awaits a verified future cohort and serving-contract review. Rental research beats its baseline and has a separate December retrospective holdout, but identity, input semantics, source availability and independent segment validation remain unresolved. Do not lower thresholds or cherry-pick test segments to claim completion.
-4. Build genuine time-series market indices/forecasts only after longitudinal data is available. No simulated market trends are shown.
+4. Historical activity forecasting research now compares four methods on 47 real monthly observations. Adjusted house-price indices and approved future forecasts remain undelivered; the activity backtest is not a substitute for either.
 5. Add scheduled property-level ingestion after obtaining an authorized source. The production warehouse is connected and seeded with geographic and aggregate report data, but contains no property-level observations or approved models.
 6. Obtain appropriate routing and amenity data before adding traffic-aware commutes or quantitative school/amenity scores.
 7. Daily public-repository health and weekly frozen-sales evaluation workflows are merged. Research inference is browser-side, with no paid endpoint. Outcome-based model monitoring awaits an approved model and future observed outcomes.
