@@ -36,3 +36,20 @@ Fresh source monitors on 28 December 09:50 UTC still found rental data through
 through 14 December. No release gates changed. Missing emirate data and real-user
 acceptance remain unresolved. This implements a research portion of the backlog,
 not full flagship acceptance.
+
+## Release evidence
+
+- Implementation: `aab43ae7fd1b976686d4677978ab9aa188bd3ac3`.
+- [PR 16](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/16)
+  merged as `ca7e29f9e40aeb21b26a68e3149380c1e66d1a0c`.
+- [CI run 52270707796](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52270707796)
+  succeeded: 119 Python tests, 31 domain tests, 43 browser cases, one inapplicable
+  desktop drawer skip, and a 50-page production build.
+- Vercel deployment `dpl_B5kaVXhQQ2U4fXhVxmRH1fok1h1K` reached READY and
+  received the primary production alias. The source allowlist contained 76 files.
+- Live research and activity pages passed four desktop/mobile accessibility,
+  layout and runtime-error checks. All 17 database-required production smoke
+  routes and data/validation contracts passed.
+- No paid service, new data subscription or model-serving activation was added.
+  This release completes the retrospective time-series study only; it does not
+  certify missing market datasets or actual human acceptance.

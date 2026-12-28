@@ -21,6 +21,13 @@ A public real estate decision-support application for the UAE: community explora
 
 ## Free operation and current research
 
+The [historical activity audit](https://uae-property-atlas.vercel.app/research/activity)
+compares four fixed one-month forecasting methods on 47 monthly Dubai sales-value
+observations. All twelve evaluation months and errors are shown. The last-month
+baseline beats the alternatives; this is retrospective aggregate research, not
+a property-price index or a released future forecast. Reproduce it with
+`python -m backend.activity_backtest`.
+
 **Free-only scope:** paid APIs, data subscriptions, hosted AI/GPU services,
 premium routing, purchased domains and service upgrades are excluded. The
 [28 December cost audit](docs/FREE_SCOPE_AUDIT_2026-12-28.md) records retained
