@@ -2,8 +2,12 @@ name: Validate Property Atlas
 on: [push, pull_request]
 permissions:
   contents: read
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   web:
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -29,7 +33,9 @@ jobs:
             test-results/
           retention-days: 7
   api:
+    if: github.event.repository.private == false
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
