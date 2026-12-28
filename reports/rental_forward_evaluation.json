@@ -6,11 +6,11 @@
     "url": "https://datadubai.ae/data/dld/m/r/2026-12.json.gz",
     "month": "2026-12",
     "licence": "CC BY 4.0",
-    "sha256": "2e8fc4d9bdf3bef331a280610dd4343b41b292a9e77ad9da8bcde5b70a2c341c",
-    "rows": 59654,
-    "bytes": 363752,
-    "maximumLeaseStart": "2026-12-25",
-    "retrievedAt": "2026-12-26T17:05:07.806993+00:00"
+    "sha256": "ea566b3246087c33aa4c5382bbc5ce32de1a0b0e73a1dd350e6818cd580a186b",
+    "rows": 63624,
+    "bytes": 388860,
+    "maximumLeaseStart": "2026-12-28",
+    "retrievedAt": "2026-12-28T21:30:56.870588+00:00"
   },
   "sourcePage": "https://datadubai.ae/transactions/rent/",
   "terms": "https://datadubai.ae/terms/",
@@ -18,28 +18,28 @@
   "artifactSha256": "bdaa21abcfb79ed40743a33bb766d6aace19d6b67e24ce343f17b906c58d7d2c",
   "selectionReportSha256": "00aace4f5785053b5678d50ae8cb942451c2fb129232110c1a353c02151058c1",
   "dateFrom": "2026-12-23",
-  "dateThrough": "2026-12-25",
-  "eligibleRows": 2535,
-  "unknownCategoryRows": 150,
+  "dateThrough": "2026-12-28",
+  "eligibleRows": 4326,
+  "unknownCategoryRows": 265,
   "metrics": {
-    "mae": 12082.633869926494,
-    "r2": 0.7737486422782774,
-    "median_ape": 0.13134953234948357,
-    "baseline_mae": 16609.19768735921,
-    "interval_coverage": 0.8915187376725838,
+    "mae": 11598.242808954581,
+    "r2": 0.7899186893808694,
+    "median_ape": 0.12538008124859126,
+    "baseline_mae": 16097.763758752184,
+    "interval_coverage": 0.8945908460471568,
     "median_relative_interval_width": 0.6601410069765147,
-    "within_20_percent": 0.7041420118343196
+    "within_20_percent": 0.7149791955617198
   },
   "preselectedSegments": 206,
-  "preselectedRows": 1411,
+  "preselectedRows": 2424,
   "preselectedMetrics": {
-    "mae": 10624.22768416131,
-    "r2": 0.7223574073905034,
-    "median_ape": 0.11969297623082684,
-    "baseline_mae": 17488.588895632955,
-    "interval_coverage": 0.9064493267186393,
+    "mae": 10174.28246943122,
+    "r2": 0.7552041761493244,
+    "median_ape": 0.11315795973097412,
+    "baseline_mae": 16812.986447864965,
+    "interval_coverage": 0.9121287128712872,
     "median_relative_interval_width": 0.6601410069765147,
-    "within_20_percent": 0.7505315379163714
+    "within_20_percent": 0.764026402640264
   },
   "segmentsWith200Rows": 0,
   "segments": [
@@ -47,7 +47,7 @@
       "area": "AL QUSAIS",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 4,
+      "rows": 5,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -56,7 +56,7 @@
       "area": "AL QUSAIS",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 14,
+      "rows": 21,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -74,7 +74,7 @@
       "area": "Al Barsha First",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -92,7 +92,7 @@
       "area": "Al Barsha First",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 11,
+      "rows": 19,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -101,7 +101,7 @@
       "area": "Al Barsha First",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 11,
+      "rows": 20,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -110,7 +110,7 @@
       "area": "Al Barsha First",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 17,
+      "rows": 23,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -119,7 +119,7 @@
       "area": "Al Barsha First",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 0,
+      "rows": 1,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -128,7 +128,7 @@
       "area": "Al Barsha South Fifth",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 6,
+      "rows": 9,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -137,7 +137,7 @@
       "area": "Al Barsha South Fifth",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 0,
+      "rows": 1,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -146,124 +146,124 @@
       "area": "Al Barsha South Fifth",
       "bedrooms": 1,
       "renewal": 0,
+      "rows": 18,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fifth",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 3,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fifth",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 2,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fifth",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 2,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 51,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 0,
+      "renewal": 1,
+      "rows": 22,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 94,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 36,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 22,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 13,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barsha South Fourth",
+      "bedrooms": 3,
+      "renewal": 0,
+      "rows": 4,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barshaa South Third",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 18,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Barshaa South Third",
+      "bedrooms": 0,
+      "renewal": 1,
       "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
-      "area": "Al Barsha South Fifth",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fifth",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 2,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fifth",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 28,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 12,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 56,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 15,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 10,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 10,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barsha South Fourth",
-      "bedrooms": 3,
-      "renewal": 0,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barshaa South Third",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 14,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Barshaa South Third",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 4,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
       "area": "Al Barshaa South Third",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 15,
+      "rows": 33,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -272,7 +272,7 @@
       "area": "Al Barshaa South Third",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 3,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -290,7 +290,7 @@
       "area": "Al Goze Fourth",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -299,7 +299,7 @@
       "area": "Al Goze Fourth",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 2,
+      "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -308,7 +308,7 @@
       "area": "Al Hamriya",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 2,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -326,15 +326,6 @@
       "area": "Al Hebiah Fifth",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Hebiah First",
-      "bedrooms": 1,
-      "renewal": 0,
       "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
@@ -343,6 +334,15 @@
     {
       "area": "Al Hebiah First",
       "bedrooms": 1,
+      "renewal": 0,
+      "rows": 4,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Hebiah First",
+      "bedrooms": 1,
       "renewal": 1,
       "rows": 1,
       "status": "insufficient_observations",
@@ -353,7 +353,7 @@
       "area": "Al Hebiah Fourth",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 15,
+      "rows": 25,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -362,15 +362,6 @@
       "area": "Al Hebiah Fourth",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 7,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Hebiah Fourth",
-      "bedrooms": 1,
-      "renewal": 0,
       "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
@@ -379,8 +370,17 @@
     {
       "area": "Al Hebiah Fourth",
       "bedrooms": 1,
+      "renewal": 0,
+      "rows": 19,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Hebiah Fourth",
+      "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -389,7 +389,7 @@
       "area": "Al Hebiah Fourth",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 0,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -398,7 +398,7 @@
       "area": "Al Hebiah Fourth",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 0,
+      "rows": 1,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -407,7 +407,7 @@
       "area": "Al Hebiah Second",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 6,
+      "rows": 10,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -416,7 +416,7 @@
       "area": "Al Hebiah Third",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -425,7 +425,7 @@
       "area": "Al Hudaiba",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -434,7 +434,7 @@
       "area": "Al Hudaiba",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 1,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -443,7 +443,7 @@
       "area": "Al Hudaiba",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -452,7 +452,7 @@
       "area": "Al Jadaf",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 14,
+      "rows": 22,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -461,7 +461,7 @@
       "area": "Al Jadaf",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 14,
+      "rows": 26,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -470,7 +470,7 @@
       "area": "Al Jadaf",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 7,
+      "rows": 9,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -479,7 +479,7 @@
       "area": "Al Jadaf",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 6,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -488,7 +488,7 @@
       "area": "Al Jadaf",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 6,
+      "rows": 10,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -506,7 +506,7 @@
       "area": "Al Karama",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 0,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -515,7 +515,7 @@
       "area": "Al Khairan First",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 8,
+      "rows": 10,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -524,7 +524,7 @@
       "area": "Al Khairan First",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 8,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -533,7 +533,7 @@
       "area": "Al Khairan First",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 1,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -542,7 +542,7 @@
       "area": "Al Mararr",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 64,
+      "rows": 105,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -560,7 +560,7 @@
       "area": "Al Merkadh",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 12,
+      "rows": 19,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -569,7 +569,7 @@
       "area": "Al Merkadh",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 9,
+      "rows": 16,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -578,7 +578,7 @@
       "area": "Al Murqabat",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -587,7 +587,7 @@
       "area": "Al Muteena",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 4,
+      "rows": 5,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -605,7 +605,7 @@
       "area": "Al Muteena",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -614,7 +614,7 @@
       "area": "Al Nahda First",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 11,
+      "rows": 16,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -623,7 +623,7 @@
       "area": "Al Nahda First",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 5,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -632,7 +632,7 @@
       "area": "Al Nahda First",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 12,
+      "rows": 15,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -641,7 +641,7 @@
       "area": "Al Nahda First",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 13,
+      "rows": 30,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -659,7 +659,7 @@
       "area": "Al Nahda Second",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 12,
+      "rows": 15,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -668,7 +668,7 @@
       "area": "Al Nahda Second",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 15,
+      "rows": 24,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -677,7 +677,7 @@
       "area": "Al Nahda Second",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 10,
+      "rows": 16,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -686,7 +686,7 @@
       "area": "Al Nahda Second",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 16,
+      "rows": 21,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -695,7 +695,7 @@
       "area": "Al Nahda Second",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -704,7 +704,7 @@
       "area": "Al Qusais Industrial Fifth",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 6,
+      "rows": 9,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -731,7 +731,7 @@
       "area": "Al Raffa",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -758,7 +758,7 @@
       "area": "Al Satwa",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 9,
+      "rows": 12,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -767,7 +767,7 @@
       "area": "Al Satwa",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 5,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -776,7 +776,7 @@
       "area": "Al Satwa",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 5,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -794,7 +794,7 @@
       "area": "Al Thanyah Fifth",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 2,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -803,7 +803,7 @@
       "area": "Al Thanyah Fifth",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 14,
+      "rows": 20,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -812,7 +812,7 @@
       "area": "Al Thanyah Fifth",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -821,7 +821,7 @@
       "area": "Al Thanyah Fifth",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 4,
+      "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -848,202 +848,13 @@
       "area": "Al Thanyah First",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
       "area": "Al Thanyah First",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 5,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Thanyah Third",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 3,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Thanyah Third",
-      "bedrooms": 3,
-      "renewal": 1,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warqa First",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 3,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warqa First",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 13,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warqa First",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 7,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warqa First",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 3,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 29,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 26,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 17,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 28,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 2,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Warsan First",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 15,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Yelayiss 2",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 5,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al Yelayiss 2",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 3,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al-Cornich",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Al-Cornich",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Burj Khalifa",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Burj Khalifa",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 27,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Burj Khalifa",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 7,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Burj Khalifa",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 13,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Burj Khalifa",
       "bedrooms": 2,
       "renewal": 1,
       "rows": 6,
@@ -1052,8 +863,152 @@
       "approved": false
     },
     {
-      "area": "Burj Khalifa",
+      "area": "Al Thanyah Third",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 5,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Thanyah Third",
       "bedrooms": 3,
+      "renewal": 1,
+      "rows": 0,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warqa First",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 12,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warqa First",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 16,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warqa First",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 10,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warqa First",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 7,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 41,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 0,
+      "renewal": 1,
+      "rows": 52,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 24,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 55,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 8,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Warsan First",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 22,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Yelayiss 2",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 8,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al Yelayiss 2",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 5,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al-Cornich",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 1,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Al-Cornich",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 5,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "bedrooms": 0,
       "renewal": 0,
       "rows": 2,
       "status": "insufficient_observations",
@@ -1061,10 +1016,55 @@
       "approved": false
     },
     {
+      "area": "Burj Khalifa",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 38,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 11,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 17,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 7,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Burj Khalifa",
+      "bedrooms": 3,
+      "renewal": 0,
+      "rows": 4,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
       "area": "Business Bay",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 15,
+      "rows": 26,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1073,7 +1073,7 @@
       "area": "Business Bay",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 9,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1082,7 +1082,7 @@
       "area": "Business Bay",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 25,
+      "rows": 45,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1091,7 +1091,7 @@
       "area": "Business Bay",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 18,
+      "rows": 26,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1100,7 +1100,7 @@
       "area": "Business Bay",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 18,
+      "rows": 28,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1109,7 +1109,7 @@
       "area": "Business Bay",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 9,
+      "rows": 10,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1118,7 +1118,7 @@
       "area": "Business Bay",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 5,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1136,7 +1136,7 @@
       "area": "Dubai Investment Park Second",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1145,7 +1145,7 @@
       "area": "Dubai Investment Park Second",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1163,7 +1163,7 @@
       "area": "Eyal Nasser",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 2,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1172,22 +1172,13 @@
       "area": "Hadaeq Sheikh Mohammed Bin Rashid",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 10,
+      "rows": 25,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
       "area": "Hadaeq Sheikh Mohammed Bin Rashid",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 2,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Hor Al Anz East",
       "bedrooms": 1,
       "renewal": 1,
       "rows": 3,
@@ -1197,9 +1188,18 @@
     },
     {
       "area": "Hor Al Anz East",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 4,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Hor Al Anz East",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 7,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1217,7 +1217,7 @@
       "area": "Jabal Ali First",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 32,
+      "rows": 46,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1226,7 +1226,7 @@
       "area": "Jabal Ali First",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 30,
+      "rows": 59,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1234,6 +1234,24 @@
     {
       "area": "Jabal Ali First",
       "bedrooms": 1,
+      "renewal": 0,
+      "rows": 35,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Jabal Ali First",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 77,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Jabal Ali First",
+      "bedrooms": 2,
       "renewal": 0,
       "rows": 18,
       "status": "insufficient_observations",
@@ -1242,16 +1260,16 @@
     },
     {
       "area": "Jabal Ali First",
-      "bedrooms": 1,
+      "bedrooms": 2,
       "renewal": 1,
-      "rows": 33,
+      "rows": 57,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
       "area": "Jabal Ali First",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "renewal": 0,
       "rows": 10,
       "status": "insufficient_observations",
@@ -1260,27 +1278,9 @@
     },
     {
       "area": "Jabal Ali First",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 32,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Jabal Ali First",
-      "bedrooms": 3,
-      "renewal": 0,
-      "rows": 4,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Jabal Ali First",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1289,7 +1289,7 @@
       "area": "Jabal Ali Industrial Second",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 2,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1298,7 +1298,7 @@
       "area": "Madinat Al Mataar",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 4,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1307,7 +1307,7 @@
       "area": "Madinat Al Mataar",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 9,
+      "rows": 20,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1316,7 +1316,7 @@
       "area": "Madinat Dubai Almelaheyah",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 2,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1343,7 +1343,7 @@
       "area": "Mankhool",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 2,
+      "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1352,7 +1352,7 @@
       "area": "Mankhool",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 5,
+      "rows": 11,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1361,7 +1361,7 @@
       "area": "Mankhool",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 7,
+      "rows": 16,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1370,7 +1370,7 @@
       "area": "Mankhool",
       "bedrooms": 3,
       "renewal": 0,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1379,7 +1379,7 @@
       "area": "Mankhool",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 1,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1388,7 +1388,7 @@
       "area": "Marsa Dubai",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 1,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1397,13 +1397,49 @@
       "area": "Marsa Dubai",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
       "area": "Marsa Dubai",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 18,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Me'Aisem First",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 20,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Me'Aisem First",
+      "bedrooms": 0,
+      "renewal": 1,
+      "rows": 11,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Me'Aisem First",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 10,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Me'Aisem First",
       "bedrooms": 1,
       "renewal": 1,
       "rows": 8,
@@ -1413,45 +1449,9 @@
     },
     {
       "area": "Me'Aisem First",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 11,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Me'Aisem First",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 4,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Me'Aisem First",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 6,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Me'Aisem First",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 4,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Me'Aisem First",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1460,7 +1460,7 @@
       "area": "Mirdif",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 10,
+      "rows": 17,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1469,7 +1469,7 @@
       "area": "Mirdif",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 5,
+      "rows": 7,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1478,7 +1478,7 @@
       "area": "Nad Al Hamar",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 3,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1487,7 +1487,7 @@
       "area": "Nad Al Hamar",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 6,
+      "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1496,7 +1496,7 @@
       "area": "Nad Al Shiba First",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 1,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1514,7 +1514,7 @@
       "area": "Nad Al Shiba First",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 2,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1523,7 +1523,7 @@
       "area": "Nadd Hessa",
       "bedrooms": 0,
       "renewal": 1,
-      "rows": 5,
+      "rows": 8,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1532,7 +1532,7 @@
       "area": "Nadd Hessa",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 16,
+      "rows": 32,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1541,7 +1541,7 @@
       "area": "Nadd Hessa",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 12,
+      "rows": 23,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1550,7 +1550,7 @@
       "area": "Nadd Hessa",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 2,
+      "rows": 5,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1568,7 +1568,7 @@
       "area": "Naif",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 1,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1576,24 +1576,6 @@
     {
       "area": "Oud Metha",
       "bedrooms": 1,
-      "renewal": 0,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Oud Metha",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Oud Metha",
-      "bedrooms": 2,
       "renewal": 0,
       "rows": 2,
       "status": "insufficient_observations",
@@ -1602,9 +1584,27 @@
     },
     {
       "area": "Oud Metha",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 1,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Oud Metha",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 3,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Oud Metha",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 3,
+      "rows": 5,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1613,7 +1613,7 @@
       "area": "Oud Metha",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 0,
+      "rows": 1,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1622,7 +1622,7 @@
       "area": "Palm Jumeirah",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 1,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1631,7 +1631,7 @@
       "area": "Palm Jumeirah",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1640,7 +1640,7 @@
       "area": "Palm Jumeirah",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 1,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1649,7 +1649,7 @@
       "area": "Ras Al Khor Industrial Third",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 19,
+      "rows": 28,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1658,7 +1658,7 @@
       "area": "Rega Al Buteen",
       "bedrooms": 3,
       "renewal": 1,
-      "rows": 0,
+      "rows": 1,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1676,7 +1676,7 @@
       "area": "Trade Center First",
       "bedrooms": 2,
       "renewal": 1,
-      "rows": 3,
+      "rows": 4,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1703,6 +1703,15 @@
       "area": "Wadi Al Safa 2",
       "bedrooms": 0,
       "renewal": 0,
+      "rows": 3,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 2",
+      "bedrooms": 0,
+      "renewal": 1,
       "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
@@ -1710,18 +1719,9 @@
     },
     {
       "area": "Wadi Al Safa 2",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 2",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 9,
+      "rows": 12,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1730,7 +1730,7 @@
       "area": "Wadi Al Safa 2",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 4,
+      "rows": 6,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1738,42 +1738,6 @@
     {
       "area": "Wadi Al Safa 2",
       "bedrooms": 2,
-      "renewal": 1,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 3",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 3",
-      "bedrooms": 0,
-      "renewal": 1,
-      "rows": 0,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 3",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 6,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 3",
-      "bedrooms": 1,
       "renewal": 1,
       "rows": 3,
       "status": "insufficient_observations",
@@ -1782,61 +1746,16 @@
     },
     {
       "area": "Wadi Al Safa 3",
-      "bedrooms": 2,
-      "renewal": 1,
-      "rows": 1,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 5",
       "bedrooms": 0,
       "renewal": 0,
-      "rows": 5,
+      "rows": 3,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
-      "area": "Wadi Al Safa 5",
+      "area": "Wadi Al Safa 3",
       "bedrooms": 0,
-      "renewal": 1,
-      "rows": 7,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 5",
-      "bedrooms": 1,
-      "renewal": 0,
-      "rows": 15,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 5",
-      "bedrooms": 1,
-      "renewal": 1,
-      "rows": 6,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 5",
-      "bedrooms": 2,
-      "renewal": 0,
-      "rows": 8,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Wadi Al Safa 5",
-      "bedrooms": 2,
       "renewal": 1,
       "rows": 0,
       "status": "insufficient_observations",
@@ -1844,46 +1763,127 @@
       "approved": false
     },
     {
-      "area": "Warsan Fourth",
-      "bedrooms": 0,
-      "renewal": 0,
-      "rows": 14,
-      "status": "insufficient_observations",
-      "metrics": null,
-      "approved": false
-    },
-    {
-      "area": "Warsan Fourth",
+      "area": "Wadi Al Safa 3",
       "bedrooms": 1,
       "renewal": 0,
-      "rows": 16,
+      "rows": 12,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
-      "area": "Warsan Fourth",
+      "area": "Wadi Al Safa 3",
       "bedrooms": 1,
       "renewal": 1,
-      "rows": 4,
+      "rows": 5,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
-      "area": "Warsan Fourth",
+      "area": "Wadi Al Safa 3",
       "bedrooms": 2,
-      "renewal": 0,
+      "renewal": 1,
       "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
     },
     {
-      "area": "Warsan Fourth",
+      "area": "Wadi Al Safa 5",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 10,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "bedrooms": 0,
+      "renewal": 1,
+      "rows": 8,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 20,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 13,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 9,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Wadi Al Safa 5",
       "bedrooms": 2,
       "renewal": 1,
       "rows": 1,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "bedrooms": 0,
+      "renewal": 0,
+      "rows": 20,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "bedrooms": 1,
+      "renewal": 0,
+      "rows": 20,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "bedrooms": 1,
+      "renewal": 1,
+      "rows": 7,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "bedrooms": 2,
+      "renewal": 0,
+      "rows": 5,
+      "status": "insufficient_observations",
+      "metrics": null,
+      "approved": false
+    },
+    {
+      "area": "Warsan Fourth",
+      "bedrooms": 2,
+      "renewal": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
@@ -1892,7 +1892,7 @@
       "area": "Zaabeel Second",
       "bedrooms": 2,
       "renewal": 0,
-      "rows": 1,
+      "rows": 2,
       "status": "insufficient_observations",
       "metrics": null,
       "approved": false
