@@ -1,6 +1,10 @@
 # Zero-cost operation
 
-Verified 19 December 2026: the NIHAL09 Vercel dashboard shows **Hobby**. Neon organization org-nameless-queen-97106136 reports plan **free**. No paid data, API subscription, custom domain, GPU service or paid inference is required by this application.
+Reverified 28 December 2026 through authenticated service tools: Vercel team
+reports **Hobby** and Neon organisation org-nameless-queen-97106136 reports
+**free**. No paid data, API subscription, custom domain, GPU service or paid
+inference is required by this application. The [free-only scope audit](FREE_SCOPE_AUDIT_2026-12-28.md)
+excludes paid implementation paths and separates them from unresolved evidence.
 
 - Hosting: Vercel Hobby, for this personal non-commercial portfolio/research project. Keep the provided vercel.app address. Do not enable upgrades or paid add-ons. Usage caps may interrupt service; they do not provide unlimited availability. See https://vercel.com/docs/plans/hobby.
 - Database: Neon Free, with a small catalogue and aggregates. The full transaction CSV stays local and is not uploaded into the free database. Keep scale-to-zero and low compute settings. See https://neon.com/docs/introduction/plans.

@@ -2,6 +2,12 @@
 
 ## Public application
 
+28 December budget decision: [free-only scope audit](FREE_SCOPE_AUDIT_2026-12-28.md)
+excludes all paid implementation paths. Current hosting and database plans were
+reverified as Hobby/Free. CI now skips private repositories to avoid private
+runner usage. Missing data, model evidence and human acceptance are not presumed
+paid requirements and are not silently waived by this budget decision.
+
 28 December implementation: `/guide` adds local question-based retrieval of
 authored coverage, research and tool explanations plus community guides. It
 requires no AI provider, credentials or paid inference. This is a bounded
