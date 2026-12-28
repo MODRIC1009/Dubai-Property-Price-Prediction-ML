@@ -1,6 +1,9 @@
 ﻿# Data acquisition register
 
-Latest investigation: [27 December independent source search](SOURCE_SEARCH_2026-12-27.md)
+Latest action: [28 December contact preparation](DATA_CONTACTS_2026-12-28.md)
+records two unsent free-data requests awaiting explicit send permission.
+
+Source investigation: [27 December independent source search](SOURCE_SEARCH_2026-12-27.md)
 records official free routes, excluded sources, access failures and a Dubai
 crosswalk candidate. No new market feed was approved or imported by that search.
 

@@ -2,6 +2,12 @@
 
 ## Public application
 
+29 December: [rental evidence refresh](RENTAL_REFRESH_2026-12-29.md) evaluates
+4,326 post-freeze leases through 28 December with the unchanged model. MAE is
+AED 11,598 versus AED 16,098 for the frozen baseline. No selected segment reaches
+200 observations; no production model approval is inferred. Earlier entries
+retain the counts and evidence observed at their release dates.
+
 28 December time-series implementation: [activity backtest](ACTIVITY_BACKTEST_2026-12-28.md)
 adds a reproducible rolling one-month comparison using the existing 47-month
 Dubai aggregate series. This delivers retrospective activity forecasting research,
