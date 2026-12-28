@@ -64,3 +64,13 @@ is exhausted, wait for reset or run locally. If Neon compute/network is exhauste
 retain the shipped catalogue fallback; do not enable paid capacity. Source
 failures retain labelled snapshots, and insufficient evidence keeps valuations
 unavailable. The project does not promise commercial-scale capacity or an SLA.
+
+## Verification and merge
+
+The guarded public-repository workflow passed in
+[CI run 52264147323](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52264147323).
+[PR 15](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/pull/15)
+merged as `73724a89e59b97cc73267a73991d522694d9430c`. No application runtime
+files changed, so no replacement deployment was required. No private repository
+was created or billed to test the skip condition. The existing live release and
+model gates remain unchanged.
