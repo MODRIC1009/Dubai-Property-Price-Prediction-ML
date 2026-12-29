@@ -89,3 +89,51 @@ def test_frozen_selection_accepts_only_original_document_with_either_line_ending
     assert selection_matches(lf)
     assert selection_matches(lf.replace(b'\n', b'\r\n'))
     assert not selection_matches(lf + b' ')
+
+
+@pytest.mark.parametrize('key', ['mae', 'baseline_mae', 'median_ape',
+    'interval_coverage', 'median_relative_interval_width'])
+@pytest.mark.parametrize('invalid', [float('nan'), float('inf'), float('-inf'), None, True, '0.1', -0.1])
+def test_invalid_metrics_fail_closed(key, invalid):
+    good = {'mae': 10, 'baseline_mae': 20, 'median_ape': .1,
+        'interval_coverage': .90, 'median_relative_interval_width': .6}
+    with pytest.raises(ValueError, match='Invalid rental metric'):
+        threshold_failures({**good, key: invalid})
+
+
+def test_missing_metric_and_impossible_coverage_fail_closed():
+    good = {'mae': 10, 'baseline_mae': 20, 'median_ape': .1,
+        'interval_coverage': .90, 'median_relative_interval_width': .6}
+    for key in good:
+        with pytest.raises(ValueError, match='Invalid rental metric'):
+            threshold_failures({k: v for k, v in good.items() if k != key})
+    with pytest.raises(ValueError, match='range'):
+        threshold_failures({**good, 'interval_coverage': 1.1})
+    assert threshold_failures({**good, 'mae': 0, 'median_ape': 0,
+        'median_relative_interval_width': 0}) == []
+
+
+def test_invalid_evaluation_replaces_stale_report_with_failure(tmp_path, monkeypatch):
+    from io import BytesIO
+    from backend import rental_monitor
+    original = Path('reports/rental_registry_evaluation.json').read_bytes()
+    monkeypatch.chdir(tmp_path)
+    reports = tmp_path / 'reports'
+    reports.mkdir()
+    (reports / 'rental_registry_evaluation.json').write_bytes(original)
+    output = reports / 'rental_monitor.json'
+    output.write_text('{"status":"research_monitor_complete"}')
+    monkeypatch.setattr(rental_monitor, 'load_model', model)
+    monkeypatch.setattr(rental_monitor, 'months_to_check', lambda today: ['2026-12'])
+    monkeypatch.setattr(rental_monitor, 'urlopen', lambda *a, **kw: BytesIO(b'fixture'))
+    def invalid_evaluation(*args):
+        threshold_failures({'mae': float('nan')})
+    monkeypatch.setattr(rental_monitor, 'evaluate', invalid_evaluation)
+    with pytest.raises(SystemExit, match='requires review'):
+        rental_monitor.main()
+    report = json.loads(output.read_text())
+    assert report['status'] == 'source_or_validation_failure'
+    assert report['releaseApproved'] is False
+    assert report['error'] == 'ValueError'
+    assert report['validationDetail'] == 'Invalid rental metric: mae'
+    assert report['months'] == []
