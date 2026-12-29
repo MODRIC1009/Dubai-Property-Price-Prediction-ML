@@ -11,12 +11,12 @@ crosswalk candidate. No new market feed was approved or imported by that search.
 | Source | Verified capability | Unresolved dependency | Next action |
 | --- | --- | --- | --- |
 | DLD Real Estate Data | Official transaction CSV acquired 20 December: 2,756 records through that date; see OFFICIAL_EXPORT_2026-12-20.md | Blank usage fields, marketing/cadastral area mapping, identity contract and direct-export terms | Verify the source contract before forward evaluation; raw export remains local |
-| ADREC | Market reports/dashboard and API enquiry page | Approved API scope, granular fields, history, price and permissions | Account owner applies for the relevant data access |
+| ADREC | Market reports/dashboard and API enquiry page | Approved API scope, granular fields, history, price and permissions | Use existing verified public benchmarks; inspect further public downloads only |
 | Ajman Data | Public API acquired without login: 6,075 licensed quarterly unit-sales aggregate rows; see AJMAN_2026-12-22.md | Individual property targets, floor area and event identity absent | Publish the verified aggregate snapshot; do not treat it as unit-level valuation data |
-| Sharjah registration department | Official authority identified | No usable bulk property-price feed verified | Request authorized data or a licensed partner feed |
+| Sharjah registration department | Official authority identified | No usable bulk property-price feed verified | Inspect free public downloads and reuse terms; retain the separate dated public brief |
 | RAK Municipality | Aggregate transaction reports | Unit-level targets and features not established | Use aggregate reporting only until licensed records exist |
-| Fujairah Statistics Centre | Contextual housing/population resources | Property-level price/rent data | Obtain an appropriate authorized feed |
-| Umm Al Quwain | Official government portal identified | Property-level training feed not verified | Obtain an appropriate authorized feed |
+| Fujairah Statistics Centre | Official 2025 construction-permit brief, plus contextual housing/population resources | Property-level price/rent data | Inspect free public downloads and reuse terms; do not send outreach |
+| Umm Al Quwain | Official government portal identified | Property-level training feed not verified | Inspect free public downloads and reuse terms; do not send outreach |
 
 Official links are maintained in lib/atlas.ts and shown in the public methodology page. Source identification does not confer access or redistribution rights. The existing Bayut CSV has no source licence in this repository. Do not publish the original records or trained historical artifact as a licensed current valuation product.
 

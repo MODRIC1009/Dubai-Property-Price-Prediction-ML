@@ -2,6 +2,8 @@
 from datetime import datetime, timezone
 import hashlib
 import json
+import math
+from numbers import Real
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import urlopen
@@ -21,6 +23,16 @@ def months_to_check(today):
 
 
 def threshold_failures(metrics):
+    required = ('mae', 'baseline_mae', 'median_ape', 'interval_coverage',
+        'median_relative_interval_width')
+    # Raise inside main's validation boundary so a fresh, JSON-safe failure
+    # report replaces any previous success. NaN comparisons alone fail open.
+    for key in required:
+        value = metrics.get(key)
+        if isinstance(value, bool) or not isinstance(value, Real) or not math.isfinite(value):
+            raise ValueError('Invalid rental metric: ' + key)
+        if value < 0 or (key == 'interval_coverage' and value > 1):
+            raise ValueError('Invalid rental metric range: ' + key)
     failed = []
     if metrics['mae'] >= metrics['baseline_mae']:
         failed.append('baseline_comparison')
