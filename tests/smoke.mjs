@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 const base=process.env.ATLAS_SMOKE_URL || 'http://127.0.0.1:3000';
-const paths=['/','/explore','/research','/research/activity','/guide','/rentals','/market','/market/abu-dhabi','/market/ajman','/market/sharjah','/market/housing-support','/valuation','/calculator','/match','/saved','/compare?ids=dubai-marina,yas-island','/methodology','/communities/al-ain'];
+const paths=['/','/explore','/research','/research/activity','/guide','/rentals','/market','/market/abu-dhabi','/market/ajman','/market/sharjah','/market/fujairah','/market/housing-support','/valuation','/calculator','/match','/saved','/compare?ids=dubai-marina,yas-island','/methodology','/communities/al-ain'];
 const results=[];
 for(const path of paths){const r=await fetch(base+path);const text=await r.text();if(r.status!==200||!text.includes('Property'))throw new Error(path+' failed '+r.status);results.push({path,status:r.status});}
 const invalid=await fetch(base+'/api/valuation',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({areaSqft:-1})});if(invalid.status!==400)throw new Error('Invalid request accepted');
