@@ -1,0 +1,29 @@
+{
+  "month": "2026-12",
+  "checkedOn": "2026-12-30",
+  "releaseApproved": false,
+  "beforeSha256": "ea566b3246087c33aa4c5382bbc5ce32de1a0b0e73a1dd350e6818cd580a186b",
+  "afterSha256": "8773bfc5b52313026e548d2d4891795af8a725eb1bcaac46d2062931eb0cee5e",
+  "beforeRows": 63624,
+  "afterRows": 63625,
+  "beforeThrough": "2026-12-28",
+  "afterThrough": "2026-12-29",
+  "unchangedRowOccurrences": 63624,
+  "addedRowOccurrences": 1,
+  "removedRowOccurrences": 0,
+  "addedAtOrBeforePreviousLatestDay": 0,
+  "addedAfterPreviousLatestDay": 1,
+  "beforeEligibleRows": 32183,
+  "afterEligibleRows": 32184,
+  "contentChanged": true,
+  "limitations": [
+    "Content comparison preserves identical-row multiplicity; it does not establish contract identity.",
+    "A changed row appears as a removal and an addition; these cannot be linked as a correction.",
+    "Lease-start dates are not publication timestamps; additions may be late arrivals.",
+    "No model is trained, approved or deployed by this audit."
+  ],
+  "source": "https://datadubai.ae/data/dld/m/r/2026-12.json.gz",
+  "licence": "CC BY 4.0",
+  "attribution": "Data Dubai (datadubai.ae), from Dubai Land Department open data",
+  "retrievedAt": "2026-12-29T20:18:54.843496+00:00"
+}
