@@ -36,6 +36,7 @@ export function MarketExplorer({
           <ArrowUpRight size={14} />
         </Link>
         {" "}<Link href="/market/ajman" className="button secondary">Ajman quarterly unit sales <ArrowUpRight size={14} /></Link>
+        {" "}<Link href="/market/sharjah" className="button secondary">Sharjah public market brief <ArrowUpRight size={14} /></Link>
         {" "}<Link href="/market/housing-support" className="button secondary">Seven-emirate housing support · 2020–2022 <ArrowUpRight size={14} /></Link>
       </p>
       <div className="filter-panel">
@@ -93,6 +94,7 @@ export function MarketExplorer({
             Missing data is not zero activity. We will add a chart only when its
             source, period and scope are established.
           </p>
+          {emirate === "sharjah" && <p><Link className="button" href="/market/sharjah">Read the dated Sharjah public report summary</Link></p>}
           {emirate === "ajman" && <p><Link className="text-link" href="/market/ajman">Open the verified quarterly unit-sales dataset</Link></p>}
           {emirate === "abu-dhabi" && <p><Link className="text-link" href="/market/abu-dhabi">Open Abu Dhabi benchmark tables</Link></p>}
           <a
