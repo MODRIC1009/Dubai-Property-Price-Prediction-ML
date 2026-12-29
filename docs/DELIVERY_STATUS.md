@@ -2,6 +2,10 @@
 
 ## Public application
 
+29 December: [Sharjah public market brief](SHARJAH_BRIEF_2026-12-29.md) adds
+source-linked reported activity as a dated factual summary. This is separate
+from the four-emirate structured market datasets and is not a valuation feed.
+
 29 December sourcing decision: use free publicly accessible internet sources
 only. No request emails or contact forms; the earlier draft-email task is
 cancelled. Public-source research continues without changing data-quality or
