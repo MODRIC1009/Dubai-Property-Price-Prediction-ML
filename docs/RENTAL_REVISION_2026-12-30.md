@@ -21,4 +21,4 @@ Evidence: `reports/rental_revision_2026-12-30.json` and `reports/rental_monitor_
 
 ## Verification
 
-Five new regression tests verify dictionary/order invariance, duplicate multiplicity, unlinked changed content, missing values, later additions, and source/date validation. All 161 Python tests pass locally. No new dependencies, paid services or outreach. CI/merge evidence is recorded after verification.
+Five new regression tests verify dictionary/order invariance, duplicate multiplicity, unlinked changed content, missing values, later additions, and source/date validation. All 161 Python tests pass locally. No new dependencies, paid services or outreach. Full CI passed: https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52605769869. PR 21 merged as `2bc6172ca6dc42362cc78facdb2297dc95368020` (implementation `4ef3674bc151a9f4a95722e2b2b49e42457eb200`). No application runtime files changed, so no replacement web/API deployment is required.

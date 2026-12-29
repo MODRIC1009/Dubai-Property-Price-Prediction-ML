@@ -2,6 +2,8 @@
 
 ## Public application
 
+30 December: [rental source revision audit](RENTAL_REVISION_2026-12-30.md) adds reproducible snapshot comparison and evaluates one newly published eligible row. The latest dated research audit has 4,327 post-freeze observations through 29 December; zero selected segments meet 200 observations. All 161 Python tests and full CI passed. The live website retains its explicitly dated prior snapshot; no model approval is inferred.
+
 29 December: [rental metric validation fix](RENTAL_METRIC_VALIDATION_2026-12-29.md) rejects invalid metrics before reporting thresholds and replaces stale results with an explicit failure report. All 156 Python tests and cloud CI passed; the live rental monitoring workflow reproduced the current cohort and retained releaseApproved=false.
 
 29 December: [Fujairah construction brief](FUJAIRAH_BRIEF_2026-12-29.md) adds selected official 2025 permit facts verified against the rendered FSC report. Permit activity is separate from prices, completed homes and reusable market datasets. No valuation gate changes.
