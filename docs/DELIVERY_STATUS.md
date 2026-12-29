@@ -2,6 +2,8 @@
 
 ## Public application
 
+29 December: [rental metric validation fix](RENTAL_METRIC_VALIDATION_2026-12-29.md) rejects invalid metrics before reporting thresholds and replaces stale results with an explicit failure report. All 156 Python tests and cloud CI passed; the live rental monitoring workflow reproduced the current cohort and retained releaseApproved=false.
+
 29 December: [Fujairah construction brief](FUJAIRAH_BRIEF_2026-12-29.md) adds selected official 2025 permit facts verified against the rendered FSC report. Permit activity is separate from prices, completed homes and reusable market datasets. No valuation gate changes.
 
 29 December: [Sharjah public market brief](SHARJAH_BRIEF_2026-12-29.md) adds
