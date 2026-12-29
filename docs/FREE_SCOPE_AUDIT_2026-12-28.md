@@ -32,7 +32,7 @@ subscriptions were audited.
 | --- | --- | --- |
 | Public hosting/database | Pro/Launch/Scale upgrades, paid overages, uptime SLA | Existing Hobby/Free deployment; preserve fallback catalogue; tolerate limits or run locally. |
 | Domain | Purchased domain and renewal | Existing vercel.app address. |
-| Data acquisition | Subscription listing/registry feeds and paid API access | Reusable public datasets already connected; official free request routes remain candidates. No purchased feed is a completion dependency. |
+| Data acquisition | Subscription listing/registry feeds and paid API access | Reusable public datasets already connected; public internet sources only; outreach is prohibited by the 29 December user decision. No purchased feed is a completion dependency. |
 | Question answering | Paid hosted LLMs and token-billed APIs | Deployed authored evidence guide with local retrieval and explicit no-answer state. A generative assistant is not delivered. |
 | ML training/inference | Cloud GPU rentals and paid inference endpoints | Local CPU experiments, portable browser research inference and free bounded monitoring. Public valuations remain disabled pending evidence. |
 | Maps/proximity | Premium routing, traffic and amenity-rating APIs | OpenStreetMap/Leaflet and straight-line matching already delivered. Traffic times and quantitative school scores are not delivered or inferred. |

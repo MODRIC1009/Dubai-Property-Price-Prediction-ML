@@ -2,7 +2,9 @@
 
 The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
 
-27 December update: the public research page includes a post-freeze rental audit,
+29 December update: public-source-only acquisition; no request emails or contact forms. Sharjah has a public market brief and Fujairah a construction-permit brief; neither establishes licensed property-level market coverage. Current CI: 119 Python, 31 TypeScript and 47 browser checks passed (one desktop-only-inapplicable drawer check skipped). See FUJAIRAH_BRIEF_2026-12-29.md. Real-device/user acceptance and model release evidence remain unresolved.
+
+Historical 27 December update: the public research page includes a post-freeze rental audit,
 all seven emirates have official historical housing-policy counts, and bounded
 weekly frozen rental monitoring is implemented and verified in the cloud. Current CI evidence is 109 Python,
 28 TypeScript and 37 browser tests. See DELIVERY_STATUS.md and

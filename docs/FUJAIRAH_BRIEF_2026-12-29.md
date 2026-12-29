@@ -18,4 +18,13 @@ Market-series API remains empty for Fujairah. Structured market coverage and mod
 
 ## Validation
 
-Added route to existing desktop/mobile accessibility suite and production smoke suite. Release results will be recorded after execution.
+Added route to existing desktop/mobile accessibility suite and production smoke suite. Release checks passed:
+- Local type checking and 31 domain tests.
+- CI run https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52585725991: 119 Python, 31 domain and 47 browser tests passed; one desktop-inapplicable mobile drawer test skipped; 52 static pages generated.
+- PR 19 merged: `ca72a6f6c9ad9918aab09bf70c79f39dc8119630`, implementation `ed13a676e7c449a25395fc886efece5f3e8063bf`.
+- Production deployment `dpl_31v68MWCWSfj5soUxqvgUg4Y2QDi` READY with primary alias https://uae-property-atlas.vercel.app; 78 allowlisted source files, no local PDF/tools, raw data or secrets uploaded.
+- All 19 live smoke routes passed with database connectivity required. Unsupported valuations remain unavailable; Fujairah market-series endpoint remains empty.
+- Four live desktop/mobile browser and accessibility checks passed for `/market` and `/market/fujairah`.
+- Authenticated Vercel team check confirmed Hobby. No paid service or new production dependency enabled.
+
+Automated browser emulation is not real-device or human screen-reader acceptance.

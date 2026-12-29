@@ -2,6 +2,8 @@
 
 ## Public application
 
+29 December: [Fujairah construction brief](FUJAIRAH_BRIEF_2026-12-29.md) adds selected official 2025 permit facts verified against the rendered FSC report. Permit activity is separate from prices, completed homes and reusable market datasets. No valuation gate changes.
+
 29 December: [Sharjah public market brief](SHARJAH_BRIEF_2026-12-29.md) adds
 source-linked reported activity as a dated factual summary. This is separate
 from the four-emirate structured market datasets and is not a valuation feed.
