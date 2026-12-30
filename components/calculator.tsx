@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { StressPanel } from "./stress-panel";
+import {Portfolio} from "./portfolio";
 import {
   calculateFinance,
   defaultFinance,
@@ -537,6 +538,7 @@ export function Calculator() {
         </section>
       </div>
       {result && <StressPanel input={input} />}
+      <Portfolio input={parsed.success?parsed.data:null}/>
     </div>
   );
 }

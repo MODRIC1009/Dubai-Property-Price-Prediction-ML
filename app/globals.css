@@ -2509,3 +2509,13 @@ summary {
 .cash-positive { background: #edf6f1; color: #135442; }
 .cash-negative { background: #fff0e9; color: #843b24; }
 @media (max-width: 760px) { .stress-controls { grid-template-columns: 1fr; } }
+.atlas-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:16px 0; overflow-wrap:anywhere }
+.atlas-grid {overflow:auto; max-height:480px; border-radius:12px}
+.atlas-grid table {width:100%; min-width:610px}
+.atlas-grid thead th {position:sticky;top:0;background:#123932;color:white}
+.atlas-grid th,.atlas-grid td {padding:12px;text-align:left}
+.insights .panel {min-width:0;scroll-margin-top:90px}
+.insights input,.insights select {max-width:100%;padding:10px;background:white;color:#153730;border:1px solid #658579;border-radius:8px}
+.insights details {margin:20px 0}
+.insights a:not(.button) {text-decoration:underline}
+.atlas-bar {height:9px;border-radius:6px;background:#156e64}

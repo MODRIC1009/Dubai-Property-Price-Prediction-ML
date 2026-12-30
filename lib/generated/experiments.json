@@ -1,0 +1,112 @@
+{
+  "source": "429460d17df7d29f07a88b8cf96f91ed84377fd8accb2cfa26918c6d6258f729",
+  "held": [
+    "Al Barsha First",
+    "Al Goze Fourth",
+    "Al Hebiah Sixth",
+    "Al Kifaf",
+    "Al Safouh Second",
+    "Al Warsan First",
+    "Business Bay",
+    "Island 2",
+    "Jumeirah Second",
+    "Me'Aisem First",
+    "Nad Al Shiba First",
+    "Ras Al Khor Industrial First",
+    "Um Hurair Second",
+    "Wadi Al Safa 5"
+  ],
+  "temporal": {
+    "train": 395492,
+    "test": 49854,
+    "scores": [
+      {
+        "name": "Median",
+        "mae": 338178,
+        "medianPct": 14.15
+      },
+      {
+        "name": "Ridge",
+        "mae": 339096,
+        "medianPct": 12.35
+      },
+      {
+        "name": "Extra trees",
+        "mae": 318471,
+        "medianPct": 9.99
+      },
+      {
+        "name": "Gradient boosting",
+        "mae": 337824,
+        "medianPct": 10.71
+      }
+    ]
+  },
+  "spatial": {
+    "train": 326135,
+    "test": 6896,
+    "scores": [
+      {
+        "name": "Median",
+        "mae": 687977,
+        "medianPct": 28.47
+      },
+      {
+        "name": "Ridge",
+        "mae": 716058,
+        "medianPct": 30.82
+      },
+      {
+        "name": "Extra trees",
+        "mae": 728124,
+        "medianPct": 29.43
+      },
+      {
+        "name": "Gradient boosting",
+        "mae": 718394,
+        "medianPct": 26.4
+      }
+    ]
+  },
+  "releaseApproved": false,
+  "means": [
+    6.7138154955960845,
+    1.1885044450962345,
+    1.7154588821078578,
+    0.6882920514194978,
+    7.397079568373262,
+    7.417948250475829
+  ],
+  "monitor": [
+    {
+      "dataThrough": "2026-12-28",
+      "eligibleRows": 4326,
+      "unknownCategoryRows": 265,
+      "segmentsWith200Rows": 0,
+      "metrics": {
+        "mae": 11598.242808954585,
+        "r2": 0.7899186893808694,
+        "median_ape": 0.12538008124859126,
+        "baseline_mae": 16097.763758752184,
+        "interval_coverage": 0.8945908460471568,
+        "median_relative_interval_width": 0.6601410069765147,
+        "within_20_percent": 0.7149791955617198
+      }
+    },
+    {
+      "dataThrough": "2026-12-29",
+      "eligibleRows": 4327,
+      "unknownCategoryRows": 265,
+      "segmentsWith200Rows": 0,
+      "metrics": {
+        "mae": 11606.885713606322,
+        "r2": 0.7897025478775008,
+        "median_ape": 0.12538608224195627,
+        "baseline_mae": 16103.211505726713,
+        "interval_coverage": 0.8943840998382251,
+        "median_relative_interval_width": 0.6601410069765147,
+        "within_20_percent": 0.7148139588629535
+      }
+    }
+  ]
+}

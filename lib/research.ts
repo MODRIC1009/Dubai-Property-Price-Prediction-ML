@@ -1,3 +1,4 @@
+import study from "./generated/experiments.json";
 export type PortableModel = {
   intercept: number;
   coefficients?: number[];
@@ -70,7 +71,11 @@ export function researchEstimate(
     input.project ? model.projectMap[input.project] : model.globalMean,
   ];
   const log = predictLog(model, features);
+  const terms = model.coefficients?.map(
+    (w, i) => w * (features[i] - study.means[i]),
+  );
   return {
+    explanation: terms && { base: predictLog(model, study.means), terms },
     estimate: Math.exp(log),
     lower: Math.exp(log - model.radius),
     upper: Math.exp(log + model.radius),

@@ -8,6 +8,14 @@
 
 UAE Property Atlas brings community discovery, financial scenario modelling and source-linked market research into one public application. It helps users explore where to live, understand the assumptions behind an investment and assess the strength of the available evidence. The application operates without paid data feeds or hosted AI inference.
 
+## Explore the data
+
+[Open Property Insights](https://uae-property-atlas.vercel.app/insights) · [Reproduce the experiments](docs/INSIGHTS.md) · [Build a portfolio](https://uae-property-atlas.vercel.app/calculator#portfolio)
+
+![Atlas dashboard showing Dubai apartment prices by district and year](docs/images/atlas-insights.png)
+
+Search the heatmap for a registered area, compare its annual median prices and check the transaction counts behind them. The community explorer in Insights also groups all 26 communities by their shared lifestyle tags and housing types.
+
 ## Capabilities
 
 | Area | What users can do |
@@ -17,6 +25,8 @@ UAE Property Atlas brings community discovery, financial scenario modelling and 
 | Explainable matching | Rank communities against preferences and optional straight-line proximity criteria, with visible reasons for each match. |
 | Ownership analysis | Model mortgage amortisation, operating costs, cash flow, net yield, cash-on-cash return and rent-versus-buy scenarios. |
 | Investment stress testing | Adjust rent, interest rate and vacancy assumptions; inspect break-even rent and a nine-scenario sensitivity table; export results as CSV. |
+| Portfolio simulation | Combine up to six properties and download an itemised PDF with financing assumptions and first-year cash flow. |
+| Explainable ML | Inspect linear SHAP contributions for a Ridge estimate, compare models across geography and review rental monitoring snapshots. |
 | Market evidence | Read dated, source-linked statistics and briefs with explicit definitions, geographic coverage and limitations. |
 | ML research | Inspect historical sales and rental experiments, baseline comparisons, uncertainty intervals and forward-evaluation audits. |
 | Sharing and export | Export financial assumptions as JSON, print scenarios and download stress-test results. |
@@ -40,6 +50,12 @@ All seven emirates are represented in the community directory. Market evidence v
 Historical housing-support statistics cover all seven emirates. These are administrative policy counts, not prices or available properties. The application does not offer live property listings, current automated valuations or production forecasts. Financial outputs are scenarios based on editable assumptions; proximity is straight-line distance, not travel time.
 
 ## Machine learning and evidence standards
+
+**How much does location matter?** Extra Trees had the lowest mean absolute error on 49,854 later sales. When entire districts were withheld from training, the median baseline beat all three fitted models on 6,896 later sales. This gap motivates separate geographic validation before using estimates in unfamiliar areas.
+
+![Historical model comparison including the median baseline and three fitted models](docs/images/atlas-benchmarks.png)
+
+The [experiment guide](docs/INSIGHTS.md) includes both evaluation tables, local MLflow tracking, the exact SHAP calculation and the limits of the evidence.
 
 The research workflow separates source verification, data validation, chronological evaluation, calibration and release review. It records dataset checksums, compares models with simple baselines and publishes limitations alongside results. Historical research artifacts do not automatically qualify for public valuation.
 

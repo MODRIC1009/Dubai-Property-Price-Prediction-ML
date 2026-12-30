@@ -52,6 +52,7 @@ export function ResearchLab() {
         title="Inspect the evidence. Explore the model."
         description="Free research on Dubai registered apartment transactions, rentals and aggregate sales activity. The datasets, evaluation and limitations are visible."
       />
+      <Link className="button" href="/insights#models">Compare models and inspect drift</Link>
       <section className="panel section" aria-label="Sales activity research">
         <h2>Historical sales activity forecasts</h2>
         <p>Compare four fixed methods across twelve months of observed aggregate sales value, using earlier months only for each prediction. This is an activity study, not a property-price index or current forecast.</p>
@@ -297,6 +298,10 @@ export function ResearchLab() {
                 guaranteed for this property. Missing project details reduce
                 specificity.
               </p>
+              {result.explanation && <div><h3>What shaped this estimate?</h3>
+              <p>Linear SHAP starts at {currency(Math.exp(result.explanation.base))}, the geometric mean fitted price. Multiply by each factor below to recover the estimate before rounding.</p>
+              {result.explanation.terms.map((v,i)=><div className="atlas-row" key={i}><span>{["Floor area","Bedrooms","Time","Registration","District history","Project history"][i]}</span><strong>{Math.exp(v).toFixed(3)}×</strong></div>)}
+              <p>Each factor compares one input with its training mean on the log-price scale. Correlated features can share information. These are model associations, not causal effects.</p></div>}
             </div>
           )}
         </article>

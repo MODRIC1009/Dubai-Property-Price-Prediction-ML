@@ -21,6 +21,7 @@ const nav = [
   { href: "/market", label: "Market intelligence", icon: ChartNoAxesCombined },
   { href: "/rentals", label: "Rental evidence", icon: House },
   { href: "/research", label: "ML research lab", icon: Sparkles },
+  { href: "/insights", label: "Property insights", icon: ChartNoAxesCombined },
   { href: "/guide", label: "Evidence guide", icon: Compass },
   { href: "/calculator", label: "Ownership calculator", icon: Calculator },
   { href: "/match", label: "Find your neighbourhood", icon: Sparkles },

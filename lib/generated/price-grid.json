@@ -1,0 +1,1346 @@
+[
+  {
+    "area": "Al Barsha First",
+    "cells": [
+      null,
+      null,
+      {
+        "n": 102,
+        "price": 1650
+      },
+      {
+        "n": 92,
+        "price": 1800
+      }
+    ]
+  },
+  {
+    "area": "Al Barsha South Fifth",
+    "cells": [
+      {
+        "n": 1350,
+        "price": 1238
+      },
+      {
+        "n": 2720,
+        "price": 1398
+      },
+      {
+        "n": 4954,
+        "price": 1560
+      },
+      {
+        "n": 2562,
+        "price": 1658
+      }
+    ]
+  },
+  {
+    "area": "Al Barsha South Fourth",
+    "cells": [
+      {
+        "n": 13038,
+        "price": 1148
+      },
+      {
+        "n": 16307,
+        "price": 1292
+      },
+      {
+        "n": 17575,
+        "price": 1467
+      },
+      {
+        "n": 9033,
+        "price": 1456
+      }
+    ]
+  },
+  {
+    "area": "Al Barshaa South Second",
+    "cells": [
+      {
+        "n": 856,
+        "price": 1175
+      },
+      {
+        "n": 2621,
+        "price": 1481
+      },
+      {
+        "n": 5421,
+        "price": 1661
+      },
+      {
+        "n": 1253,
+        "price": 1732
+      }
+    ]
+  },
+  {
+    "area": "Al Barshaa South Third",
+    "cells": [
+      {
+        "n": 4399,
+        "price": 1227
+      },
+      {
+        "n": 4671,
+        "price": 1321
+      },
+      {
+        "n": 3742,
+        "price": 1421
+      },
+      {
+        "n": 2945,
+        "price": 1567
+      }
+    ]
+  },
+  {
+    "area": "Al Goze Fourth",
+    "cells": [
+      {
+        "n": 101,
+        "price": 656
+      },
+      {
+        "n": 145,
+        "price": 750
+      },
+      {
+        "n": 144,
+        "price": 834
+      },
+      {
+        "n": 85,
+        "price": 937
+      }
+    ]
+  },
+  {
+    "area": "Al Hebiah Fifth",
+    "cells": [
+      {
+        "n": 360,
+        "price": 638
+      },
+      {
+        "n": 2259,
+        "price": 1626
+      },
+      {
+        "n": 1163,
+        "price": 1586
+      },
+      {
+        "n": 2528,
+        "price": 1783
+      }
+    ]
+  },
+  {
+    "area": "Al Hebiah First",
+    "cells": [
+      {
+        "n": 672,
+        "price": 856
+      },
+      {
+        "n": 2094,
+        "price": 1850
+      },
+      {
+        "n": 5796,
+        "price": 1915
+      },
+      {
+        "n": 2916,
+        "price": 1671
+      }
+    ]
+  },
+  {
+    "area": "Al Hebiah Fourth",
+    "cells": [
+      {
+        "n": 1749,
+        "price": 725
+      },
+      {
+        "n": 3328,
+        "price": 1116
+      },
+      {
+        "n": 3283,
+        "price": 1219
+      },
+      {
+        "n": 2188,
+        "price": 1285
+      }
+    ]
+  },
+  {
+    "area": "Al Hebiah Second",
+    "cells": [
+      {
+        "n": 689,
+        "price": 1235
+      },
+      {
+        "n": 921,
+        "price": 1378
+      },
+      {
+        "n": 1405,
+        "price": 1422
+      },
+      {
+        "n": 1077,
+        "price": 1506
+      }
+    ]
+  },
+  {
+    "area": "Al Hebiah Sixth",
+    "cells": [
+      null,
+      {
+        "n": 30,
+        "price": 1233
+      },
+      {
+        "n": 38,
+        "price": 1216
+      },
+      null
+    ]
+  },
+  {
+    "area": "Al Hebiah Third",
+    "cells": [
+      {
+        "n": 1509,
+        "price": 1226
+      },
+      {
+        "n": 1244,
+        "price": 1431
+      },
+      {
+        "n": 1389,
+        "price": 1476
+      },
+      {
+        "n": 1109,
+        "price": 1679
+      }
+    ]
+  },
+  {
+    "area": "Al Jadaf",
+    "cells": [
+      {
+        "n": 969,
+        "price": 1458
+      },
+      {
+        "n": 1745,
+        "price": 1648
+      },
+      {
+        "n": 2905,
+        "price": 1875
+      },
+      {
+        "n": 2950,
+        "price": 1943
+      }
+    ]
+  },
+  {
+    "area": "Al Khairan First",
+    "cells": [
+      {
+        "n": 4525,
+        "price": 2062
+      },
+      {
+        "n": 4045,
+        "price": 2382
+      },
+      {
+        "n": 3823,
+        "price": 2439
+      },
+      {
+        "n": 3294,
+        "price": 2550
+      }
+    ]
+  },
+  {
+    "area": "Al Kheeran",
+    "cells": [
+      {
+        "n": 48,
+        "price": 1162
+      },
+      {
+        "n": 85,
+        "price": 1506
+      },
+      {
+        "n": 75,
+        "price": 1585
+      },
+      {
+        "n": 34,
+        "price": 1321
+      }
+    ]
+  },
+  {
+    "area": "Al Kifaf",
+    "cells": [
+      {
+        "n": 689,
+        "price": 1767
+      },
+      {
+        "n": 850,
+        "price": 2034
+      },
+      {
+        "n": 775,
+        "price": 2182
+      },
+      {
+        "n": 399,
+        "price": 2219
+      }
+    ]
+  },
+  {
+    "area": "Al Merkadh",
+    "cells": [
+      {
+        "n": 8436,
+        "price": 1825
+      },
+      {
+        "n": 6858,
+        "price": 1867
+      },
+      {
+        "n": 3096,
+        "price": 2050
+      },
+      {
+        "n": 2409,
+        "price": 2002
+      }
+    ]
+  },
+  {
+    "area": "Al Qusais Industrial Fifth",
+    "cells": [
+      null,
+      null,
+      {
+        "n": 72,
+        "price": 600
+      },
+      null
+    ]
+  },
+  {
+    "area": "Al Safouh First",
+    "cells": [
+      {
+        "n": 116,
+        "price": 1123
+      },
+      {
+        "n": 83,
+        "price": 1407
+      },
+      {
+        "n": 100,
+        "price": 1581
+      },
+      {
+        "n": 257,
+        "price": 2380
+      }
+    ]
+  },
+  {
+    "area": "Al Safouh Second",
+    "cells": [
+      {
+        "n": 161,
+        "price": 3124
+      },
+      {
+        "n": 418,
+        "price": 3127
+      },
+      {
+        "n": 468,
+        "price": 2205
+      },
+      {
+        "n": 35,
+        "price": 3069
+      }
+    ]
+  },
+  {
+    "area": "Al Satwa",
+    "cells": [
+      null,
+      {
+        "n": 275,
+        "price": 1897
+      },
+      {
+        "n": 1291,
+        "price": 2123
+      },
+      {
+        "n": 1289,
+        "price": 2269
+      }
+    ]
+  },
+  {
+    "area": "Al Thanyah Fifth",
+    "cells": [
+      {
+        "n": 4153,
+        "price": 1562
+      },
+      {
+        "n": 4372,
+        "price": 1818
+      },
+      {
+        "n": 3836,
+        "price": 2161
+      },
+      {
+        "n": 2231,
+        "price": 2221
+      }
+    ]
+  },
+  {
+    "area": "Al Thanyah First",
+    "cells": [
+      {
+        "n": 117,
+        "price": 819
+      },
+      {
+        "n": 89,
+        "price": 1086
+      },
+      {
+        "n": 178,
+        "price": 1464
+      },
+      {
+        "n": 83,
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "area": "Al Thanyah Third",
+    "cells": [
+      {
+        "n": 772,
+        "price": 1322
+      },
+      {
+        "n": 747,
+        "price": 1571
+      },
+      {
+        "n": 721,
+        "price": 1791
+      },
+      {
+        "n": 444,
+        "price": 1876
+      }
+    ]
+  },
+  {
+    "area": "Al Warsan First",
+    "cells": [
+      {
+        "n": 2234,
+        "price": 509
+      },
+      {
+        "n": 1946,
+        "price": 555
+      },
+      {
+        "n": 1864,
+        "price": 631
+      },
+      {
+        "n": 1784,
+        "price": 760
+      }
+    ]
+  },
+  {
+    "area": "Al Wasl",
+    "cells": [
+      {
+        "n": 1322,
+        "price": 2363
+      },
+      {
+        "n": 1496,
+        "price": 2734
+      },
+      {
+        "n": 2057,
+        "price": 3114
+      },
+      {
+        "n": 1156,
+        "price": 3184
+      }
+    ]
+  },
+  {
+    "area": "Al Yelayiss 2",
+    "cells": [
+      {
+        "n": 2194,
+        "price": 1073
+      },
+      {
+        "n": 2602,
+        "price": 1182
+      },
+      {
+        "n": 2331,
+        "price": 1451
+      },
+      {
+        "n": 1493,
+        "price": 1505
+      }
+    ]
+  },
+  {
+    "area": "Al Yufrah 1",
+    "cells": [
+      null,
+      null,
+      null,
+      {
+        "n": 386,
+        "price": 1930
+      }
+    ]
+  },
+  {
+    "area": "Bukadra",
+    "cells": [
+      null,
+      {
+        "n": 4137,
+        "price": 2390
+      },
+      {
+        "n": 4482,
+        "price": 2440
+      },
+      {
+        "n": 2012,
+        "price": 2495
+      }
+    ]
+  },
+  {
+    "area": "Burj Khalifa",
+    "cells": [
+      {
+        "n": 4753,
+        "price": 2412
+      },
+      {
+        "n": 4274,
+        "price": 2563
+      },
+      {
+        "n": 3945,
+        "price": 2775
+      },
+      {
+        "n": 1792,
+        "price": 2646
+      }
+    ]
+  },
+  {
+    "area": "Business Bay",
+    "cells": [
+      {
+        "n": 7855,
+        "price": 2161
+      },
+      {
+        "n": 9830,
+        "price": 2357
+      },
+      {
+        "n": 11564,
+        "price": 2511
+      },
+      {
+        "n": 4339,
+        "price": 2369
+      }
+    ]
+  },
+  {
+    "area": "Dubai Investment Park First",
+    "cells": [
+      {
+        "n": 143,
+        "price": 833
+      },
+      {
+        "n": 405,
+        "price": 1010
+      },
+      {
+        "n": 170,
+        "price": 1004
+      },
+      {
+        "n": 1439,
+        "price": 1051
+      }
+    ]
+  },
+  {
+    "area": "Dubai Investment Park Second",
+    "cells": [
+      {
+        "n": 71,
+        "price": 457
+      },
+      {
+        "n": 147,
+        "price": 545
+      },
+      {
+        "n": 4369,
+        "price": 1465
+      },
+      {
+        "n": 844,
+        "price": 1437
+      }
+    ]
+  },
+  {
+    "area": "Hadaeq Sheikh Mohammed Bin Rashid",
+    "cells": [
+      {
+        "n": 4758,
+        "price": 1987
+      },
+      {
+        "n": 6656,
+        "price": 2276
+      },
+      {
+        "n": 4225,
+        "price": 2428
+      },
+      {
+        "n": 1908,
+        "price": 2342
+      }
+    ]
+  },
+  {
+    "area": "Island 2",
+    "cells": [
+      {
+        "n": 41,
+        "price": 9876
+      },
+      {
+        "n": 36,
+        "price": 10254
+      },
+      null,
+      null
+    ]
+  },
+  {
+    "area": "Jabal Ali",
+    "cells": [
+      {
+        "n": 496,
+        "price": 626
+      },
+      {
+        "n": 559,
+        "price": 765
+      },
+      {
+        "n": 660,
+        "price": 875
+      },
+      {
+        "n": 67,
+        "price": 887
+      }
+    ]
+  },
+  {
+    "area": "Jabal Ali First",
+    "cells": [
+      {
+        "n": 1720,
+        "price": 1056
+      },
+      {
+        "n": 4501,
+        "price": 1189
+      },
+      {
+        "n": 6111,
+        "price": 1408
+      },
+      {
+        "n": 5273,
+        "price": 1510
+      }
+    ]
+  },
+  {
+    "area": "Jabal Ali Industrial Second",
+    "cells": [
+      {
+        "n": 170,
+        "price": 1139
+      },
+      {
+        "n": 613,
+        "price": 1298
+      },
+      {
+        "n": 713,
+        "price": 1301
+      },
+      {
+        "n": 2746,
+        "price": 1710
+      }
+    ]
+  },
+  {
+    "area": "Jumeirah First",
+    "cells": [
+      {
+        "n": 237,
+        "price": 2675
+      },
+      {
+        "n": 184,
+        "price": 2771
+      },
+      {
+        "n": 311,
+        "price": 3157
+      },
+      {
+        "n": 163,
+        "price": 3611
+      }
+    ]
+  },
+  {
+    "area": "Jumeirah Second",
+    "cells": [
+      null,
+      {
+        "n": 79,
+        "price": 4672
+      },
+      {
+        "n": 178,
+        "price": 7289
+      },
+      {
+        "n": 55,
+        "price": 8508
+      }
+    ]
+  },
+  {
+    "area": "Madinat Al Mataar",
+    "cells": [
+      {
+        "n": 1164,
+        "price": 981
+      },
+      {
+        "n": 4178,
+        "price": 1536
+      },
+      {
+        "n": 7761,
+        "price": 1650
+      },
+      {
+        "n": 13927,
+        "price": 1669
+      }
+    ]
+  },
+  {
+    "area": "Madinat Dubai Almelaheyah",
+    "cells": [
+      {
+        "n": 1812,
+        "price": 1878
+      },
+      {
+        "n": 4950,
+        "price": 2353
+      },
+      {
+        "n": 5459,
+        "price": 2983
+      },
+      {
+        "n": 2272,
+        "price": 3095
+      }
+    ]
+  },
+  {
+    "area": "Madinat Hind 4",
+    "cells": [
+      {
+        "n": 137,
+        "price": 806
+      },
+      {
+        "n": 1680,
+        "price": 1204
+      },
+      {
+        "n": 292,
+        "price": 1183
+      },
+      {
+        "n": 114,
+        "price": 1178
+      }
+    ]
+  },
+  {
+    "area": "Marsa Dubai",
+    "cells": [
+      {
+        "n": 8683,
+        "price": 3002
+      },
+      {
+        "n": 7152,
+        "price": 2171
+      },
+      {
+        "n": 7010,
+        "price": 2671
+      },
+      {
+        "n": 2884,
+        "price": 2201
+      }
+    ]
+  },
+  {
+    "area": "Me'Aisem First",
+    "cells": [
+      {
+        "n": 1353,
+        "price": 1016
+      },
+      {
+        "n": 2437,
+        "price": 1200
+      },
+      {
+        "n": 5452,
+        "price": 1330
+      },
+      {
+        "n": 2805,
+        "price": 1360
+      }
+    ]
+  },
+  {
+    "area": "Mirdif",
+    "cells": [
+      {
+        "n": 262,
+        "price": 1150
+      },
+      {
+        "n": 309,
+        "price": 1191
+      },
+      {
+        "n": 201,
+        "price": 1257
+      },
+      {
+        "n": 130,
+        "price": 1206
+      }
+    ]
+  },
+  {
+    "area": "Muhaisanah First",
+    "cells": [
+      {
+        "n": 116,
+        "price": 1300
+      },
+      {
+        "n": 44,
+        "price": 1216
+      },
+      {
+        "n": 53,
+        "price": 1320
+      },
+      {
+        "n": 41,
+        "price": 1378
+      }
+    ]
+  },
+  {
+    "area": "Nad Al Hamar",
+    "cells": [
+      null,
+      null,
+      {
+        "n": 54,
+        "price": 1098
+      },
+      {
+        "n": 60,
+        "price": 1086
+      }
+    ]
+  },
+  {
+    "area": "Nad Al Shiba",
+    "cells": [
+      {
+        "n": 153,
+        "price": 610
+      },
+      {
+        "n": 184,
+        "price": 715
+      },
+      {
+        "n": 157,
+        "price": 830
+      },
+      null
+    ]
+  },
+  {
+    "area": "Nad Al Shiba First",
+    "cells": [
+      {
+        "n": 281,
+        "price": 1252
+      },
+      {
+        "n": 559,
+        "price": 1405
+      },
+      {
+        "n": 533,
+        "price": 1749
+      },
+      {
+        "n": 2232,
+        "price": 3508
+      }
+    ]
+  },
+  {
+    "area": "Nadd Hessa",
+    "cells": [
+      {
+        "n": 1477,
+        "price": 707
+      },
+      {
+        "n": 1779,
+        "price": 911
+      },
+      {
+        "n": 3854,
+        "price": 1550
+      },
+      {
+        "n": 1366,
+        "price": 1137
+      }
+    ]
+  },
+  {
+    "area": "Palm Deira",
+    "cells": [
+      {
+        "n": 365,
+        "price": 2511
+      },
+      {
+        "n": 1090,
+        "price": 2134
+      },
+      {
+        "n": 4218,
+        "price": 2414
+      },
+      {
+        "n": 3586,
+        "price": 2782
+      }
+    ]
+  },
+  {
+    "area": "Palm Jabal Ali",
+    "cells": [
+      null,
+      null,
+      {
+        "n": 86,
+        "price": 3500
+      },
+      {
+        "n": 334,
+        "price": 3517
+      }
+    ]
+  },
+  {
+    "area": "Palm Jumeirah",
+    "cells": [
+      {
+        "n": 1861,
+        "price": 2832
+      },
+      {
+        "n": 1327,
+        "price": 2592
+      },
+      {
+        "n": 1302,
+        "price": 3126
+      },
+      {
+        "n": 857,
+        "price": 3431
+      }
+    ]
+  },
+  {
+    "area": "Ras Al Khor Industrial First",
+    "cells": [
+      null,
+      {
+        "n": 2525,
+        "price": 2150
+      },
+      {
+        "n": 850,
+        "price": 2300
+      },
+      {
+        "n": 272,
+        "price": 2380
+      }
+    ]
+  },
+  {
+    "area": "Saih Shuaib 1",
+    "cells": [
+      null,
+      null,
+      null,
+      {
+        "n": 144,
+        "price": 1953
+      }
+    ]
+  },
+  {
+    "area": "Saih Shuaib 2",
+    "cells": [
+      null,
+      {
+        "n": 278,
+        "price": 1000
+      },
+      {
+        "n": 992,
+        "price": 1453
+      },
+      {
+        "n": 730,
+        "price": 1440
+      }
+    ]
+  },
+  {
+    "area": "Trade Center First",
+    "cells": [
+      null,
+      null,
+      {
+        "n": 366,
+        "price": 3661
+      },
+      {
+        "n": 120,
+        "price": 3539
+      }
+    ]
+  },
+  {
+    "area": "Trade Center Second",
+    "cells": [
+      {
+        "n": 55,
+        "price": 1185
+      },
+      {
+        "n": 45,
+        "price": 1339
+      },
+      {
+        "n": 765,
+        "price": 4723
+      },
+      {
+        "n": 68,
+        "price": 5005
+      }
+    ]
+  },
+  {
+    "area": "Um Suqaim Third",
+    "cells": [
+      {
+        "n": 941,
+        "price": 2373
+      },
+      {
+        "n": 725,
+        "price": 2702
+      },
+      {
+        "n": 346,
+        "price": 2811
+      },
+      {
+        "n": 407,
+        "price": 2748
+      }
+    ]
+  },
+  {
+    "area": "Wadi Al Safa 2",
+    "cells": [
+      {
+        "n": 272,
+        "price": 519
+      },
+      {
+        "n": 889,
+        "price": 982
+      },
+      {
+        "n": 1946,
+        "price": 1387
+      },
+      {
+        "n": 1188,
+        "price": 1195
+      }
+    ]
+  },
+  {
+    "area": "Wadi Al Safa 3",
+    "cells": [
+      {
+        "n": 414,
+        "price": 850
+      },
+      {
+        "n": 2478,
+        "price": 1342
+      },
+      {
+        "n": 5040,
+        "price": 1464
+      },
+      {
+        "n": 5792,
+        "price": 1448
+      }
+    ]
+  },
+  {
+    "area": "Wadi Al Safa 4",
+    "cells": [
+      null,
+      {
+        "n": 1433,
+        "price": 1652
+      },
+      {
+        "n": 2520,
+        "price": 1927
+      },
+      {
+        "n": 3591,
+        "price": 1718
+      }
+    ]
+  },
+  {
+    "area": "Wadi Al Safa 5",
+    "cells": [
+      {
+        "n": 1999,
+        "price": 845
+      },
+      {
+        "n": 4997,
+        "price": 1193
+      },
+      {
+        "n": 8720,
+        "price": 1365
+      },
+      {
+        "n": 6141,
+        "price": 1448
+      }
+    ]
+  },
+  {
+    "area": "Wadi Al Safa 7",
+    "cells": [
+      {
+        "n": 135,
+        "price": 897
+      },
+      {
+        "n": 312,
+        "price": 897
+      },
+      {
+        "n": 289,
+        "price": 1024
+      },
+      {
+        "n": 72,
+        "price": 1129
+      }
+    ]
+  },
+  {
+    "area": "Warsan Fourth",
+    "cells": [
+      {
+        "n": 320,
+        "price": 746
+      },
+      {
+        "n": 828,
+        "price": 802
+      },
+      {
+        "n": 1636,
+        "price": 1011
+      },
+      {
+        "n": 1512,
+        "price": 1150
+      }
+    ]
+  },
+  {
+    "area": "Zaabeel First",
+    "cells": [
+      {
+        "n": 142,
+        "price": 3881
+      },
+      {
+        "n": 1749,
+        "price": 2676
+      },
+      {
+        "n": 116,
+        "price": 2943
+      },
+      {
+        "n": 113,
+        "price": 2948
+      }
+    ]
+  },
+  {
+    "area": "Zaabeel Second",
+    "cells": [
+      {
+        "n": 848,
+        "price": 2472
+      },
+      {
+        "n": 443,
+        "price": 2604
+      },
+      {
+        "n": 618,
+        "price": 2902
+      },
+      {
+        "n": 721,
+        "price": 3144
+      }
+    ]
+  }
+]
