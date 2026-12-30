@@ -206,7 +206,9 @@ export default function Page() {
           The application does not add advertising trackers. The hosting
           provider may retain operational request logs. Map tiles are loaded
           from OpenStreetMap servers, which receive the normal network
-          information needed to serve tiles.
+          information needed to serve tiles. Community images load from Wikimedia
+          Commons servers with the page referrer suppressed. Image credits identify
+          each author and licence; regional context and illustrations are labelled.
         </p>
         <a
           href="https://www.openstreetmap.org/copyright"

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CommunityPhoto } from "./community-photo";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { type Community, emirateName } from "@/lib/atlas";
 export function PageHeading({
@@ -32,25 +33,7 @@ export function CommunityCard({
 }) {
   return (
     <article className="community-card">
-      <div className={`community-art art-${c.emirate}`}>
-        <div className="art-grid" />
-        <span className="art-arabic" lang="ar">
-          {c.arabic}
-        </span>
-        <div className="art-buildings">
-          <i />
-          <i />
-          <i />
-          <i />
-          <i />
-          <i />
-          <i />
-        </div>
-        <span className="art-label">
-          <MapPin size={12} />
-          {emirateName(c.emirate)}
-        </span>
-      </div>
+      <CommunityPhoto id={c.id} />
       <div className="community-card-body">
         <Link className="card-title" href={`/communities/${c.id}`}>
           <h3>{c.name}</h3>

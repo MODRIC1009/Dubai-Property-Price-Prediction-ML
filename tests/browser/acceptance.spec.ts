@@ -108,3 +108,29 @@ test("property research offers working tools instead of a valuation form", async
   await page.getByRole("link", { name: "Build a cost scenario", exact: true }).click();
   await expect(page).toHaveURL(/\/calculator$/);
 });
+
+
+test("investment stress controls update results and export a CSV", async ({ page }) => {
+  await page.goto("/calculator");
+  const panel = page.locator(".stress-panel");
+  await expect(panel.getByRole("heading", { name: "Stress-test your investment" })).toBeVisible();
+  const before = await panel.locator(".stress-summary").innerText();
+  await page.getByLabel("Stress rent change", { exact: true }).fill("-30");
+  await expect(panel.locator(".stress-summary")).not.toHaveText(before);
+  const download = page.waitForEvent("download");
+  await panel.getByRole("button", { name: "Download sensitivity CSV" }).click();
+  expect((await download).suggestedFilename()).toBe("atlas-sensitivity.csv");
+  await panel.getByRole("button", { name: "Reset stress assumptions" }).click();
+  await expect(page.getByLabel("Stress rent change", { exact: true })).toHaveValue("-10");
+});
+
+test("community photo failure preserves attribution and regional context", async ({ page }) => {
+  await page.route(/^https:\/\/(?:thumb|upload)\.wikimedia\.org\//, route => route.abort());
+  await page.goto("/communities/jvc");
+  const photo = page.locator(".photo-hero");
+  await expect(photo.getByText("Regional context", {exact:true})).toBeVisible();
+  await expect(photo.locator("figcaption")).toContainText("not Jumeirah Village Circle");
+  await expect(photo.locator(".photo-unavailable")).toBeVisible();
+  await photo.getByText("Photo credit", {exact:true}).click();
+  await expect(photo.getByRole("link", {name:"Original image"})).toBeVisible();
+});
