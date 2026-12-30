@@ -115,7 +115,10 @@ test("investment stress controls update results and export a CSV", async ({ page
   const panel = page.locator(".stress-panel");
   await expect(panel.getByRole("heading", { name: "Stress-test your investment" })).toBeVisible();
   const before = await panel.locator(".stress-summary").innerText();
-  await page.getByLabel("Stress rent change", { exact: true }).fill("-30");
+  const rentSlider = page.getByLabel("Stress rent change", { exact: true });
+  await rentSlider.focus();
+  await rentSlider.press("Home");
+  for (let step = 0; step < 4; step++) await rentSlider.press("ArrowRight");
   await expect(panel.locator(".stress-summary")).not.toHaveText(before);
   const download = page.waitForEvent("download");
   await panel.getByRole("button", { name: "Download sensitivity CSV" }).click();
