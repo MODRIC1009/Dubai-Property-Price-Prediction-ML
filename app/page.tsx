@@ -207,8 +207,7 @@ export default function Home() {
           <h3>Good decisions start with honest information.</h3>
           <p>
             Community guides are curated. Calculators use your assumptions.
-            Version 1.0 provides decision-support tools and historical research;
-            current property valuations are outside its scope.
+            Market evidence includes its source and reporting period.
           </p>
         </div>
         <Link href="/methodology" className="button secondary">

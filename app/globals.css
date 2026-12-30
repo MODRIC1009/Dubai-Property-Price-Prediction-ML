@@ -269,14 +269,6 @@ small {
   width: 1px;
   background: var(--line);
 }
-.release-pill {
-  font-size: 10px;
-  background: #f3f0e6;
-  border: 1px solid #e7e1ce;
-  padding: 4px 10px;
-  border-radius: 20px;
-  color: #665736;
-}
 .page {
   max-width: 1500px;
   margin: 0 auto;
