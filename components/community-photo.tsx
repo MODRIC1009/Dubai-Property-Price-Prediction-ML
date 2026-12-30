@@ -1,14 +1,18 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import photos from "@/lib/community-photos.json";
 export function CommunityPhoto({ id, hero = false }: { id: string; hero?: boolean }) {
   const [failed, setFailed] = useState(false);
   const photo = photos[id as keyof typeof photos];
+  const image = useRef<HTMLImageElement>(null);
+  useEffect(() => {
+    if (image.current?.complete && image.current.naturalWidth === 0) setFailed(true);
+  }, [photo?.src]);
   if (!photo) return null;
   return <figure className={`community-photo${hero ? " photo-hero" : ""}`}>
     <div className="photo-frame">
       {failed ? <div className="photo-unavailable">Image temporarily unavailable. Open the photo source below.</div> :
-        <img src={photo.src} alt={photo.caption} width={photo.width} height={photo.height}
+        <img ref={image} src={photo.src} alt={photo.caption} width={photo.width} height={photo.height}
           loading={hero ? "eager" : "lazy"} decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />}
       {(photo.contextual || photo.kind === "illustration") && <span className="photo-context">{photo.contextual ? "Regional context" : "Illustration"}</span>}
     </div>

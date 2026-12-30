@@ -28,7 +28,7 @@ export function StressPanel({ input }: { input: FinanceInput }) {
     <p className="field-help">Inputs stay within calculator limits. Break-even rent covers first-year operating costs and debt service, excluding acquisition costs, taxes and return on capital.</p>
     <h3>Rent and interest sensitivity</h3>
     <p>First-year annual cash flow at your base vacancy. Cells show actual interest rates after bounds are applied; repeated rates at a boundary are intentional.</p>
-    <div className="table-scroll"><table><caption>Annual cash flow in AED</caption><thead><tr><th scope="col">Rent change</th>{[-1,0,1].map(r => <th scope="col" key={r}>Rate {r > 0 ? "+" : ""}{r} pp</th>)}</tr></thead>
+    <div className="table-scroll" role="region" aria-label="Rent and interest sensitivity table" tabIndex={0}><table><caption>Annual cash flow in AED</caption><thead><tr><th scope="col">Rent change</th>{[-1,0,1].map(r => <th scope="col" key={r}>Rate {r > 0 ? "+" : ""}{r} pp</th>)}</tr></thead>
     <tbody>{[-10,0,10].map((r,i) => <tr key={r}><th scope="row">{r > 0 ? "+" : ""}{r}%</th>{matrix.slice(i*3,i*3+3).map((cell,j) => <td key={j} className={cell.results.annualCashFlow >= 0 ? "cash-positive" : "cash-negative"}>{money(cell.results.annualCashFlow)}<small>{cell.inputs.annualInterestPct}% interest</small></td>)}</tr>)}</tbody></table></div>
     <button className="button secondary" onClick={download}>Download sensitivity CSV</button>
     <button className="button" onClick={() => { setRent(-10); setRate(1); setVacancy(5); }}>Reset stress assumptions</button>
