@@ -22,7 +22,7 @@ export function StressPanel({ input }: { input: FinanceInput }) {
     </div>
     <div className="stress-summary" aria-live="polite">
       <p><strong>Stressed annual cash flow: {money(scenario.results.annualCashFlow)}</strong><br />Change from base: {money(scenario.results.annualCashFlow - base.results.annualCashFlow)}</p>
-      <p>Annual rent: {money(scenario.inputs.annualRent)} ? Interest: {scenario.inputs.annualInterestPct}% ? Vacancy: {scenario.inputs.vacancyPct}%</p>
+      <p>Annual rent: {money(scenario.inputs.annualRent)} | Interest: {scenario.inputs.annualInterestPct}% | Vacancy: {scenario.inputs.vacancyPct}%</p>
       <p>Break-even annual asking rent: {scenario.breakEvenAnnualRent === null ? "Not achievable with these vacancy/management assumptions" : money(scenario.breakEvenAnnualRent)}</p>
     </div>
     <p className="field-help">Inputs stay within calculator limits. Break-even rent covers first-year operating costs and debt service, excluding acquisition costs, taxes and return on capital.</p>

@@ -14,4 +14,11 @@ No new dependency, paid API, hosted AI, account, database table or background jo
 
 ## Verification
 
-Type checking and 36 domain tests passed. New tests cover zero-shock parity, scenario monotonicity, cash purchases, independently checked break-even cash flow, bounds, impossible break-even and photo provenance coverage. Existing browser tests were extended for slider/export/reset and image-failure attribution behavior. All 15 initially selected source images loaded and were visually reviewed; the subsequently added Ajman Corniche image requires final live verification. Full CI and production results will be appended after release.
+Type checking and 36 domain tests passed. New tests cover zero-shock parity, scenario monotonicity, cash purchases, independently checked break-even cash flow, bounds, impossible break-even and photo provenance coverage. Existing browser tests were extended for slider/export/reset and image-failure attribution behavior. All 15 initially selected source images loaded and were visually reviewed. The added Ajman Corniche photo and the lazy-loaded Dubai Marina card were then checked on production. A minor separator typo found during final visual review is corrected in the follow-up.
+
+- PR 24 merged as `cc0b14e53daf4ee6c6e7708ad639959ce020482d` (implementation `c008aeed8160ff196f2ce63c44df21aff29a97e9`).
+- CI https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52738757303 passed: 36 domain tests, 53 browser checks (one inapplicable desktop drawer check skipped), backend checks and 52-page build.
+- Deployment `dpl_Gy5gPzWjW16xY46hA4EQMrMCn4RX` reached READY with the primary public alias.
+- All 19 production smoke routes passed with database required; eight live desktop/mobile tests passed for accessibility, stress controls, CSV export/reset and image-failure attribution.
+- Vercel plan remains Hobby. No paid service, account, new production dependency or outreach was added.
+- An additional screenshot command was temporarily blocked by automatic approval usage limits. After the stated reset, the same normal approval process succeeded; no upgrade or bypass occurred.
