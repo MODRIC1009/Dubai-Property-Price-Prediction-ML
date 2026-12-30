@@ -18,6 +18,6 @@ crosswalk candidate. No new market feed was approved or imported by that search.
 | Fujairah Statistics Centre | Official 2025 construction-permit brief, plus contextual housing/population resources | Property-level price/rent data | Inspect free public downloads and reuse terms; do not send outreach |
 | Umm Al Quwain | Official government portal identified | Property-level training feed not verified | Inspect free public downloads and reuse terms; do not send outreach |
 
-Official links are maintained in lib/atlas.ts and shown in the public methodology page. Source identification does not confer access or redistribution rights. The existing Bayut CSV has no source licence in this repository. Do not publish the original records or trained historical artifact as a licensed current valuation product.
+Official links are maintained in lib/atlas.ts and shown in the public methodology page. Source identification does not confer access or redistribution rights. Only verified source-specific data permissions support publication. Do not publish unlicensed raw records or unapproved valuation artifacts.
 
 The importer does not scrape private APIs or solve CAPTCHAs. No external correspondence is sent automatically. A user-supplied export must include its source and permitted use, and it must satisfy the canonical contract before training.

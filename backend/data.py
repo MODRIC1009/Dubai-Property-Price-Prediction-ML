@@ -12,14 +12,6 @@ def slug(value):
     return aliases.get(str(value), re.sub(r"[^a-z0-9]+", "-", str(value).lower()).strip("-"))
 
 
-def legacy_frame(path:Path):
-    raw=pd.read_csv(path)
-    df=pd.DataFrame({"record_id":[f"legacy-{i}" for i in range(len(raw))],"event_date":raw.post_date,"emirate":raw.city.map(EMIRATES),"community":raw.area_name.map(slug),"property_type":raw.type,"bedrooms":raw.beds,"bathrooms":raw.baths,"price":raw.price,"area_sqft":np.nan,"group_id":raw.address.astype(str)})
-    # Building address grouping is deliberately conservative: repeated units and buildings
-    # do not cross evaluation boundaries. Ambiguous building area is NEVER substituted.
-    return df
-
-
 def validate_frame(df, require_area=True):
     required=["record_id","group_id","event_date","price"]+FEATURES
     missing=set(required)-set(df.columns)

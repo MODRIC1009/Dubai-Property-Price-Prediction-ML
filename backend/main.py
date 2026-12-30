@@ -25,7 +25,7 @@ async def lifespan(app):
     yield
 
 
-app = FastAPI(title="UAE Property Atlas API", version="0.1.0", lifespan=lifespan, description="Evidence-gated property valuation. Model availability is explicit; no fallback to the legacy model.")
+app = FastAPI(title="UAE Property Atlas API", version="0.1.0", lifespan=lifespan, description="Evidence-gated property valuation. Model availability is explicit; unapproved models do not serve predictions.")
 app.add_middleware(CORSMiddleware, allow_origins=os.getenv("ATLAS_ALLOWED_ORIGINS", "http://localhost:3000").split(","), allow_methods=["GET","POST"], allow_headers=["Content-Type"])
 requests = defaultdict(deque)
 rate_lock = Lock()

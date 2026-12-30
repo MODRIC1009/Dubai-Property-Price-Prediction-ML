@@ -1,102 +1,168 @@
 # UAE Property Atlas
 
-A public real estate decision-support application for the UAE: community exploration, transparent comparisons, preference matching and ownership-cost scenarios, backed by an evidence-gated Python ML service.
+**Explore UAE communities, compare ownership scenarios and examine real estate evidence through reproducible machine learning research.**
 
-**Version 1.0 ? final free release.** Community decision support, attributed market evidence and reproducible ML research. Current valuations, production forecasts and comprehensive seven-emirate price feeds are excluded, not pending features. See [the final release scope](docs/FINAL_RELEASE_V1.md).
+[Live application](https://uae-property-atlas.vercel.app) ? [Community explorer](https://uae-property-atlas.vercel.app/explore) ? [Investment calculator](https://uae-property-atlas.vercel.app/calculator) ? [Research lab](https://uae-property-atlas.vercel.app/research)
 
-## Working features
+[![Validate Property Atlas](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/workflows/ci.yml/badge.svg)](https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/workflows/ci.yml)
 
-- 26 curated community guides across all seven emirates, including Al Ain under Abu Dhabi.
-- Source-linked market dashboard with official RAK monthly sales aggregates, date filters, accessible data tables and explicit coverage gaps.
-- PostgreSQL/PostGIS catalogue and source registry, read-only application access and versioned fallback data.
-- Interactive OpenStreetMap map, Arabic/English name search, emirate and lifestyle filters.
-- Three-community comparisons and browser-local saved shortlists.
-- Explainable preference matching with optional straight-line proximity filters.
-- Mortgage amortisation, net operating yield, cash-on-cash return, break-even occupancy and rent-versus-buy wealth scenarios.
-- Scenario JSON export and print styles. Inputs are illustrative and editable, never implied current market rates.
-- Validated web APIs, optional FastAPI service, model freshness/rights/performance gates and explicit unavailable responses.
-- Reproducible historical training with temporal evaluation, conservative group purging, baselines, conformal intervals, segment reports and feature importance.
-- Free-data ML research lab: 511,739 filtered apartment transactions, chronological model comparison, separate calibration and held-out evaluation, and browser-side inference checked against Python.
-- Dubai monthly apartment sales aggregates for 47 complete months, with provenance and scope stated separately from the RAK official report.
+UAE Property Atlas brings community discovery, financial scenario modelling and source-linked market research into one public application. It helps users explore where to live, understand the assumptions behind an investment and assess the strength of the available evidence. The application operates without paid data feeds or hosted AI inference.
 
-## Free operation and current research
+## Capabilities
 
-The [historical activity audit](https://uae-property-atlas.vercel.app/research/activity)
-compares four fixed one-month forecasting methods on 47 monthly Dubai sales-value
-observations. All twelve evaluation months and errors are shown. The last-month
-baseline beats the alternatives; this is retrospective aggregate research, not
-a property-price index or a released future forecast. Reproduce it with
-`python -m backend.activity_backtest`.
+| Area | What users can do |
+| --- | --- |
+| Community discovery | Explore 26 curated communities across all seven emirates using an interactive map, English/Arabic name search and lifestyle filters. |
+| Comparison and shortlisting | Compare up to three communities and save a shortlist locally in the browser. |
+| Explainable matching | Rank communities against preferences and optional straight-line proximity criteria, with visible reasons for each match. |
+| Ownership analysis | Model mortgage amortisation, operating costs, cash flow, net yield, cash-on-cash return and rent-versus-buy scenarios. |
+| Investment stress testing | Adjust rent, interest rate and vacancy assumptions; inspect break-even rent and a nine-scenario sensitivity table; export results as CSV. |
+| Market evidence | Read dated, source-linked statistics and briefs with explicit definitions, geographic coverage and limitations. |
+| ML research | Inspect historical sales and rental experiments, baseline comparisons, uncertainty intervals and forward-evaluation audits. |
+| Sharing and export | Export financial assumptions as JSON, print scenarios and download stress-test results. |
 
-**Free-only scope:** paid APIs, data subscriptions, hosted AI/GPU services,
-premium routing, purchased domains and service upgrades are excluded. The
-[28 December cost audit](docs/FREE_SCOPE_AUDIT_2026-12-28.md) records retained
-alternatives and the non-cost evidence gaps that remain. The deployed
-[evidence guide](https://uae-property-atlas.vercel.app/guide) runs locally without
-paid inference.
+Community guides include attributed imagery: 15 local or landmark photographs, one labelled illustration and 10 clearly labelled regional-context images. Image type, source and licence remain visible; regional imagery is not presented as a photograph of the exact community.
 
-Vercel Hobby and Neon Free were verified on 19 December 2026. No paid inference service, data subscription or custom domain is required. See [zero-cost operations](docs/FREE_OPERATION.md) for limits and reproduction commands. This is a personal non-commercial portfolio/research deployment.
+## Geographic and data coverage
 
-The new Ridge benchmark has 12.35% median percentage error and 91.18% empirical coverage for its nominal 90% interval on 49,854 held-out transactions. Its MAE (AED 339,096) is slightly worse than the simple baseline (AED 338,178). It is published as research, not activated for current valuations. These metrics are from a different population and split than the original Bayut experiment; they are not a like-for-like improvement claim.
+All seven emirates are represented in the community directory. Market evidence varies by source and must not be interpreted as uniform transaction coverage.
 
-## Start
+| Emirate | Community directory | Additional public evidence |
+| --- | --- | --- |
+| Abu Dhabi | Included, with Al Ain | Structured market evidence |
+| Dubai | Included | Structured market evidence and historical transaction/rental research |
+| Sharjah | Included | Source-linked market news brief |
+| Ajman | Included | Structured market evidence |
+| Umm Al Quwain | Included | Historical housing-policy statistics |
+| Ras Al Khaimah | Included | Structured market evidence, including official monthly sales aggregates |
+| Fujairah | Included | Source-linked construction brief |
 
-Node 24 and Python 3.14 were used for local verification.
+Historical housing-support statistics cover all seven emirates. These are administrative policy counts, not prices or available properties. The application does not offer live property listings, current automated valuations or production forecasts. Financial outputs are scenarios based on editable assumptions; proximity is straight-line distance, not travel time.
 
-```sh
-npm ci
-npm run dev
-python -m venv .venv
-# Activate the virtual environment, then:
-pip install -r backend/requirements.lock.txt
-python -m uvicorn backend.main:app --reload
-```
+## Machine learning and evidence standards
 
-The website is at localhost:3000; FastAPI docs are at localhost:8000/docs. Copy `.env.example` to `.env.local` for the optional web-to-API connection. Keep model serving disabled until a release is reviewed.
+The research workflow separates source verification, data validation, chronological evaluation, calibration and release review. It records dataset checksums, compares models with simple baselines and publishes limitations alongside results. Historical research artifacts do not automatically qualify for public valuation.
 
-```sh
-npm run check
-npm run build
-python -m pytest backend/tests -q
-python -m backend.train --legacy data/raw/bayut_selling_properties.csv --output artifacts/research
-```
+The published Dubai apartment-sales benchmark uses **511,739 eligible transactions**, with **49,854 held-out test transactions**. The Ridge model achieved **12.35% median absolute percentage error** and **91.18% empirical coverage** for its nominal 90% interval. Its MAE of **AED 339,096** was slightly worse than the baseline's **AED 338,178**; the median interval width was approximately **96% of the prediction**. These findings support a research sandbox, not a current valuation service. See the [research methodology](docs/RESEARCH.md) for the population, dates, features and limitations.
+
+Further work includes rental-contract research with frozen forward monitoring and revision audits, plus a retrospective activity benchmark covering 47 complete months. The activity benchmark reports all 12 evaluation months; the last-month baseline outperformed the alternatives. Browser research calculations use portable derived parameters with Python/TypeScript parity checks, without a paid prediction endpoint.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    User --> Web[Next.js public app]
-    Web --> Directory[Versioned geographic directory]
-    Web --> Finance[Deterministic scenario engine]
-    Web --> API[FastAPI model service]
-    Source[Authorized source CSV] --> Validation[Validation and deduplication]
-    Validation --> Training[Temporal training and calibration]
-    Training --> Gate[Release review]
-    Gate --> API
+    User[Browser] --> Web[Next.js application]
+    Web --> Catalogue[Server-side catalogue access]
+    Catalogue --> DB[(Read-only PostgreSQL / PostGIS)]
+    Catalogue --> Fallback[Versioned fallback data]
+    User --> Local[Local matching, finance and research calculations]
+    Sources[Permitted public sources] --> Validate[Validation and provenance]
+    Validate --> Research[Python training, calibration and evaluation]
+    Research --> Reports[Audits and portable research parameters]
+    Reports --> Web
+    Research --> Review[Model release gates]
+    Review --> API[Optional FastAPI service]
 ```
 
-## Repository
+The catalogue can run from bundled fallback data without database credentials. The optional Python service remains explicit about unavailable models; current research artifacts are not approved for production valuations. Shortlists and financial calculations run in the browser.
+
+| Layer | Technologies |
+| --- | --- |
+| Application | Next.js, React, TypeScript, Zod |
+| Mapping | Leaflet and OpenStreetMap |
+| Data storage | PostgreSQL / PostGIS with read-only application access |
+| Research and API | Python, FastAPI, pandas, NumPy, scikit-learn, joblib |
+| Verification | TypeScript domain tests, pytest, Playwright and automated accessibility checks |
+| Hosting and CI | Vercel Hobby, Neon Free and GitHub Actions |
+
+## Run locally
+
+### Web application
+
+Use **Node.js 24**. From the repository root:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [localhost:3000](http://localhost:3000). No paid service or database account is required for the bundled catalogue and browser tools.
+
+For optional integrations, copy `.env.example` to `.env.local` and configure only the services you need. `DATABASE_URL` is server-only and should use a read-only database role. Never commit credentials or place them in `NEXT_PUBLIC_*` variables.
+
+### Optional Python service
+
+The project is verified with **Python 3.14**:
+
+```sh
+python -m venv .venv
+```
+
+Activate the environment with `.venv\Scripts\Activate.ps1` on PowerShell or `source .venv/bin/activate` on macOS/Linux, then run:
+
+```sh
+python -m pip install -r backend/requirements.lock.txt
+python -m uvicorn backend.main:app --reload
+```
+
+API documentation is available at [localhost:8000/docs](http://localhost:8000/docs). Set the server-side `ATLAS_API_URL` when connecting the web application to this service. Keep model-serving flags disabled for unapproved research artifacts.
+
+## Verification and reproducibility
+
+```sh
+npm run check
+npm run build
+npx playwright install chromium
+npm run test:browser
+python -m pytest backend/tests -q
+```
+
+Browser checks exercise desktop and mobile layouts against the production build. Automated accessibility checks are included; they are not a claim of independent accessibility certification. GitHub Actions runs the web and Python validation workflows.
+
+Reproduce the bundled historical activity benchmark with:
+
+```sh
+python -m backend.activity_backtest
+```
+
+For a separately acquired, permitted canonical dataset:
+
+```sh
+python -m backend.train --data data/canonical/sales.csv --manifest path/to/verified-manifest.json --output artifacts/candidate
+```
+
+Raw source datasets and executable model artifacts are intentionally excluded from Git. Canonical training requires a verified manifest, the correct target and verified area units. Source acquisition, dataset-specific research pipelines and release criteria are documented in [data acquisition](docs/DATA_ACQUISITION.md), [operations](docs/OPERATIONS.md) and [research methodology](docs/RESEARCH.md).
+
+## Repository structure
 
 | Path | Responsibility |
 | --- | --- |
-| `app/`, `components/` | Public UI and web endpoints |
-| `lib/` | Geography, finance, ranking and validation contracts |
-| `backend/` | Python ingestion, training, serving and tests |
-| `database/` | PostGIS migrations for catalogue, sources, market series and future approved observations |
-| `docs/` | Source templates, operations and deployment instructions |
-| `reports/` | Original research plus new audit reports |
-| `notebooks/`, `model.pkl` | Preserved original experiment, not public inference |
+| `app/` | Application routes and web API endpoints |
+| `components/` | Reusable interface components |
+| `lib/` | Finance, matching, validation, catalogue and portable research logic/data |
+| `backend/` | Source ingestion, model training, evaluation, FastAPI and Python tests |
+| `database/` | Catalogue, provenance and market-data migrations |
+| `scripts/` | Acquisition, deployment and verification utilities |
+| `tests/` | Domain and browser acceptance tests |
+| `reports/` | Current research evaluations and data audits |
+| `docs/` | Methodology, source reviews, operations and technical evidence |
+| `.github/workflows/` | Automated validation and maintenance workflows |
 
-## Original-model audit
+## Documentation
 
-The old model used an unverified building-area field as unit size, offered types absent from its training data, and evaluated a historical listing dataset using a random split with repeated observations. It is not a validated current-market model. The original raw listings end on 25 April 2024. New research excludes ambiguous area rather than guessing its units.
+- [Technical documentation index](docs/README.md)
+- [Operations and model release gates](docs/OPERATIONS.md)
+- [Database architecture](docs/DATABASE.md)
+- [Free operation and resource limits](docs/FREE_OPERATION.md)
+- [Public-source review](docs/PUBLIC_SOURCE_REVIEW_2026-12-29.md)
+- [Community imagery and stress-test methodology](docs/COMMUNITY_IMAGES_STRESS_2026-12-30.md)
 
-See [operations](docs/OPERATIONS.md), [delivery status](docs/DELIVERY_STATUS.md), and the application's `/methodology` page for explicit scope and limitations. UI artwork is original CSS illustration, not property photography. Map attribution is retained.
+## Free operation and attribution
 
-## Release boundaries
+The public deployment is a personal, non-commercial portfolio and research application designed for free service tiers. Free operation depends on provider quotas and terms; it is not unlimited hosting. Local operation is available without hosted services, and no paid listing feed, hosted LLM, premium routing service or purchased domain is required.
 
-No paid data was purchased, no data-access application was submitted, no original listings or models are included in the web deployment, and no unsupported prediction is presented as a current valuation. Data licences are source-specific; the original dataset's redistribution permission is unverified. Code publication does not grant rights to third-party data.
+Third-party data, map tiles and images retain their respective licences and attribution requirements. Public accessibility alone does not establish permission to redistribute a dataset. Image provenance is recorded in `lib/community-photos.json` and displayed in the interface. Publishing this repository does not grant additional rights to third-party material.
 
 ## Author
 
-Nihal Lopez. Original project documentation is preserved in [legacy/README_original.md](legacy/README_original.md).
+**Nihal Lopez**
