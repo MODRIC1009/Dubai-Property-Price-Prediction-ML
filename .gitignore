@@ -17,3 +17,9 @@ test-results/
 *.log
 data/canonical/
 data/imports/
+
+# Local source data and executable model artifacts are never repository assets.
+data/raw/
+data/processed/
+*.pkl
+*.joblib

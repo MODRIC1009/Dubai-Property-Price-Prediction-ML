@@ -4,9 +4,6 @@
 node_modules
 .next
 data
-notebooks
 artifacts
-model.pkl
-model_columns.pkl
 .env*
 *.log

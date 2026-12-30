@@ -126,7 +126,6 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 - PostgreSQL/PostGIS production and validation branches, seeded catalogue/source register, read-only runtime role and automatic versioned-data fallback. The production application is connected using an encrypted server-side credential after explicit user authorization. A database-required deployed smoke test passed.
 - Official RAK sales-activity dashboard with nine monthly observations, date filtering, source attribution and accessible tables. This is not a property price index.
 - Docker configuration, dependency lockfiles and GitHub CI configuration.
-- Original notebook, data and model files preserved. Original Streamlit source archived in legacy/; app.py now displays research rather than unsafe valuations.
 
 ## Verification completed
 
@@ -137,7 +136,6 @@ Production Next.js deployment verified with HTTP checks for ten application rout
 - Local and deployed HTTP smoke tests passed.
 - GitHub Actions web and API jobs passed for implementation commit 5f6b8fd (run 50326497907).
 - npm install reported zero dependency vulnerabilities at installation time.
-- Historical experiment executed on the real existing dataset; metrics recorded in reports/research_evaluation.json and .md.
 
 ## Verification limitations
 

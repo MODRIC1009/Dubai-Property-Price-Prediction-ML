@@ -43,12 +43,11 @@ On this Windows sandbox, tsx's user-info lookup requires running `npm test` outs
 ## Train and audit
 
 ```powershell
-.venv/Scripts/python.exe -m backend.train --legacy data/raw/bayut_selling_properties.csv --output artifacts/research
 .venv/Scripts/python.exe -m backend.import_dld --source data/imports/sales.csv --mapping docs/dld-mapping.json --output data/canonical/sales.csv
 .venv/Scripts/python.exe -m backend.train --data data/canonical/sales.csv --manifest docs/source-manifest.json --output artifacts/candidate
 ```
 
-Mapping and manifest examples intentionally fail closed. Inspect columns and rights before replacing them. No raw dataset is uploaded with the web deployment. `artifacts/` and newly imported records are gitignored. Original files already tracked in the old repository remain in its existing history; this upgrade does not rewrite that history.
+Mapping and manifest examples intentionally fail closed. Inspect columns and rights before replacing them. No raw dataset is uploaded with the web deployment. `artifacts/` and newly imported records are gitignored. Only current Atlas application and research files are tracked.
 
 ## Model release
 
