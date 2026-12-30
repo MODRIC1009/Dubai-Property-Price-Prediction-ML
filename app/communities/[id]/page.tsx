@@ -105,10 +105,10 @@ export default async function Page({
             </p>
           </div>
           <Link
-            href={`/valuation?community=${c.id}`}
+            href="/methodology"
             className="button primary"
           >
-            Check valuation coverage
+            Read data coverage
             <ArrowUpRight size={16} />
           </Link>
           <Link href="/calculator" className="button secondary block-button">

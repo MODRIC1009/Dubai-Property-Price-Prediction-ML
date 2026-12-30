@@ -2,7 +2,7 @@
 
 A public real estate decision-support application for the UAE: community exploration, transparent comparisons, preference matching and ownership-cost scenarios, backed by an evidence-gated Python ML service.
 
-**Status: functional public beta, not a completed current-market valuation service.** Current valuations and forecasts are deliberately unavailable until licensed recent data and segment-level evaluation justify release.
+**Version 1.0 ? final free release.** Community decision support, attributed market evidence and reproducible ML research. Current valuations, production forecasts and comprehensive seven-emirate price feeds are excluded, not pending features. See [the final release scope](docs/FINAL_RELEASE_V1.md).
 
 ## Working features
 

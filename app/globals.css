@@ -269,7 +269,7 @@ small {
   width: 1px;
   background: var(--line);
 }
-.beta-pill {
+.release-pill {
   font-size: 10px;
   background: #f3f0e6;
   border: 1px solid #e7e1ce;

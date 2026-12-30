@@ -40,8 +40,8 @@ test("Core small-text palettes meet 4.5:1 contrast on their known surfaces", () 
     ],
     [
       "beta badge",
-      property(".beta-pill", "color"),
-      property(".beta-pill", "background"),
+      property(".release-pill", "color"),
+      property(".release-pill", "background"),
     ],
   ];
   for (const [label, foreground, background] of pairs)
