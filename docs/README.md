@@ -9,6 +9,7 @@
 
 ## Research and provenance
 
+- [Property Insights](INSIGHTS.md) covers geographic validation, linear SHAP, heatmap filters, community clustering and local MLflow tracking.
 - [Sales research](RESEARCH.md): dataset, chronological split, benchmarks and limitations.
 - [Rental registry](RENTAL_REGISTRY_2026-12-21.md): contract research and source scope.
 - [Rental revision audit](RENTAL_REVISION_2026-12-30.md): frozen monitoring and revised records.
