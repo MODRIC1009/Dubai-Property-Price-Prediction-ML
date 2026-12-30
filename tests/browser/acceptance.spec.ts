@@ -101,11 +101,10 @@ test("evidence guide answers coverage, abstains and clears", async ({ page }) =>
 });
 
 
-test("final release offers working tools instead of a valuation form", async ({ page }) => {
+test("property research offers working tools instead of a valuation form", async ({ page }) => {
   await page.goto("/valuation");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Property valuations are not included.");
   await expect(page.locator("main form")).toHaveCount(0);
-  await expect(page.getByRole("link", { name: "Version 1.0", exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Build a cost scenario", exact: true }).click();
   await expect(page).toHaveURL(/\/calculator$/);
 });

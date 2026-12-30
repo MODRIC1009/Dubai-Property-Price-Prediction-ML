@@ -171,10 +171,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
               <span className="flag" />
               United Arab Emirates
             </span>
-            <span className="divider" />
-            <Link href="/methodology" className="release-pill">
-              Version 1.0
-            </Link>
           </div>
         </header>
         <main id="main" tabIndex={-1}>

@@ -11,22 +11,13 @@ export default function Page() {
         title="Know what is behind the numbers."
         description="Sources, limitations and release criteria. No hidden assumptions about what our data can support."
       />
-      <div className="notice">
-        <ShieldCheck size={21} />
-        <p>
-          <strong>Version 1.0 ? final free release.</strong> Community
-          exploration, preference matching and scenario calculations work now.
-          Current valuations, production forecasts and comprehensive live price
-          feeds are excluded from this release.
-        </p>
-      </div>
       <section className="panel section"><h2>Free transaction research, independently evaluated</h2><p>The <Link href="/research">ML research lab</Link> uses a pinned, attributed third-party DLD-derived apartment snapshot through 14 December 2026. It compares Ridge and histogram gradient boosting with chronological validation, separate interval calibration and a held-out test. The selected model did not beat the simple baseline on overall test MAE, so it remains an educational experiment rather than a released valuation service.</p><p>Dubai market charts are derived from that snapshot; RAK charts are transcribed from an official report. These are different populations and reporting sources, and their totals should not be compared as equivalent measures. See each chart's scope.</p></section>
       <section className="section two-col">
         <article className="panel">
           <span className="tool-icon teal">
             <Check />
           </span>
-          <h2>Included in version 1.0</h2>
+          <h2>Explore the tools</h2>
           <ul className="prose-list">
             <li>
               A curated directory across seven emirates, with approximate
@@ -94,7 +85,7 @@ export default function Page() {
                   </td>
                   <td>{e.access}</td>
                   <td>
-                    <span className="badge amber">Outside v1.0 scope</span>
+                    <span className="badge amber">Not provided</span>
                   </td>
                   <td>
                     <a
