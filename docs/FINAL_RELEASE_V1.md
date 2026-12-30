@@ -25,4 +25,13 @@ Use free quotas only: no paid upgrades, payment trials, outreach or quota evasio
 
 ## Release verification
 
-CI and production verification results are recorded after execution.
+Released 30 December 2026 at https://uae-property-atlas.vercel.app.
+
+- PR 22 merged as `5fc0421d4b8dd61c417a7757b2b576a849d6aa94`; implementation `38c342302f92a3937f80f517d1ec74abdf44cb0f`.
+- CI https://github.com/MODRIC1009/Dubai-Property-Price-Prediction-ML/actions/runs/52641771571 passed: 161 Python tests, 31 domain tests, 49 browser checks (one desktop-inapplicable mobile drawer test skipped), 52-page build.
+- Vercel deployment `dpl_26W39zszsmgfxLvyCyRLoYHV3DW6` READY with primary public alias assigned. Team plan reverified as Hobby; no paid services enabled.
+- All 19 production smoke routes passed with database required. API health and unavailable model contracts passed.
+- Eight live desktop/mobile checks passed for home, methodology, valuation-scope page and calculator navigation. No human or real-device certification inferred.
+- Package version is 1.0.0; source release tag is v1.0.0. Only allowlisted application source deployed; no raw records, local tools or secrets uploaded.
+
+The defined free v1.0 release is complete. Earlier proposed capabilities listed above are excluded, not outstanding release work. Routine maintenance and any separately scoped future improvements remain possible.
