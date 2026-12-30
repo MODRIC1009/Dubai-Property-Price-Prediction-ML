@@ -1,5 +1,7 @@
 ﻿# Delivery status — 18 December 2026
 
+**30 December 2026: superseded for release scope by [Final version 1.0](FINAL_RELEASE_V1.md).** Earlier beta labels and outstanding flagship proposals below are historical. Excluded capabilities are not pending version 1.0 deliverables. Verification limitations remain disclosed.
+
 ## Public application
 
 30 December: [rental source revision audit](RENTAL_REVISION_2026-12-30.md) adds reproducible snapshot comparison and evaluates one newly published eligible row. The latest dated research audit has 4,327 post-freeze observations through 29 December; zero selected segments meet 200 observations. All 161 Python tests and full CI passed. The live website retains its explicitly dated prior snapshot; no model approval is inferred.

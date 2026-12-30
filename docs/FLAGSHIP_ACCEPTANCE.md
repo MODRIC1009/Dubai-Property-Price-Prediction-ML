@@ -1,5 +1,7 @@
 # Flagship acceptance evidence — 19 December 2026
 
+**30 December 2026: superseded for release scope by [Final version 1.0](FINAL_RELEASE_V1.md).** Earlier beta labels and outstanding flagship proposals below are historical. Excluded capabilities are not pending version 1.0 deliverables. Verification limitations remain disclosed.
+
 The four requested workstreams are acceptance requirements, not labels to mark complete because code exists. This release remains a public research beta. No paid service, API, dataset or upgrade was added.
 
 29 December update: public-source-only acquisition; no request emails or contact forms. Sharjah has a public market brief and Fujairah a construction-permit brief; neither establishes licensed property-level market coverage. Current CI: 119 Python, 31 TypeScript and 47 browser checks passed (one desktop-only-inapplicable drawer check skipped). See FUJAIRAH_BRIEF_2026-12-29.md. Real-device/user acceptance and model release evidence remain unresolved.

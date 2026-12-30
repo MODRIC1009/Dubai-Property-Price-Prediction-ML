@@ -129,11 +129,11 @@ export default function Home() {
             },
             {
               icon: ScanLine,
-              title: "Understand a valuation",
+              title: "Explore the ML research",
               description:
-                "Check model availability and see what evidence a responsible estimate should include.",
-              href: "/valuation",
-              label: "Check a property",
+                "Compare historical models, baselines and uncertainty with reproducible research evidence.",
+              href: "/research",
+              label: "Open the research lab",
               color: "blue",
             },
           ].map((t) => (
@@ -207,8 +207,8 @@ export default function Home() {
           <h3>Good decisions start with honest information.</h3>
           <p>
             Community guides are curated. Calculators use your assumptions.
-            Current valuations stay unavailable until validated data supports
-            them.
+            Version 1.0 provides decision-support tools and historical research;
+            current property valuations are outside its scope.
           </p>
         </div>
         <Link href="/methodology" className="button secondary">

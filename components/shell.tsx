@@ -22,11 +22,6 @@ const nav = [
   { href: "/rentals", label: "Rental evidence", icon: House },
   { href: "/research", label: "ML research lab", icon: Sparkles },
   { href: "/guide", label: "Evidence guide", icon: Compass },
-  {
-    href: "/valuation",
-    label: "Property valuation",
-    icon: ChartNoAxesCombined,
-  },
   { href: "/calculator", label: "Ownership calculator", icon: Calculator },
   { href: "/match", label: "Find your neighbourhood", icon: Sparkles },
   { href: "/saved", label: "Your shortlist", icon: Bookmark },
@@ -119,7 +114,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
             >
               <n.icon size={18} />
               {n.label}
-              {n.href === "/valuation" && <span className="tiny">BETA</span>}
             </Link>
           ))}
         </nav>
@@ -178,8 +172,8 @@ export function Shell({ children }: { children: React.ReactNode }) {
               United Arab Emirates
             </span>
             <span className="divider" />
-            <Link href="/methodology" className="beta-pill">
-              Public beta
+            <Link href="/methodology" className="release-pill">
+              Version 1.0
             </Link>
           </div>
         </header>
