@@ -2489,3 +2489,23 @@ summary {
 .guide-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .guide-actions .button { white-space: normal; text-align: left; }
 .guide-results h2 { overflow-wrap: anywhere; }
+
+.community-photo { margin: 0; background: #fff; }
+.photo-frame { position: relative; background: #eaf0ed; overflow: hidden; }
+.photo-frame img { display: block; width: 100%; height: 200px; object-fit: cover; }
+.photo-hero { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+.photo-hero img { height: clamp(220px, 35vw, 440px); }
+.community-photo figcaption { padding: 10px 14px; font-size: 12px; line-height: 1.6; color: #435650; }
+.community-photo figcaption span { display: block; }
+.community-photo summary { cursor: pointer; text-decoration: underline; }
+.community-photo details p { margin: 6px 0; overflow-wrap: anywhere; }
+.photo-context { position: absolute; top: 10px; left: 10px; background: #fff; color: #344b44; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.photo-unavailable { min-height: 200px; display: grid; place-content: center; padding: 20px; color: #435650; }
+.stress-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; margin: 22px 0; }
+.stress-controls label { display: flex; flex-direction: column; gap: 12px; font-size: 13px; }
+.stress-controls input { width: 100%; accent-color: #18746c; }
+.stress-summary { background: #f3f6f4; border-radius: 8px; padding: 16px; }
+.stress-panel td small { display: block; font-size: 12px; color: #435650; }
+.cash-positive { background: #edf6f1; color: #135442; }
+.cash-negative { background: #fff0e9; color: #843b24; }
+@media (max-width: 760px) { .stress-controls { grid-template-columns: 1fr; } }

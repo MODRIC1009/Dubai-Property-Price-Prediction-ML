@@ -1,3 +1,4 @@
+import { CommunityPhoto } from "@/components/community-photo";
 import { communities, emirateName, emirates } from "@/lib/atlas";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -48,14 +49,7 @@ export default async function Page({
       >
         <SaveButton id={c.id} />
       </PageHeading>
-      <div className={`community-banner art-${c.emirate}`}>
-        <span lang="ar">{c.arabic}</span>
-        <div className="banner-caption">
-          <MapPin size={18} />
-          {c.lat.toFixed(3)}° N · {c.lng.toFixed(3)}° E{" "}
-          <small>Approximate community centre</small>
-        </div>
-      </div>
+      <CommunityPhoto id={c.id} hero />
       <div className="two-col section">
         <section className="panel">
           <div className="eyebrow">GET TO KNOW THE AREA</div>
